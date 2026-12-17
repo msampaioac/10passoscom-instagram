@@ -1,0 +1,90 @@
+"""Publica no Instagram os posts da agenda.csv cujo horário já chegou.
+
+Uso: python publicar.py [--dry-run]
+Variáveis: IG_TOKEN (token do Instagram, guardado como segredo no GitHub),
+           IMG_BASE (URL pública da pasta do repositório; o workflow preenche).
+"""
+import csv, json, os, sys, time, datetime, urllib.request, urllib.parse
+
+API = "https://graph.instagram.com/v24.0"
+AGENDA, FEITOS = "agenda.csv", "publicados.csv"
+MAX_ATRASO_H = 20   # não publica post atrasado mais que isso (evita rajada)
+MAX_POR_RODADA = 2
+
+def chamar(metodo, caminho, **params):
+    params["access_token"] = os.environ["IG_TOKEN"]
+    dados = urllib.parse.urlencode(params).encode()
+    url = f"{API}/{caminho}"
+    if metodo == "GET":
+        req = urllib.request.Request(url + "?" + dados.decode())
+    else:
+        req = urllib.request.Request(url, data=dados, method="POST")
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            return json.load(r)
+    except urllib.error.HTTPError as e:
+        raise SystemExit(f"Erro da API ({e.code}) em {caminho}: {e.read().decode()[:500]}")
+
+def feitos():
+    if not os.path.exists(FEITOS):
+        return set()
+    with open(FEITOS, encoding="utf-8") as f:
+        return {r["id"] for r in csv.DictReader(f)}
+
+def registrar(post, media_id):
+    novo = not os.path.exists(FEITOS)
+    with open(FEITOS, "a", newline="", encoding="utf-8") as f:
+        w = csv.writer(f)
+        if novo:
+            w.writerow(["id", "quando_brasilia", "arquivo", "media_id", "publicado_utc"])
+        w.writerow([post["id"], post["quando_brasilia"], post["arquivo"], media_id,
+                    datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ")])
+
+def main():
+    dry = "--dry-run" in sys.argv
+    agora = datetime.datetime.now(datetime.timezone.utc)
+    with open(AGENDA, encoding="utf-8") as f:
+        agenda = list(csv.DictReader(f))
+    ja = feitos()
+    devidos = []
+    for p in agenda:
+        quando = datetime.datetime.fromisoformat(p["quando_utc"].replace("Z", "+00:00"))
+        if p["id"] in ja or quando > agora:
+            continue
+        if agora - quando > datetime.timedelta(hours=MAX_ATRASO_H):
+            print(f"PULADO (atrasado demais): {p['id']} {p['arquivo']}")
+            continue
+        devidos.append(p)
+    prox = next((p for p in agenda if p["id"] not in ja and
+                 datetime.datetime.fromisoformat(p["quando_utc"].replace("Z", "+00:00")) > agora), None)
+    print(f"Agora {agora:%Y-%m-%d %H:%M} UTC. Publicados: {len(ja)}/{len(agenda)}. Devidos agora: {len(devidos)}.")
+    if prox:
+        print(f"Próximo: {prox['id']} em {prox['quando_brasilia']} (Brasília) - {prox['arquivo']}")
+    if dry:
+        base = os.environ.get("IMG_BASE", "")
+        for p in devidos[:MAX_POR_RODADA]:
+            print(f"[teste] publicaria {p['id']}: {base}/{p['arquivo']}")
+        if os.environ.get("IG_TOKEN"):
+            eu = chamar("GET", "me", fields="user_id,username")
+            print(f"[teste] token válido para @{eu.get('username')}")
+        return
+    if not devidos:
+        return
+    eu = chamar("GET", "me", fields="user_id,username")
+    ig = eu["user_id"]
+    for p in devidos[:MAX_POR_RODADA]:
+        url = f"{os.environ['IMG_BASE']}/{urllib.parse.quote(p['arquivo'])}"
+        c = chamar("POST", f"{ig}/media", image_url=url, caption=p["legenda"])
+        for _ in range(30):
+            st = chamar("GET", c["id"], fields="status_code").get("status_code")
+            if st == "FINISHED":
+                break
+            if st in ("ERROR", "EXPIRED"):
+                raise SystemExit(f"Falha ao preparar {p['id']}: {st}")
+            time.sleep(5)
+        m = chamar("POST", f"{ig}/media_publish", creation_id=c["id"])
+        registrar(p, m["id"])
+        print(f"PUBLICADO {p['id']} ({p['arquivo']}) media_id={m['id']}")
+
+if __name__ == "__main__":
+    main()

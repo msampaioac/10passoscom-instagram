@@ -1,0 +1,46 @@
+name: Publicar no Instagram
+
+on:
+  schedule:
+    # 9h, 11h, 13h e 15h de Brasília (UTC-3) = 12h, 14h, 16h e 18h UTC
+    - cron: "3 12,14,16,18 * * *"
+  workflow_dispatch:
+    inputs:
+      teste:
+        description: "Só testar, sem publicar"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publicar-instagram
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Publicar posts devidos
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IMG_BASE: https://raw.githubusercontent.com/${{ github.repository }}/${{ github.ref_name }}
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.teste }}" = "true" ]; then
+            python publicar.py --dry-run
+          else
+            python publicar.py
+          fi
+      - name: Guardar registro dos publicados
+        run: |
+          if [ -n "$(git status --porcelain publicados.csv)" ]; then
+            git config user.name "agendador-instagram"
+            git config user.email "actions@users.noreply.github.com"
+            git add publicados.csv
+            git commit -m "Registro de publicação"
+            git push
+          fi
