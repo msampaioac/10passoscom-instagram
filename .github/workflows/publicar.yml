@@ -4,6 +4,8 @@ on:
   schedule:
     # 9h, 11h, 13h e 15h de Brasília (UTC-3) = 12h, 14h, 16h e 18h UTC
     - cron: "3 12,14,16,18 * * *"
+    # Reels: segunda 6h do Acre (UTC-5) = 11h UTC
+    - cron: "3 11 * * 1"
   workflow_dispatch:
     inputs:
       teste:

@@ -1,0 +1,49 @@
+name: Importar Reels do Drive
+
+on:
+  workflow_dispatch:
+    inputs:
+      videos:
+        description: "nome=ID_do_Drive separados por espaço"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  importar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Baixar vídeos, tirar quadros e transcrever o áudio
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q faster-whisper
+          mkdir -p posts/05_reels reels_info
+          for par in ${{ inputs.videos }}; do
+            nome="${par%%=*}"; id="${par#*=}"
+            curl -sL -o "posts/05_reels/$nome.mp4" "https://drive.usercontent.google.com/download?id=$id&export=download&confirm=t"
+            file "posts/05_reels/$nome.mp4"
+            ffprobe -v error -show_entries format=duration:stream=codec_name,width,height,r_frame_rate -of compact "posts/05_reels/$nome.mp4" > "reels_info/$nome.info.txt"
+            mkdir -p "reels_info/$nome"
+            ffmpeg -v error -i "posts/05_reels/$nome.mp4" -vf "fps=1/4,scale=360:-1" "reels_info/$nome/q%02d.jpg"
+          done
+          python - <<'PY'
+          import glob, os
+          from faster_whisper import WhisperModel
+          m = WhisperModel("small", device="cpu", compute_type="int8")
+          for v in sorted(glob.glob("posts/05_reels/*.mp4")):
+              nome = os.path.basename(v)[:-4]
+              seg, _ = m.transcribe(v, language="pt")
+              open(f"reels_info/{nome}.txt", "w").write("\n".join(f"[{s.start:.0f}s] {s.text.strip()}" for s in seg))
+          PY
+          ls -la posts/05_reels
+      - name: Salvar no repositório
+        run: |
+          git config user.name "agendador-instagram"
+          git config user.email "actions@users.noreply.github.com"
+          git add posts/05_reels reels_info
+          git commit -m "Importa Reels do Drive" && git push

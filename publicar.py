@@ -84,8 +84,14 @@ def main():
     ig, _ = conta()
     for p in devidos[:MAX_POR_RODADA]:
         url = f"{os.environ['IMG_BASE']}/{urllib.parse.quote(p['arquivo'])}"
-        c = chamar("POST", f"{ig}/media", image_url=url, caption=p["legenda"])
-        for _ in range(30):
+        if p["arquivo"].lower().endswith(".mp4"):
+            c = chamar("POST", f"{ig}/media", media_type="REELS", video_url=url,
+                       caption=p["legenda"], share_to_feed="true")
+            tentativas = 120   # vídeo demora mais para processar (até 10 min)
+        else:
+            c = chamar("POST", f"{ig}/media", image_url=url, caption=p["legenda"])
+            tentativas = 30
+        for _ in range(tentativas):
             st = chamar("GET", c["id"], fields="status_code").get("status_code")
             if st == "FINISHED":
                 break
