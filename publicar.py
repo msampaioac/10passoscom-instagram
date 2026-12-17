@@ -6,7 +6,18 @@ Variáveis: IG_TOKEN (token do Instagram, guardado como segredo no GitHub),
 """
 import csv, json, os, sys, time, datetime, urllib.request, urllib.parse
 
-API = "https://graph.instagram.com/v24.0"
+IG_ID_FIXO = "17841470691727084"  # @10passoscom
+def _api():
+    # Token do Instagram (IG...) usa graph.instagram.com; token da Meta/Facebook (EAA...) usa graph.facebook.com
+    t = os.environ.get("IG_TOKEN", "")
+    return "https://graph.facebook.com/v24.0" if t.startswith("EAA") else "https://graph.instagram.com/v24.0"
+
+def conta():
+    if os.environ.get("IG_TOKEN", "").startswith("EAA"):
+        d = chamar("GET", IG_ID_FIXO, fields="id,username")
+        return d["id"], d.get("username")
+    d = chamar("GET", "me", fields="user_id,username")
+    return d["user_id"], d.get("username")
 AGENDA, FEITOS = "agenda.csv", "publicados.csv"
 MAX_ATRASO_H = 20   # não publica post atrasado mais que isso (evita rajada)
 MAX_POR_RODADA = 2
@@ -14,7 +25,7 @@ MAX_POR_RODADA = 2
 def chamar(metodo, caminho, **params):
     params["access_token"] = os.environ["IG_TOKEN"]
     dados = urllib.parse.urlencode(params).encode()
-    url = f"{API}/{caminho}"
+    url = f"{_api()}/{caminho}"
     if metodo == "GET":
         req = urllib.request.Request(url + "?" + dados.decode())
     else:
@@ -65,13 +76,12 @@ def main():
         for p in devidos[:MAX_POR_RODADA]:
             print(f"[teste] publicaria {p['id']}: {base}/{p['arquivo']}")
         if os.environ.get("IG_TOKEN"):
-            eu = chamar("GET", "me", fields="user_id,username")
-            print(f"[teste] token válido para @{eu.get('username')}")
+            _, nome = conta()
+            print(f"[teste] token válido para @{nome}")
         return
     if not devidos:
         return
-    eu = chamar("GET", "me", fields="user_id,username")
-    ig = eu["user_id"]
+    ig, _ = conta()
     for p in devidos[:MAX_POR_RODADA]:
         url = f"{os.environ['IMG_BASE']}/{urllib.parse.quote(p['arquivo'])}"
         c = chamar("POST", f"{ig}/media", image_url=url, caption=p["legenda"])
