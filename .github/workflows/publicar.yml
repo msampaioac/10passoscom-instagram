@@ -3,7 +3,9 @@ name: Publicar no Instagram
 on:
   schedule:
     # 9h, 12h, 15h e 18h de Brasília (7h, 10h, 13h, 16h no Acre) = 12h, 15h, 18h e 21h UTC
-    - cron: "3,18,33,48 12,15,18,21 * * *"
+    # A cada 10 min o dia todo: o GitHub atrasa ou pula execucoes agendadas.
+    # O script so publica o que ja venceu (ate 20h de atraso), sem repetir.
+    - cron: "*/10 * * * *"
   workflow_dispatch:
     inputs:
       teste:
