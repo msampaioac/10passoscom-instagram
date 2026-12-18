@@ -21,12 +21,13 @@ jobs:
       - name: Baixar vídeos, tirar quadros e transcrever o áudio
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
-          pip install -q faster-whisper
+          pip install -q faster-whisper gdown
           mkdir -p posts/05_reels reels_info
           for par in ${{ inputs.videos }}; do
             nome="${par%%=*}"; id="${par#*=}"
-            curl -sL -o "posts/05_reels/$nome.mp4" "https://drive.usercontent.google.com/download?id=$id&export=download&confirm=t"
+            gdown -q "$id" -O "posts/05_reels/$nome.mp4" || curl -sL -o "posts/05_reels/$nome.mp4" "https://drive.usercontent.google.com/download?id=$id&export=download&confirm=t"
             file "posts/05_reels/$nome.mp4"
+            if file "posts/05_reels/$nome.mp4" | grep -q HTML; then grep -o '<title>[^<]*' "posts/05_reels/$nome.mp4" | head -1; exit 1; fi
             ffprobe -v error -show_entries format=duration:stream=codec_name,width,height,r_frame_rate -of compact "posts/05_reels/$nome.mp4" > "reels_info/$nome.info.txt"
             mkdir -p "reels_info/$nome"
             ffmpeg -v error -i "posts/05_reels/$nome.mp4" -vf "fps=1/4,scale=360:-1" "reels_info/$nome/q%02d.jpg"
