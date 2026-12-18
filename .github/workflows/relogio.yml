@@ -1,0 +1,58 @@
+name: Relogio do agendador
+
+# O cron do GitHub atrasa ou pula execucoes neste repositorio.
+# Este "relogio" espera ate o proximo horario de post (12:05, 15:05, 18:05
+# e 21:05 UTC = 7h, 10h, 13h e 16h no Acre), dispara o "Publicar no
+# Instagram" de verdade e depois dispara a si mesmo para o proximo horario.
+# Cada execucao espera no maximo 5h30 (limite do GitHub e de 6h por job).
+# O cron abaixo so religa a corrente se ela parar; o grupo de concorrencia
+# garante que fique so uma corrente.
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 */2 * * *"
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: relogio-agendador
+  cancel-in-progress: false
+
+jobs:
+  esperar-e-publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - name: Esperar o proximo horario
+        id: espera
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import datetime as dt
+          agora = dt.datetime.now(dt.timezone.utc)
+          alvos = []
+          for d in (0, 1):
+              dia = (agora + dt.timedelta(days=d)).date()
+              for h in (12, 15, 18, 21):
+                  alvos.append(dt.datetime(dia.year, dia.month, dia.day, h, 5, tzinfo=dt.timezone.utc))
+          prox = min(a for a in alvos if a > agora + dt.timedelta(minutes=1))
+          espera = min((prox - agora).total_seconds(), 5.5 * 3600)
+          print(f"segundos={int(espera)}")
+          print(f"chega={'sim' if espera < 5.5 * 3600 else 'nao'}")
+          print(f"alvo={prox.isoformat()}")
+          PY
+          cat "$GITHUB_OUTPUT"
+      - name: Dormir
+        run: sleep ${{ steps.espera.outputs.segundos }}
+      - name: Disparar a publicacao
+        if: steps.espera.outputs.chega == 'sim'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run publicar.yml --repo "${{ github.repository }}" --ref main -f teste=false
+      - name: Agendar o proximo horario
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run relogio.yml --repo "${{ github.repository }}" --ref main
