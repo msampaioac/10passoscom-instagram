@@ -1,7 +1,21 @@
 # Padrão de produção de Reels educativos para MEI
 
-**Versão:** 1.0 · 19/12/2026  
+**Versão:** 1.1 · 19/12/2026  
 **Objetivo:** transformar o aprendizado das edições de vídeos sobre planejamento estratégico, identidade empresarial e dores do microempreendedor individual em um padrão repetível de roteiro, edição, revisão e entrega.
+
+## 0. Regra permanente: aprendizado cumulativo
+
+**Antes de produzir qualquer novo vídeo, consultar a versão mais recente deste guia e os aprendizados do vídeo imediatamente anterior.** A produção parte do padrão acumulado, não de um modelo genérico novo. Manter tudo que funcionou e foi aprovado (look selecionado, legibilidade, ritmo, paleta, sincronização, visualizações claras, estilo e restrições editoriais), adaptando apenas ao novo tema e às instruções explícitas do solicitante.
+
+A cada vídeo ou revisão concluída:
+
+1. Identificar o que funcionou, o que foi solicitado como correção e quais decisões são reutilizáveis.
+2. Incorporar as correções ao padrão antes de começar o próximo vídeo; não repetir uma falha já corrigida.
+3. Atualizar o histórico de aprendizados e versionar o guia no GitHub. Registrar limitações de revisão ou gênese dos materiais quando relevantes.
+4. Usar o checklist deste guia na produção e na entrega. Não regenerar gravações válidas só para aprimorar legendas, imagens ou gráficos.
+5. Em conflito, a orientação explícita para o vídeo atual prevalece; registrar exceções sem apagar o padrão geral. Não publicar nem trocar avatar/look sem autorização.
+
+Assim, cada entrega é uma evolução cumulativa da anterior, com consistência editorial e melhora contínua.
 
 ## 1. Direção editorial
 
@@ -96,7 +110,7 @@ Aplicar o conceito de planejamento estratégico em seguida: conhecer mercado e o
 - [ ] MP4 vertical Full HD conferido e versão final salva.
 - [ ] Sem divulgação de produto nem postagem automática sem autorização.
 
-## 7. Histórico do aprendizado
+## 7. Histórico do aprendizado (atualização contínua)
 
 | Referência | Aprendizado incorporado |
 |---|---|
