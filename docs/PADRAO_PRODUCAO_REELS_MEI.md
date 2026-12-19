@@ -1,6 +1,6 @@
 # Padrão de produção de Reels educativos para MEI
 
-**Versão:** 1.1 · 19/12/2026  
+**Versão:** 1.2 · 19/12/2026  
 **Objetivo:** transformar o aprendizado das edições de vídeos sobre planejamento estratégico, identidade empresarial e dores do microempreendedor individual em um padrão repetível de roteiro, edição, revisão e entrega.
 
 ## 0. Regra permanente: aprendizado cumulativo
@@ -117,5 +117,6 @@ Aplicar o conceito de planejamento estratégico em seguida: conhecer mercado e o
 | Planejamento estratégico para o MEI | O look de consultor precisa ser explicitamente conferido; não presumir que o visual desejado foi aplicado. |
 | Identidade forte para o MEI — Comece pelo Porquê | Legendas maiores; capa oficial na citação; Círculo Dourado em etapas; substituir cartões abstratos pela metáfora das fachadas idênticas. Versão revisada: 27 s. |
 | Dor do MEI — Planejamento estratégico | Apresentar dados estatísticos em gráficos proporcionais com fonte; imagens realistas da dor e das ações de gestão; exemplo visual de meta versus realizado. Edição final: 43 s, Full HD vertical. |
+| Pandemia — Planejamento estratégico e gestão de riscos | Contextualizar os fechamentos definitivos estimados pelo IBGE na primeira quinzena de junho de 2020: todas as causas de encerramento, não exclusivamente a pandemia nem especificamente MEIs. Mostrar os denominadores separadamente. Distinguir imagem ilustrativa de registro histórico. Explicar gestão de riscos em três passos concretos: queda nas vendas, reserva financeira e canais alternativos de venda. Usar fotos licenciadas ([Pexels](https://www.pexels.com/license/)) e preservar a gravação válida. Edição final: 33 s, Full HD vertical; revisão por quadros e análise técnica de áudio. |
 
 Este guia documenta o padrão editorial; não contém mídias, credenciais, identificadores privados nem alterações na automação ou na agenda de publicações.
