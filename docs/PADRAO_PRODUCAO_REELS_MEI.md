@@ -1,0 +1,107 @@
+# Padrão de produção de Reels educativos para MEI
+
+**Versão:** 1.0 · 19/12/2026  
+**Objetivo:** transformar o aprendizado das edições de vídeos sobre planejamento estratégico, identidade empresarial e dores do microempreendedor individual em um padrão repetível de roteiro, edição, revisão e entrega.
+
+## 1. Direção editorial
+
+- Público prioritário: microempreendedor individual (MEI), com linguagem simples, respeitosa, prática e orientada à tomada de decisão.
+- Gancho nos primeiros segundos: uma situação concreta que o empreendedor reconheça (por exemplo, trabalhar o dia inteiro e não saber quanto sobrou no fim do mês).
+- Desenvolver o problema com evidências ou exemplos, apresentar uma solução aplicável e encerrar com uma síntese memorável.
+- Para temas de gestão, mostrar **como** a ferramenta ajuda a resolver a dor — não apenas definir o conceito.
+- Manter conteúdo educativo, sem publicidade ou menção a produtos/serviços enquanto não houver autorização específica.
+- Roteiro de aproximadamente 30 a 40 segundos; preservar a duração natural da fala, sem acelerar artificialmente para cumprir um número exato.
+
+### Estrutura sugerida
+
+| Etapa | Plano para ~40 s | Função |
+|---|---:|---|
+| Gancho | 0–7 s | Identificação com a dor |
+| Evidência | 7–17 s | Dados verificáveis e visualização clara |
+| Solução | 17–31 s | Explicar ações concretas e suas consequências |
+| Síntese | 31–40 s | Encerramento em primeira pessoa, com frase de impacto |
+
+Os tempos são referências de planejamento. A edição final segue as falas e os tempos reais da gravação.
+
+## 2. Apresentador e direção de arte
+
+- Usar o avatar/look explicitamente aprovado, preferencialmente com aparência de consultor de negócios, vestuário profissional e ambiente compatível (estúdio ou escritório de consultoria).
+- Confirmar separadamente o look e o roteiro antes de iniciar gravação. Não substituir o avatar silenciosamente.
+- Preservar voz autorizada, enquadramento original, fundo e ritmo natural. Alterar roupa ou cenário somente quando solicitado.
+- Usar formato **9:16, 1080 × 1920, MP4 (H.264/AAC)**, adequado a Reels. Preservar a cadência nativa da gravação.
+- Identidade editorial: fundo azul-marinho profundo, tipografia branca de alto contraste, verde-esmeralda para palavras-chave e números, dourado pontual para metas ou comparações quando necessário. Referência de cores: `#102737`, `#F4F7F3`, `#59E2AB`, `#E8C775`.
+- Evitar poluição visual, interfaces que se assemelhem a slides carregados, textos pequenos e animações meramente decorativas.
+
+## 3. Legendas
+
+- Legendar toda a fala, sincronizando as entradas e saídas com os tempos reais do áudio (SRT/alinhamento).
+- Usar fonte sem serifa e em negrito, branca com contorno escuro/sombra leve. Referência em 1080 × 1920: aproximadamente 76–90 px, adaptados ao comprimento da frase.
+- Destacar uma palavra ou expressão relevante por trecho em verde-esmeralda: MEI, propósito, custos, demanda, metas, resultados, decisões.
+- Preferir blocos curtos, com no máximo duas linhas sempre que possível; não cobrir o rosto, a informação principal do gráfico nem as áreas de interface das redes sociais.
+- Manter a legenda no centro horizontal da área segura; em gravações de estúdio, abaixo do rosto, e em infográficos, abaixo da evidência. Ajustar o posicionamento conforme cada tomada.
+- Conferir ortografia, pontuação, acentuação e representação dos percentuais (25,5%, 23,1%).
+
+## 4. Imagens e animações: clareza antes de decoração
+
+Cada imagem deve traduzir algo que está sendo falado. Evitar cartões abstratos ou elementos que exijam interpretação extra.
+
+**Aprendizado da sequência “Sem identidade”:** em vez de cinco cartões indistintos, utilizar três fachadas comerciais idênticas, identificando a empresa central com uma seta e as laterais como concorrentes. A conclusão é visualmente imediata: “O cliente não vê diferença”. Trata-se de um exemplo didático, não de uma estatística.
+
+**Aprendizado da sequência de propósito:** quando houver referência a um livro, inserir a capa oficial da edição citada no momento da fala, em canto que não obstrua o rosto, com identificação de autoria/editora. O diagrama Por quê → Como → O quê deve revelar suas partes progressivamente e com nomes legíveis. Utilizar fontes confiáveis e imagens cuja utilização esteja autorizada; não usar uma capa inventada como se fosse a real.
+
+**Aprendizado da sequência de dor:** utilizar imagens profissionais, realistas e coerentes com a rotina de pequenos negócios, por exemplo:
+
+- Empreendedor verificando contas e calculadora ao fim do mês.
+- Proprietário de pequeno comércio ouvindo um cliente para entender o mercado.
+- Empreendedor registrando prioridades, recursos e metas em um plano de ação.
+
+Intercalar imagens com o apresentador em tela cheia, com movimento suave e sem reutilizar a mesma imagem em intervalos distintos. Imagens geradas ou ilustrativas não são evidência documental de uma empresa real. Usar visualização clara e simples, com uma informação dominante por cena.
+
+## 5. Estatísticas e evidências
+
+- Pesquisar fontes primárias/autoritativas (Sebrae, IBGE, FGV etc.) e verificar população, período, pergunta/indicador e significado antes de escrever o roteiro.
+- Não confundir dados de MEI com os de todas as micro e pequenas empresas. Não somar percentuais de respostas possivelmente sobrepostas nem extrapolar causalidade.
+- Mostrar cada percentual em tamanho grande, acompanhado do seu significado e da fonte/data na mesma tela. Em gráficos de percentuais, usar escala de 0% a 100% e preenchimento proporcional; comunicar uma estatística por vez quando possível.
+- Diferenciar dado verificado de exemplo hipotético, colocando a indicação “Exemplo ilustrativo” em comparações fictícias de meta e realizado.
+- Quando a pesquisa não sustentar uma afirmação, reescrever ou retirar a afirmação.
+
+### Exemplo aplicado: dor do MEI
+
+Na [Sondagem Econômica do MEI divulgada pelo Sebrae em 30/06/2025](https://agenciasebrae.com.br/economia-e-politica/otimismo-marca-o-mes-de-maio-entre-microempreendedores-individuais/), referente a maio de 2025, os MEIs apontaram como fatores limitativos o custo financeiro (25,5%) e a demanda insuficiente (23,1%). Apresentar os valores separadamente, com fonte “Sebrae · maio de 2025”, e esclarecer que são obstáculos declarados na pesquisa — não taxas de fechamento de empresas.
+
+Aplicar o conceito de planejamento estratégico em seguida: conhecer mercado e oportunidades, definir metas de vendas, organizar recursos, acompanhar resultados e ajustar as ações. A comparação entre vendas planejadas e realizadas pode ser visualizada por barras, explicitamente como exemplo ilustrativo.
+
+## 6. Fluxo operacional e controle de qualidade
+
+1. Definir tema, público, objetivo, duração aproximada e formato.
+2. Pesquisar e validar os dados; propor roteiro e direção visual.
+3. Confirmar look escolhido e roteiro antes de gerar a fala. Verificar disponibilidade da geração.
+4. Preparar imagens e gráficos vinculados às frases do roteiro; guardar referências e fontes.
+5. Renderizar a fala e compor imagens, infográficos, legendas e trilha discreta conforme os tempos reais. Preservar áudio e lip sync.
+6. Revisar a montagem em tamanho de celular: legibilidade, hierarquia, compreensão sem ambiguidade, transições, sincronismo, áudio e ausência de cortes de fala. Conferir especialmente o início, os números, a explicação visual e a conclusão.
+7. Corrigir problemas em edição, sem consumir uma nova geração de avatar se a gravação continua válida. Caso falte saldo, preservar os materiais e solicitar autorização antes de qualquer nova gravação.
+8. Exportar, verificar dimensões, duração, reprodução e áudio; salvar como versão identificável, sem apagar versões anteriores. Informar se a revisão se limitou a quadros e análise técnica de áudio, em vez de afirmar que houve escuta integral.
+9. Entregar o vídeo final para aprovação. Não publicar nem alterar agenda de publicações sem solicitação específica.
+
+### Checklist de aceitação
+
+- [ ] Look profissional aprovado.
+- [ ] Roteiro aprovado, com gancho, dor, solução e encerramento.
+- [ ] Estatísticas verificadas e contextualizadas.
+- [ ] Legendas grandes, legíveis, sincronizadas e com palavras de destaque.
+- [ ] Imagens concretas e profissionais que explicam a fala.
+- [ ] Gráficos e comparações legíveis; resultados hipotéticos rotulados.
+- [ ] Capa oficial identificada quando houver citação de livro.
+- [ ] Voz, contexto e duração natural preservados; trilha sem competir com a fala.
+- [ ] MP4 vertical Full HD conferido e versão final salva.
+- [ ] Sem divulgação de produto nem postagem automática sem autorização.
+
+## 7. Histórico do aprendizado
+
+| Referência | Aprendizado incorporado |
+|---|---|
+| Planejamento estratégico para o MEI | O look de consultor precisa ser explicitamente conferido; não presumir que o visual desejado foi aplicado. |
+| Identidade forte para o MEI — Comece pelo Porquê | Legendas maiores; capa oficial na citação; Círculo Dourado em etapas; substituir cartões abstratos pela metáfora das fachadas idênticas. Versão revisada: 27 s. |
+| Dor do MEI — Planejamento estratégico | Apresentar dados estatísticos em gráficos proporcionais com fonte; imagens realistas da dor e das ações de gestão; exemplo visual de meta versus realizado. Edição final: 43 s, Full HD vertical. |
+
+Este guia documenta o padrão editorial; não contém mídias, credenciais, identificadores privados nem alterações na automação ou na agenda de publicações.
