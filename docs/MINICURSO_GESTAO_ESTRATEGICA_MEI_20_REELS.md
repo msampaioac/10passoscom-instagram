@@ -1,13 +1,13 @@
 # Minicurso gratuito de gestão estratégica para o MEI
 
 **Série:** Do MEI à empresa de sucesso  
-**Versão:** 1.1 · 19/12/2026  
+**Versão:** 1.2 · 19/12/2026  
 **Formato:** 20 Reels de aproximadamente 60 segundos, 9:16, 1080 × 1920.  
 **Público:** microempreendedores individuais.  
 **Status:** roteiros e descrições documentados; nenhum dos 20 vídeos produzido ou agendado nesta etapa. A inclusão ocorrerá após geração da versão final de cada aula.
 **Publicação:** uma aula diária às 06:00 no Acre (08:00 Brasília, 11:00 UTC), uma hora antes do primeiro post já existente, em ordem de 01/20 a 20/20.
 
-Objetivo: ensinar identidade empresarial, reconhecer dores e possíveis causas, aplicar planejamento estratégico, organizar resultados, preparar a continuidade e evolução do negócio. Cada aula tem objetivo, texto narrado, orientação visual e descrição pronta para Instagram, com exatamente cinco hashtags.
+Objetivo: ensinar identidade empresarial, reconhecer dores e possíveis causas, aplicar planejamento estratégico, organizar resultados, preparar a continuidade e evolução do negócio. Cada aula tem objetivo, texto narrado, orientação visual e descrição para Instagram em formato de miniaula escrita, com dor, motivo, orientação, exercício prático e exatamente cinco hashtags.
 
 Aplicar a [Skill de produção cumulativa](PADRAO_PRODUCAO_REELS_MEI.md). Usar look profissional de consultor e cenário de escritório, após confirmação do avatar. Legendas legíveis e sincronizadas, imagens profissionais/licenciadas, gráficos proporcionalmente corretos, fontes no vídeo e na descrição quando houver estatísticas. Sem publicidade do GePro. As referências temporais são aproximações; ajustar ao ritmo real da voz sem acelerar artificialmente. Enviar apenas o vídeo final de cada nova aula ao agendador do perfil @10passoscom, junto com sua descrição, conforme a seção 5.2 da Skill. Preservar os quatro posts atuais e não incluir vídeos anteriores ao minicurso.
 
@@ -60,7 +60,23 @@ A identidade empresarial começa quando você consegue explicar o que torna seu 
 
 Vídeo 01/20 - Minicurso gratuito de gestão estratégica para o MEI.
 
-Sua empresa é mais do que um CNPJ e um logotipo. Aprenda o que é identidade empresarial e descubra três características pelas quais deseja ser reconhecido pelos clientes. Comece hoje a construir um negócio com direção própria.
+Sua empresa tem identidade ou apenas um CNPJ?
+
+Muitos empreendedores enfrentam dificuldades para conquistar clientes, fidelizar consumidores e se diferenciar da concorrência. Frequentemente, acreditam que o problema está apenas no preço ou na falta de divulgação, quando uma das possíveis causas é a ausência de uma identidade empresarial clara.
+
+Ter identidade empresarial vai muito além de possuir um nome, um logotipo ou um CNPJ. Significa compreender quem sua empresa é, por que ela existe, quais princípios orientam suas decisões e qual valor entrega aos clientes.
+
+Quando essa identidade está bem definida, fica mais fácil direcionar suas estratégias, comunicar seus diferenciais e construir relacionamentos de confiança com o mercado.
+
+Exercício prático:
+
+1. Qual problema minha empresa resolve?
+2. Por que meus clientes deveriam escolher meu negócio?
+3. Quais três características desejo que sejam associadas à minha empresa?
+
+Escreva suas respostas. Elas serão o ponto de partida para a construção da sua identidade empresarial e do seu planejamento estratégico.
+
+Lembre-se: ser pequeno não significa pensar pequeno.
 
 #MEI #IdentidadeEmpresarial #PlanejamentoEstrategico #Empreendedorismo #GestaoEmpresarial
 
@@ -90,7 +106,18 @@ Quanto mais claro for seu propósito, mais fácil será orientar suas decisões 
 
 Vídeo 02/20 - Minicurso gratuito de gestão estratégica para o MEI.
 
-Qual é a razão de existir do seu negócio, além do dinheiro? Conheça o princípio do Círculo Dourado, inspirado no livro Comece pelo Porquê, de Simon Sinek, e exercite a definição do seu propósito.
+Por que sua empresa existe?
+
+Quando um negócio se limita a vender, pode acabar aceitando qualquer oportunidade e comunicando apenas preço. Isso dificulta a construção de uma identidade que tenha significado para o cliente.
+
+Em Comece pelo Porquê, Simon Sinek propõe refletir sobre o propósito antes de falar sobre produtos. O porquê é a razão de existir, o como é a maneira de entregar valor e o quê é aquilo que se oferece.
+
+Exercício prático:
+1. Que transformação desejo proporcionar ao cliente?
+2. Como entrego essa transformação?
+3. Qual produto ou serviço representa esse propósito?
+
+Complete: “Minha empresa existe para ajudar [público] a [benefício]”. Use essa declaração para orientar suas decisões. Propósito e lucro são complementares: um orienta a criação de valor e o outro sustenta o negócio.
 
 #MEI #PropositoEmpresarial #ComecePeloPorque #IdentidadeEmpresarial #Empreendedorismo
 
@@ -122,7 +149,18 @@ Uma missão bem definida transforma o trabalho diário em uma direção comum.
 
 Vídeo 03/20 - Minicurso gratuito de gestão estratégica para o MEI.
 
-Uma missão bem definida orienta as decisões do seu negócio. Descubra como criar uma frase simples que explique o que sua empresa faz, para quem trabalha e qual benefício entrega.
+O que é a missão de uma empresa?
+
+Se você tem dificuldade para decidir o que oferecer, para quem vender ou como orientar seu atendimento, talvez ainda não tenha definido claramente o compromisso central do negócio.
+
+A missão empresarial descreve o que a empresa entrega hoje, a quem atende e qual benefício oferece. Não é apenas uma frase institucional: serve para escolher produtos, serviços e padrões de qualidade.
+
+Exercício prático:
+1. Liste o que você faz de melhor.
+2. Identifique seu público prioritário.
+3. Descreva a necessidade que resolve.
+
+Una as respostas em uma frase simples e compare suas ações atuais com essa missão. Se não estiverem alinhadas, avalie o que precisa mudar.
 
 #MEI #MissaoEmpresarial #IdentidadeEmpresarial #GestaoEmpresarial #PlanejamentoEstrategico
 
@@ -156,7 +194,18 @@ A visão transforma uma vontade de crescer em uma direção estratégica.
 
 Vídeo 04/20 - Minicurso gratuito de gestão estratégica para o MEI.
 
-Onde sua empresa estará daqui a três anos? Aprenda a definir uma visão de futuro que ajude a transformar a vontade de crescer em decisões concretas no presente.
+Onde você quer que sua empresa esteja no futuro?
+
+Trabalhar muito sem saber o que deseja construir pode levar a investimentos dispersos e decisões guiadas apenas pelas urgências do dia a dia.
+
+A visão empresarial representa uma situação futura desejada. Ela ajuda a orientar prioridades, capacitação e investimentos. Deve ser clara e compatível com a realidade do negócio.
+
+Exercício prático:
+1. Imagine seu negócio daqui a três anos.
+2. Como gostaria que ele fosse reconhecido?
+3. Que capacidade ou resultado precisaria desenvolver?
+
+Escreva uma visão em uma frase e escolha um primeiro passo para este trimestre. A visão orienta a direção; metas e indicadores permitem acompanhar a evolução.
 
 #MEI #VisaoEmpresarial #PlanejamentoEstrategico #CrescimentoEmpresarial #Empreendedorismo
 
@@ -190,7 +239,18 @@ Valores praticados ajudam a construir confiança.
 
 Vídeo 05/20 - Minicurso gratuito de gestão estratégica para o MEI.
 
-Os valores da sua empresa precisam aparecer nas atitudes, não apenas nas palavras. Escolha três princípios e transforme cada um em um comportamento que possa ser percebido pelos seus clientes.
+Quais são os valores da sua empresa?
+
+Quando o atendimento e as decisões mudam conforme a pressa ou a circunstância, o consumidor pode ter dificuldade para confiar no que sua empresa promete.
+
+Valores são princípios que orientam decisões e comportamentos. Transparência significa informar condições e prazos antes de fechar uma venda. Qualidade significa estabelecer critérios de entrega, inclusive quando corrigir um erro dá trabalho.
+
+Exercício prático:
+1. Escolha três valores indispensáveis.
+2. Escreva uma atitude concreta para cada valor.
+3. Identifique uma prática que contradiz esses princípios e planeje corrigi-la.
+
+Uma identidade forte não depende apenas do que a empresa diz, mas daquilo que faz.
 
 #MEI #ValoresEmpresariais #IdentidadeEmpresarial #AtendimentoAoCliente #GestaoEmpresarial
 
@@ -222,13 +282,22 @@ Você não precisa ser a melhor empresa para todo mundo. Precisa entregar valor 
 
 Vídeo 06/20 - Minicurso gratuito de gestão estratégica para o MEI.
 
-Por que o cliente compraria de você, e não de um concorrente? Aprenda a identificar seu público, a necessidade que resolve e o diferencial capaz de fortalecer seu posicionamento.
+Por que o cliente deveria escolher você?
+
+Quando o consumidor percebe produtos e serviços como equivalentes, pode escolher simplesmente pelo preço. Para sair dessa comparação, identifique e comunique uma proposta de valor real.
+
+Posicionamento é o lugar que você deseja ocupar na percepção do seu público. Uma costureira que atende profissionais com pouco tempo pode se especializar em ajustes rápidos e confiáveis.
+
+Exercício prático:
+1. Identifique quem você atende melhor.
+2. Descubra qual necessidade esse cliente mais valoriza.
+3. Defina um diferencial que consegue entregar consistentemente.
+
+Teste a proposta em conversas reais com clientes. Diferenciar-se não é prometer mais; é comunicar um benefício relevante e cumprir o que promete.
 
 #MEI #PosicionamentoEstrategico #Diferenciacao #ValorAoCliente #Empreendedorismo
 
 ---
-
-## Módulo 2 — As dores do empreendedor
 
 ### Reel 07/20 — Você está preso em uma guerra de preços?
 
@@ -259,9 +328,20 @@ Competir por valor não significa ignorar o preço. Significa oferecer motivos p
 
 Vídeo 07/20 - Minicurso gratuito de gestão estratégica para o MEI.
 
-A concorrência no setor foi apontada como obstáculo por 22,1% dos MEIs na sondagem do Sebrae de maio de 2025. Descubra como investigar seus diferenciais antes de recorrer a descontos.
+Você está preso em uma guerra de preços?
 
-Fonte: [Sebrae — Sondagem Econômica do MEI, maio de 2025 (divulgada em 30/06/2025)](https://agenciasebrae.com.br/economia-e-politica/otimismo-marca-o-mes-de-maio-entre-microempreendedores-individuais/).
+Em maio de 2025, 22,1% dos MEIs consultados na sondagem do Sebrae apontaram a concorrência no setor como fator limitativo. O dado não prova que a falta de identidade seja a única causa.
+
+Quando o público não percebe uma diferença relevante, o desconto pode parecer a única saída. Antes de reduzir seu preço, avalie qualidade, prazo, especialização, conveniência e atendimento.
+
+Exercício prático:
+1. Pergunte a três clientes por que compram de você.
+2. Compare as respostas com aquilo que divulga.
+3. Escolha um diferencial comprovável para comunicar, sem perder controle dos custos.
+
+Preço faz parte da decisão de compra, mas não precisa ser o único argumento de venda.
+
+Fonte: Sebrae — Sondagem Econômica do MEI, maio de 2025 (divulgada em 30/06/2025): https://agenciasebrae.com.br/economia-e-politica/otimismo-marca-o-mes-de-maio-entre-microempreendedores-individuais/
 
 #MEI #Concorrencia #ValorPercebido #PosicionamentoEstrategico #GestaoEmpresarial
 
@@ -295,7 +375,18 @@ Uma identidade forte precisa ser percebida em cada experiência, não apenas na 
 
 Vídeo 08/20 - Minicurso gratuito de gestão estratégica para o MEI.
 
-Conquistar clientes é importante, mas oferecer uma experiência consistente ajuda a construir relacionamentos duradouros. Conheça três momentos do atendimento que merecem um padrão claro.
+Por que seus clientes não voltam?
+
+Conquistar clientes exige esforço. Quando poucos retornam, a causa pode estar na experiência: atrasos, falta de clareza, qualidade inconsistente ou ausência de acompanhamento.
+
+Uma identidade empresarial clara ajuda a transformar a promessa da marca em padrões de atendimento. O cliente precisa entender o que pode esperar antes, durante e depois da compra.
+
+Exercício prático:
+1. Registre o padrão para responder ao primeiro contato.
+2. Defina o que caracteriza uma entrega bem-feita.
+3. Peça uma avaliação simples após a venda e anote o que melhorar.
+
+Faça pequenas correções a cada semana. Fidelização é construída com valor percebido, boas experiências e confiança.
 
 #MEI #ExperienciaDoCliente #Fidelizacao #AtendimentoAoCliente #IdentidadeEmpresarial
 
@@ -330,9 +421,20 @@ Antes de investir mais para vender, certifique-se de que está oferecendo a solu
 
 Vídeo 09/20 - Minicurso gratuito de gestão estratégica para o MEI.
 
-Em maio de 2025, 23,1% dos MEIs apontaram a demanda insuficiente como obstáculo (Sebrae). Nesta aula, aprenda a investigar o que seus clientes realmente precisam antes de investir mais em divulgação.
+Por que você não consegue vender o suficiente?
 
-Fonte: [Sebrae — Sondagem Econômica do MEI, maio de 2025 (divulgada em 30/06/2025)](https://agenciasebrae.com.br/economia-e-politica/otimismo-marca-o-mes-de-maio-entre-microempreendedores-individuais/).
+Em maio de 2025, 23,1% dos MEIs apontaram demanda insuficiente como fator limitativo na sondagem do Sebrae. Vender pouco pode envolver público, oferta, comunicação, preço ou mudanças externas.
+
+O planejamento estratégico ajuda a investigar essas hipóteses antes de gastar mais com divulgação.
+
+Exercício prático:
+1. Converse com cinco clientes atuais ou potenciais.
+2. Pergunte o que precisam, o que valorizam e por que compram ou não.
+3. Escolha uma melhoria na oferta, teste durante algumas semanas e compare o resultado.
+
+Evite interpretar toda queda nas vendas como falta de divulgação. Conhecer o mercado é parte fundamental da estratégia comercial.
+
+Fonte: Sebrae — Sondagem Econômica do MEI, maio de 2025 (divulgada em 30/06/2025): https://agenciasebrae.com.br/economia-e-politica/otimismo-marca-o-mes-de-maio-entre-microempreendedores-individuais/
 
 #MEI #Vendas #PesquisaDeMercado #PlanejamentoEstrategico #Empreendedorismo
 
@@ -367,15 +469,24 @@ Faturar não é a mesma coisa que lucrar. Conhecer essa diferença pode melhorar
 
 Vídeo 10/20 - Minicurso gratuito de gestão estratégica para o MEI.
 
-Faturamento não é lucro. Em maio de 2025, o custo financeiro foi apontado como obstáculo por 25,5% dos MEIs (Sebrae). Aprenda a organizar seus números e conhecer melhor o resultado do seu negócio.
+Você trabalha muito, mas não sobra dinheiro?
 
-Fonte: [Sebrae — Sondagem Econômica do MEI, maio de 2025 (divulgada em 30/06/2025)](https://agenciasebrae.com.br/economia-e-politica/otimismo-marca-o-mes-de-maio-entre-microempreendedores-individuais/).
+Em maio de 2025, 25,5% dos MEIs apontaram o custo financeiro como fator limitativo, segundo o Sebrae. Conhecer os números do próprio negócio é o primeiro passo para decidir melhor.
+
+Faturamento corresponde às vendas; lucro é o resultado após custos e despesas. O caixa também depende dos prazos de recebimento e pagamento.
+
+Exercício prático:
+1. Separe registros pessoais e empresariais.
+2. Anote receitas, custos, despesas e prazos de pagamento.
+3. Calcule o resultado do período e confira o caixa disponível.
+
+Use as informações para avaliar preços, gastos e metas. Se precisar contratar crédito ou reorganizar dívidas, procure orientação contábil ou financeira adequada.
+
+Fonte: Sebrae — Sondagem Econômica do MEI, maio de 2025 (divulgada em 30/06/2025): https://agenciasebrae.com.br/economia-e-politica/otimismo-marca-o-mes-de-maio-entre-microempreendedores-individuais/
 
 #MEI #GestaoFinanceira #Lucro #ControleFinanceiro #PlanejamentoEstrategico
 
 ---
-
-## Módulo 3 — Planejamento estratégico na prática
 
 ### Reel 11/20 — O que é planejamento estratégico?
 
@@ -403,7 +514,18 @@ O planejamento estratégico ajuda a transformar esforço em direção.
 
 Vídeo 11/20 - Minicurso gratuito de gestão estratégica para o MEI.
 
-Planejamento estratégico não é exclusivo das grandes empresas. Aprenda três perguntas fundamentais para transformar o esforço do dia a dia em uma direção clara para seu negócio.
+O que é planejamento estratégico?
+
+O empreendedor passa o dia resolvendo urgências e pode terminar a semana sem saber se o negócio avançou. Planejamento estratégico ajuda a estabelecer uma direção para não decidir apenas por reação.
+
+Planejar é compreender a situação atual, definir objetivos e escolher ações possíveis com os recursos disponíveis.
+
+Exercício prático:
+1. Onde estou? Registre resultados e dificuldades.
+2. Aonde quero chegar? Escolha um resultado desejado.
+3. Como chegar lá? Defina ações, recursos e prazos.
+
+Reserve um momento semanal para verificar o progresso e ajustar as ações. Planejamento não elimina imprevistos, mas ajuda a decidir com mais clareza quando eles acontecem.
 
 #MEI #PlanejamentoEstrategico #GestaoEmpresarial #Metas #Empreendedorismo
 
@@ -435,7 +557,18 @@ Conhecer sua realidade é o primeiro passo para planejar.
 
 Vídeo 12/20 - Minicurso gratuito de gestão estratégica para o MEI.
 
-Conheça a análise SWOT, ou FOFA, e descubra suas forças, fraquezas, oportunidades e ameaças. Faça o exercício em quatro partes e identifique uma prioridade para melhorar seu negócio.
+Conheça sua empresa com a análise SWOT
+
+Quando todos os problemas parecem urgentes, o MEI precisa distinguir o que está sob seu controle das condições externas do mercado.
+
+A análise SWOT, ou FOFA, organiza forças e fraquezas internas, oportunidades e ameaças externas. Uma confeitaria pode ter produtos excelentes, capacidade produtiva limitada, demanda crescente e aumento do custo dos ingredientes.
+
+Exercício prático:
+1. Divida uma folha em quatro quadrantes.
+2. Registre fatos concretos de cada categoria.
+3. Escolha uma força para potencializar, uma fraqueza para corrigir, uma oportunidade para testar e uma ameaça para acompanhar.
+
+Priorize conforme impacto e possibilidade de ação. O diagnóstico deve servir às decisões, não apenas produzir uma lista.
 
 #MEI #AnaliseSWOT #AnaliseFOFA #PlanejamentoEstrategico #GestaoEmpresarial
 
@@ -467,7 +600,18 @@ Estratégia não é fazer tudo o que aparece.
 
 Vídeo 13/20 - Minicurso gratuito de gestão estratégica para o MEI.
 
-Nem toda oportunidade é estratégica. Aprenda três critérios para avaliar novas propostas, proteger seus recursos e escolher as ações alinhadas aos objetivos da sua empresa.
+Nem toda oportunidade vale a pena
+
+Aceitar todos os serviços, comprar equipamentos por impulso ou ampliar a variedade sem conhecer a demanda pode dispersar recursos e comprometer a qualidade.
+
+Uma decisão estratégica precisa fazer sentido diante do propósito, dos objetivos e da capacidade do negócio. Avalie se a oportunidade atende seu público, se consegue entregar bem e se o resultado esperado justifica o esforço.
+
+Exercício prático:
+1. Liste três oportunidades em avaliação.
+2. Compare alinhamento à identidade, capacidade e viabilidade financeira.
+3. Escolha uma para testar em pequena escala antes de assumir compromissos maiores.
+
+Estratégia envolve escolha. Proteger seus recursos para o que realmente importa também é criar valor.
 
 #MEI #Estrategia #TomadaDeDecisao #Prioridades #PlanejamentoEstrategico
 
@@ -499,7 +643,18 @@ Uma boa meta transforma uma intenção em um compromisso que pode ser acompanhad
 
 Vídeo 14/20 - Minicurso gratuito de gestão estratégica para o MEI.
 
-Vender mais é uma intenção; definir quanto e até quando transforma essa intenção em meta. Aprenda a estabelecer objetivos claros, mensuráveis e coerentes com a capacidade da sua empresa.
+Transforme seus sonhos em metas
+
+“Quero vender mais” é uma intenção. Sem quantidade e prazo, fica difícil saber se suas ações funcionaram.
+
+Uma meta define um resultado específico, mensurável e com prazo, considerando demanda e capacidade. Exemplo ilustrativo: passar de 50 para 60 vendas mensais em três meses é uma meta de crescimento de 20%.
+
+Exercício prático:
+1. Escolha um resultado importante.
+2. Registre o valor atual e o desejado.
+3. Defina um prazo e a frequência de revisão.
+
+Se os indicadores revelarem obstáculos, revise as ações ou a própria meta quando necessário. Metas orientam decisões, não devem gerar pressão sem fundamento.
 
 #MEI #MetasEmpresariais #PlanejamentoEstrategico #Resultados #GestaoEmpresarial
 
@@ -533,7 +688,18 @@ Uma estratégia começa a gerar valor quando deixa de ser apenas uma ideia e se 
 
 Vídeo 15/20 - Minicurso gratuito de gestão estratégica para o MEI.
 
-Uma meta precisa de ações para sair do papel. Conheça a ferramenta 5W2H e organize o que fazer, quem fará, quando, de que maneira e com quais recursos.
+Como criar um plano de ação
+
+Você já definiu uma meta e percebeu que ela ficou esquecida na rotina? Um plano de ação converte objetivos em tarefas executáveis.
+
+A ferramenta 5W2H organiza sete perguntas: o que fazer, por quê, onde, quando, por quem, como e quanto custará. Ela ajuda a prever recursos, responsabilidades e prazos.
+
+Exercício prático:
+1. Escolha uma meta.
+2. Escreva três ações necessárias, respondendo às sete perguntas para cada uma.
+3. Defina o primeiro prazo e revise semanalmente o andamento.
+
+Exemplo: fotografar os produtos e organizar um catálogo digital até sexta-feira, com orçamento definido. É assim que uma estratégia sai do papel.
 
 #MEI #5W2H #PlanoDeAcao #PlanejamentoEstrategico #GestaoEmpresarial
 
@@ -567,13 +733,22 @@ O importante é aprender com os resultados e tomar decisões melhores.
 
 Vídeo 16/20 - Minicurso gratuito de gestão estratégica para o MEI.
 
-Você sabe se sua estratégia está funcionando? Aprenda a acompanhar faturamento, lucro e clientes, comparar metas com resultados e usar os números para corrigir suas ações.
+Como saber se sua estratégia está funcionando?
+
+Sem indicadores, você pode decidir apenas pela sensação de que o negócio está melhor ou pior. Os números ajudam a investigar o que aconteceu.
+
+Comece com faturamento, lucro, clientes ou vendas. Compare resultado e meta usando a mesma unidade e período. Exemplo ilustrativo: 48 vendas diante de uma meta de 60 representam 80% de realização.
+
+Exercício prático:
+1. Escolha três indicadores ligados aos seus objetivos.
+2. Registre valores e metas mensalmente.
+3. Analise os desvios e escolha uma ação corretiva.
+
+Medir só gera valor quando a informação é usada para aprender e tomar decisões melhores.
 
 #MEI #IndicadoresDeDesempenho #Metas #Resultados #PlanejamentoEstrategico
 
 ---
-
-## Módulo 4 — Sobrevivência e crescimento empresarial
 
 ### Reel 17/20 — Sua empresa está preparada para crescer?
 
@@ -601,7 +776,18 @@ Uma empresa preparada para crescer não depende apenas do esforço individual do
 
 Vídeo 17/20 - Minicurso gratuito de gestão estratégica para o MEI.
 
-Se seus clientes dobrarem amanhã, você conseguirá manter a qualidade? Entenda a diferença entre crescer e escalar e descubra por que organizar processos ajuda a preparar seu negócio para a expansão.
+Sua empresa está preparada para crescer?
+
+Mais clientes podem trazer oportunidades, mas também atrasos, desperdícios e queda na qualidade quando toda a operação depende do esforço individual do dono.
+
+Crescer é ampliar resultados. Escalar é aumentar a capacidade de entregar valor sem que recursos e custos cresçam necessariamente na mesma proporção. Processos, capacidade e finanças precisam acompanhar a demanda.
+
+Exercício prático:
+1. Descreva as etapas do seu principal serviço.
+2. Identifique gargalos, retrabalhos e tarefas repetitivas.
+3. Padronize uma etapa e avalie a qualidade e o tempo de execução.
+
+Antes de ampliar a divulgação, verifique sua capacidade real de atender. Crescimento sustentável depende de organização e resultados saudáveis.
 
 #MEI #Escalabilidade #CrescimentoEmpresarial #GestaoDeProcessos #Empreendedorismo
 
@@ -636,9 +822,20 @@ Empreender envolve riscos. Desenvolver capacidade de gestão é uma forma de enf
 
 Vídeo 18/20 - Minicurso gratuito de gestão estratégica para o MEI.
 
-A pesquisa Sobrevivência de Empresas (Sebrae, 2020) indicou encerramento em até cinco anos de 29% dos MEIs. Entenda a importância da preparação, sem confundir mudança de porte com garantia de sobrevivência.
+Por que tantos MEIs encerram suas atividades?
 
-Fonte: [Sebrae — Sobrevivência de Empresas 2020 (divulgada em 16/06/2021)](https://agenciasebrae.com.br/economia-e-politica/tres-em-cada-10-mei-fecham-as-portas-em-ate-cinco-anos-de-atividade-no-brasil/).
+A pesquisa Sobrevivência de Empresas do Sebrae, referente a 2020, apontou taxas de encerramento em até cinco anos de 29% para MEIs, 21,6% para microempresas e 17% para empresas de pequeno porte. Esses dados históricos não são uma previsão individual nem demonstram que mudar de porte garante sobrevivência.
+
+Empreender exige lidar com demanda, custos, concorrência e imprevistos. Capacidade de gestão ajuda a reconhecer problemas e agir.
+
+Exercício prático:
+1. Identifique o principal risco do seu negócio.
+2. Revise custos, caixa e demanda.
+3. Escolha uma medida preventiva e acompanhe os resultados.
+
+O objetivo não é causar medo, mas estimular uma gestão mais preparada.
+
+Fonte: Sebrae — Sobrevivência de Empresas 2020 (divulgada em 16/06/2021): https://agenciasebrae.com.br/economia-e-politica/tres-em-cada-10-mei-fecham-as-portas-em-ate-cinco-anos-de-atividade-no-brasil/
 
 #MEI #SobrevivenciaEmpresarial #GestaoEmpresarial #PlanejamentoEstrategico #Empreendedorismo
 
@@ -674,9 +871,20 @@ Você não consegue prever todas as crises. Mas pode preparar sua empresa para r
 
 Vídeo 19/20 - Minicurso gratuito de gestão estratégica para o MEI.
 
-Na primeira quinzena de junho de 2020, o IBGE estimou que 522,7 mil empresas interromperam atividades temporária ou definitivamente devido à pandemia; 99,2% eram de pequeno porte. Aprenda como a gestão de riscos pode ajudar na preparação do negócio.
+O que a pandemia ensinou aos empreendedores?
 
-Fontes: [IBGE — Pesquisa Pulso Empresa, divulgação de 16/07/2020](https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/28294-pesquisa-pulso-empresa-entre-as-empresas-que-estavam-fechadas-na-1-quinzena-de-junho-39-4-encerraram-atividades-por-causa-da-pandemia); [IBGE — Apresentação dos resultados, página 9](https://agenciadenoticias.ibge.gov.br/media/com_mediaibge/arquivos/548281f191c80ecbbb69846b0d745eb5.pdf#page=9).
+Segundo o IBGE, na primeira quinzena de junho de 2020, 522,7 mil empresas interromperam atividades temporária ou definitivamente por causa da pandemia; 99,2% eram de pequeno porte. O levantamento não representa exclusivamente MEIs.
+
+Gestão de riscos significa identificar ameaças, avaliar possíveis impactos e preparar respostas proporcionais aos recursos do negócio.
+
+Exercício prático:
+1. Liste três situações que poderiam interromper seu trabalho.
+2. Defina uma medida preventiva para cada uma.
+3. Prepare alternativas de fornecedores, atendimento e venda e planeje uma reserva compatível com seu caixa.
+
+Não existe garantia contra todas as crises. Preparar alternativas ajuda a reduzir vulnerabilidade e reagir com mais rapidez.
+
+Fontes: IBGE — Pesquisa Pulso Empresa, divulgação de 16/07/2020: https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/28294-pesquisa-pulso-empresa-entre-as-empresas-que-estavam-fechadas-na-1-quinzena-de-junho-39-4-encerraram-atividades-por-causa-da-pandemia; IBGE — Apresentação dos resultados, página 9: https://agenciadenoticias.ibge.gov.br/media/com_mediaibge/arquivos/548281f191c80ecbbb69846b0d745eb5.pdf
 
 #MEI #GestaoDeRiscos #ContinuidadeDeNegocios #PlanejamentoEstrategico #ResilienciaEmpresarial
 
@@ -709,10 +917,22 @@ Você não precisa se tornar uma grande empresa amanhã. Precisa começar hoje a
 
 Vídeo 20/20 - Minicurso gratuito de gestão estratégica para o MEI.
 
-Na Sondagem Econômica do MEI (Sebrae e FGV, março de 2026), 25% demonstraram interesse em mudar de porte e 20,5% consideravam essa possibilidade. Conheça como identidade, estratégia, processos e gestão ajudam a preparar uma evolução sustentável.
+Você pode deixar de ser MEI e construir uma grande empresa?
 
-Fonte: [Sebrae/FGV — Sondagem Econômica do MEI (divulgada em 13/03/2026)](https://agenciasebrae.com.br/dados/crescer-e-desejo-dos-microempreendedores-individuais/).
+Na sondagem divulgada pelo Sebrae e pela FGV em março de 2026, 25% dos MEIs demonstraram interesse em mudar de porte e outros 20,5% consideravam essa possibilidade. Isso não significa que todo negócio precise crescer.
+
+Uma evolução sustentável começa com identidade, planejamento, controles financeiros, processos, indicadores e gestão de riscos.
+
+Exercício prático:
+1. Revise propósito, missão, visão e valores.
+2. Atualize suas metas e identifique a capacidade necessária.
+3. Procure orientação contábil quando a operação justificar uma transição de porte.
+
+O tamanho da empresa deve servir aos seus objetivos. O importante é construir um negócio organizado, saudável e preparado para evoluir.
+
+Fonte: Sebrae/FGV — Sondagem Econômica do MEI (divulgada em 13/03/2026): https://agenciasebrae.com.br/dados/crescer-e-desejo-dos-microempreendedores-individuais/
 
 #MEI #CrescimentoEmpresarial #PlanejamentoEstrategico #GestaoEmpresarial #Empreendedorismo
 
 ---
+
