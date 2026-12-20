@@ -1,15 +1,15 @@
 # Minicurso gratuito de gestão estratégica para o MEI
 
 **Série:** Do MEI à empresa de sucesso  
-**Versão:** 1.5 · 20/12/2026  
+**Versão:** 1.6 · 20/12/2026  
 **Formato:** 20 Reels de aproximadamente 60 segundos, 9:16, 1080 × 1920.  
 **Público:** microempreendedores individuais.  
-**Status:** 01/20 publicado em teste antecipado, em 20/12/2026 às 00:21 no Acre (02:21 Brasília, 05:21 UTC). Confirmado pelo GitHub Actions e `publicados.csv`. Aula 02/20 produzida e incluída na agenda de 21/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aulas 03–20 aguardam produção e permanecem no horário normal.
+**Status:** 01/20 publicado em teste antecipado, em 20/12/2026 às 00:21 no Acre (02:21 Brasília, 05:21 UTC). Confirmado pelo GitHub Actions e `publicados.csv`. Aula 02/20 produzida, revisada visualmente e incluída na agenda de 21/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aulas 03–20 aguardam produção e permanecem no horário normal.
 **Publicação:** uma aula diária às 06:00 no Acre (08:00 Brasília, 11:00 UTC), uma hora antes do primeiro post já existente, em ordem de 01/20 a 20/20.
 
 Objetivo: ensinar identidade empresarial, reconhecer dores e possíveis causas, aplicar planejamento estratégico, organizar resultados, preparar a continuidade e evolução do negócio. Cada aula tem objetivo, texto narrado, orientação visual e descrição para Instagram em formato de miniaula escrita, com dor, motivo, orientação, exercício prático e exatamente cinco hashtags.
 
-Aplicar a [Skill de produção cumulativa](PADRAO_PRODUCAO_REELS_MEI.md). Usar look profissional de consultor e cenário de escritório, após confirmação do avatar. Legendas legíveis e sincronizadas, imagens profissionais/licenciadas, gráficos proporcionalmente corretos, fontes no vídeo e na descrição quando houver estatísticas. Sem publicidade do GePro. As referências temporais são aproximações; ajustar ao ritmo real da voz sem acelerar artificialmente. Enviar apenas o vídeo final de cada nova aula ao agendador do perfil @10passoscom, junto com sua descrição, conforme a seção 5.2 da Skill. Preservar os quatro posts atuais e não incluir vídeos anteriores ao minicurso.
+Aplicar a [Skill de produção cumulativa](PADRAO_PRODUCAO_REELS_MEI.md). Usar look profissional de consultor e cenário de escritório, após confirmação do avatar. Legendas legíveis, sincronizadas e centralizadas em faixa exclusiva, sem sobreposição ao avatar ou a imagens; imagens profissionais/licenciadas, gráficos proporcionalmente corretos, fontes no vídeo e na descrição quando houver estatísticas. Sem publicidade do GePro. As referências temporais são aproximações; ajustar ao ritmo real da voz sem acelerar artificialmente. Enviar apenas o vídeo final de cada nova aula ao agendador do perfil @10passoscom, junto com sua descrição, conforme a seção 5.2 da Skill. Preservar os quatro posts atuais e não incluir vídeos anteriores ao minicurso.
 
 ## Índice
 
@@ -88,7 +88,7 @@ Lembre-se: ser pequeno não significa pensar pequeno.
 
 **Objetivo:** Descobrir o propósito do negócio.
 
-**Produção e agendamento:** edição final de 42,56 s, 1080 × 1920, look de podcast à mesa já escolhido, voz clonada em ritmo natural, destaques âmbar `#FFB600` e vermelho profundo `#790909` conforme E40-R6, capa oficial da edição comemorativa de 2026 (Editora Sextante), Círculo Dourado revelado O quê → Como → Por quê conforme ordem narrada, fotografias ilustrativas de corte e autoestima e exercício prático. [Versão de publicação](../posts/05_reels/minicurso_mei_02.mp4). Horário programado: 21/12/2026, 06h Acre; ID `mini-mei-02`.
+**Produção e agendamento:** edição final de 42,56 s, 1080 × 1920, look de podcast à mesa já escolhido, voz clonada em ritmo natural, destaques âmbar `#FFB600` e vermelho profundo `#790909` conforme E40-R6, capa oficial da edição comemorativa de 2026 (Editora Sextante), Círculo Dourado concêntrico, com centro fixo e revelação O quê → Como → Por quê conforme ordem narrada, fotografias ilustrativas de corte e autoestima e exercício prático. Revisão visual: legendas centralizadas em faixa própria, sem sobrepor avatar ou imagens; reenquadramento do avatar sem modificar look, voz ou roteiro. [Versão de publicação](../posts/05_reels/minicurso_mei_02.mp4). Horário programado: 21/12/2026, 06h Acre; ID `mini-mei-02`.
 
 **Roteiro narrado**
 
