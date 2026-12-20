@@ -1,14 +1,15 @@
 # Minicurso gratuito de gestão estratégica para o MEI
 
 **Série:** Do MEI à empresa de sucesso  
-**Versão:** 1.0 · 19/12/2026  
+**Versão:** 1.1 · 19/12/2026  
 **Formato:** 20 Reels de aproximadamente 60 segundos, 9:16, 1080 × 1920.  
 **Público:** microempreendedores individuais.  
-**Status:** roteiros e descrições propostos para aprovação/produção; não publicados.
+**Status:** roteiros e descrições documentados; nenhum dos 20 vídeos produzido ou agendado nesta etapa. A inclusão ocorrerá após geração da versão final de cada aula.
+**Publicação:** uma aula diária às 06:00 no Acre (08:00 Brasília, 11:00 UTC), uma hora antes do primeiro post já existente, em ordem de 01/20 a 20/20.
 
 Objetivo: ensinar identidade empresarial, reconhecer dores e possíveis causas, aplicar planejamento estratégico, organizar resultados, preparar a continuidade e evolução do negócio. Cada aula tem objetivo, texto narrado, orientação visual e descrição pronta para Instagram, com exatamente cinco hashtags.
 
-Aplicar a [Skill de produção cumulativa](PADRAO_PRODUCAO_REELS_MEI.md). Usar look profissional de consultor e cenário de escritório, após confirmação do avatar. Legendas legíveis e sincronizadas, imagens profissionais/licenciadas, gráficos proporcionalmente corretos, fontes no vídeo e na descrição quando houver estatísticas. Sem publicidade do GePro. As referências temporais são aproximações; ajustar ao ritmo real da voz sem acelerar artificialmente. Não publicar automaticamente.
+Aplicar a [Skill de produção cumulativa](PADRAO_PRODUCAO_REELS_MEI.md). Usar look profissional de consultor e cenário de escritório, após confirmação do avatar. Legendas legíveis e sincronizadas, imagens profissionais/licenciadas, gráficos proporcionalmente corretos, fontes no vídeo e na descrição quando houver estatísticas. Sem publicidade do GePro. As referências temporais são aproximações; ajustar ao ritmo real da voz sem acelerar artificialmente. Enviar apenas o vídeo final de cada nova aula ao agendador do perfil @10passoscom, junto com sua descrição, conforme a seção 5.2 da Skill. Preservar os quatro posts atuais e não incluir vídeos anteriores ao minicurso.
 
 ## Índice
 
