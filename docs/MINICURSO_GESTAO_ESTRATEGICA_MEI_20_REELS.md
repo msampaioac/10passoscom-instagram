@@ -1,10 +1,10 @@
 # Minicurso gratuito de gestão estratégica para o MEI
 
 **Série:** Do MEI à empresa de sucesso  
-**Versão:** 1.8 · 20/12/2026  
+**Versão:** 1.9 · 20/12/2026  
 **Formato:** 20 Reels de aproximadamente 60 segundos, 9:16, 1080 × 1920.  
 **Público:** microempreendedores individuais.  
-**Status:** 01/20 publicado em teste antecipado, em 20/12/2026 às 00:21 no Acre (02:21 Brasília, 05:21 UTC). Confirmado pelo GitHub Actions e `publicados.csv`. Aula 02/20 produzida, com revisão visual corrigida, e incluída na agenda de 21/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aulas 03–20 aguardam produção e permanecem no horário normal.
+**Status:** 01/20 publicado em teste antecipado, em 20/12/2026 às 00:21 no Acre (02:21 Brasília, 05:21 UTC). Confirmado pelo GitHub Actions e `publicados.csv`. Aula 02/20 produzida, revisão 4 explicitamente aprovada pelo Marcelo em 20/12/2026, e incluída na agenda de 21/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aulas 03–20 aguardam produção e permanecem no horário normal.
 **Publicação:** uma aula diária às 06:00 no Acre (08:00 Brasília, 11:00 UTC), uma hora antes do primeiro post já existente, em ordem de 01/20 a 20/20.
 
 Objetivo: ensinar identidade empresarial, reconhecer dores e possíveis causas, aplicar planejamento estratégico, organizar resultados, preparar a continuidade e evolução do negócio. Cada aula tem objetivo, texto narrado, orientação visual e descrição para Instagram em formato de miniaula escrita, com dor, motivo, orientação, exercício prático e exatamente cinco hashtags.
@@ -88,7 +88,7 @@ Lembre-se: ser pequeno não significa pensar pequeno.
 
 **Objetivo:** Descobrir o propósito do negócio.
 
-**Produção e agendamento:** edição final de 42,56 s, 1080 × 1920, look de podcast à mesa já escolhido, voz clonada em ritmo natural, destaques âmbar `#FFB600` e vermelho profundo `#790909` conforme E40-R6, capa oficial da edição comemorativa de 2026 (Editora Sextante), Círculo Dourado revelado O quê → Como → Por quê conforme ordem narrada, fotografias ilustrativas de corte e autoestima e exercício prático. Revisão 3: composição original em tela cheia preservada, legenda centralizada e mais abaixo, círculo com raios 300/200/100 px e contorno uniforme de 8 px, rótulos alinhados; sem alterar imagem, look, voz, roteiro ou descrição. A revisão anterior que criou uma faixa exclusiva e recortou o avatar foi rejeitada. Revisão 4: alteração exclusiva de legendas, em uma única linha por vez, alinhadas pelo centro x=540, y=1480 (120 px abaixo da revisão 3); diagrama, enquadramento, imagens, áudio, descrição e horário preservados. [Versão de publicação](../posts/05_reels/minicurso_mei_02.mp4). Horário programado: 21/12/2026, 06h Acre; ID `mini-mei-02`.
+**Produção e agendamento:** edição final de 42,56 s, 1080 × 1920, look de podcast à mesa já escolhido, voz clonada em ritmo natural, destaques âmbar `#FFB600` e vermelho profundo `#790909` conforme E40-R6, capa oficial da edição comemorativa de 2026 (Editora Sextante), Círculo Dourado revelado O quê → Como → Por quê conforme ordem narrada, fotografias ilustrativas de corte e autoestima e exercício prático. Revisão 3: composição original em tela cheia preservada, legenda centralizada e mais abaixo, círculo com raios 300/200/100 px e contorno uniforme de 8 px, rótulos alinhados; sem alterar imagem, look, voz, roteiro ou descrição. A revisão anterior que criou uma faixa exclusiva e recortou o avatar foi rejeitada. Revisão 4 (aprovada pelo Marcelo em 20/12/2026 para publicação): alteração exclusiva de legendas, em uma única linha por vez, alinhadas pelo centro x=540, y=1480 (120 px abaixo da revisão 3); diagrama, enquadramento, imagens, áudio, descrição e horário preservados. [Versão de publicação](../posts/05_reels/minicurso_mei_02.mp4). Horário programado: 21/12/2026, 06h Acre; ID `mini-mei-02`.
 
 **Roteiro narrado**
 
