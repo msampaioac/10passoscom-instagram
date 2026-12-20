@@ -2,7 +2,7 @@ name: Relogio do agendador
 
 # O cron do GitHub atrasa ou pula execucoes neste repositorio.
 # Este "relogio" espera ate o proximo horario de post (12:05, 15:05, 18:05
-# e 21:05 UTC = 7h, 10h, 13h e 16h no Acre), dispara o "Publicar no
+# e 21:05 UTC = 7h, 10h, 13h e 16h no Acre; 23:05 UTC = 18h no Acre para Reels), dispara o "Publicar no
 # Instagram" de verdade e depois dispara a si mesmo para o proximo horario.
 # Cada execucao espera no maximo 5h30 (limite do GitHub e de 6h por job).
 # O cron abaixo so religa a corrente se ela parar; o grupo de concorrencia
@@ -35,7 +35,7 @@ jobs:
           alvos = []
           for d in (0, 1):
               dia = (agora + dt.timedelta(days=d)).date()
-              for h in (12, 15, 18, 21):
+              for h in (12, 15, 18, 21, 23):
                   alvos.append(dt.datetime(dia.year, dia.month, dia.day, h, 5, tzinfo=dt.timezone.utc))
           prox = min(a for a in alvos if a > agora + dt.timedelta(minutes=1))
           espera = min((prox - agora).total_seconds(), 5.5 * 3600)
