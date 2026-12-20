@@ -1,6 +1,6 @@
 # Padrão de produção de Reels educativos para MEI
 
-**Versão:** 1.2 · 19/12/2026  
+**Versão:** 1.3 · 19/12/2026  
 **Objetivo:** transformar o aprendizado das edições de vídeos sobre planejamento estratégico, identidade empresarial e dores do microempreendedor individual em um padrão repetível de roteiro, edição, revisão e entrega.
 
 ## 0. Regra permanente: aprendizado cumulativo
@@ -24,7 +24,7 @@ Assim, cada entrega é uma evolução cumulativa da anterior, com consistência 
 - Desenvolver o problema com evidências ou exemplos, apresentar uma solução aplicável e encerrar com uma síntese memorável.
 - Para temas de gestão, mostrar **como** a ferramenta ajuda a resolver a dor — não apenas definir o conceito.
 - Manter conteúdo educativo, sem publicidade ou menção a produtos/serviços enquanto não houver autorização específica.
-- Roteiro de aproximadamente 30 a 40 segundos; preservar a duração natural da fala, sem acelerar artificialmente para cumprir um número exato.
+- Roteiro de aproximadamente 30 a 40 segundos para vídeos avulsos, salvo solicitação específica. Para o minicurso gratuito de gestão estratégica para o MEI, prever aproximadamente 60 segundos por aula; preservar a duração natural da fala, ajustando o roteiro quando necessário, sem acelerar artificialmente para cumprir um número exato. Consultar os [20 roteiros e descrições do minicurso](MINICURSO_GESTAO_ESTRATEGICA_MEI_20_REELS.md).
 
 ### Estrutura sugerida
 
@@ -85,17 +85,39 @@ Na [Sondagem Econômica do MEI divulgada pelo Sebrae em 30/06/2025](https://agen
 
 Aplicar o conceito de planejamento estratégico em seguida: conhecer mercado e oportunidades, definir metas de vendas, organizar recursos, acompanhar resultados e ajustar as ações. A comparação entre vendas planejadas e realizadas pode ser visualizada por barras, explicitamente como exemplo ilustrativo.
 
+## 5.1. Descrição de cada vídeo (obrigatória)
+
+Todo vídeo novo deve ser entregue acompanhado de uma descrição pronta para copiar no Instagram, mesmo que não haja solicitação separada de descrição. Não confundir descrição de publicação com legendas sincronizadas da fala.
+
+Para cada aula do [minicurso gratuito de gestão estratégica para o MEI](MINICURSO_GESTAO_ESTRATEGICA_MEI_20_REELS.md), a descrição deve começar, sem emoji, título ou hashtags antes dela, pela linha literal abaixo, alterando somente o número de ordem da aula, sempre com dois dígitos:
+
+> Vídeo 01/20 - Minicurso gratuito de gestão estratégica para o MEI.
+
+Para a segunda aula, usar `Vídeo 02/20 - Minicurso gratuito de gestão estratégica para o MEI.`, e assim sucessivamente até `Vídeo 20/20 - Minicurso gratuito de gestão estratégica para o MEI.`. Não atribuir uma numeração falsa a vídeos que não façam parte da série.
+
+Após a linha inicial, escrever um parágrafo curto e específico sobre o aprendizado, com convite educativo à aplicação prática quando pertinente. Quando houver dados estatísticos, indicar a fonte e o período ou data de divulgação; incluir o link do documento oficial quando disponível. Finalizar com **exatamente cinco hashtags relevantes** ao tema, sem repetições, preferindo `#MEI` e termos específicos da aula. Para vídeos avulsos, também entregar uma descrição temática com exatamente cinco hashtags; não usar o cabeçalho do minicurso se não pertencer a ele. Manter o conteúdo educativo, sem promoção do GePro, enquanto não houver autorização.
+
+**Exemplo de descrição da aula 01:**
+
+Vídeo 01/20 - Minicurso gratuito de gestão estratégica para o MEI.
+
+Sua empresa é mais do que um CNPJ e um logotipo. Aprenda o que é identidade empresarial e descubra três características pelas quais deseja ser reconhecido pelos clientes. Comece hoje a construir um negócio com direção própria.
+
+#MEI #IdentidadeEmpresarial #PlanejamentoEstrategico #Empreendedorismo #GestaoEmpresarial
+
+Documentar a descrição juntamente com roteiro, direção visual e referências. Conferir numeração, texto e quantidade de hashtags antes da entrega. Produzir a descrição não autoriza publicar o vídeo.
+
 ## 6. Fluxo operacional e controle de qualidade
 
 1. Definir tema, público, objetivo, duração aproximada e formato.
-2. Pesquisar e validar os dados; propor roteiro e direção visual.
+2. Pesquisar e validar os dados; propor roteiro, direção visual e descrição de publicação com exatamente cinco hashtags; aplicar o cabeçalho numerado quando for aula do minicurso.
 3. Confirmar look escolhido e roteiro antes de gerar a fala. Verificar disponibilidade da geração.
 4. Preparar imagens e gráficos vinculados às frases do roteiro; guardar referências e fontes.
 5. Renderizar a fala e compor imagens, infográficos, legendas e trilha discreta conforme os tempos reais. Preservar áudio e lip sync.
 6. Revisar a montagem em tamanho de celular: legibilidade, hierarquia, compreensão sem ambiguidade, transições, sincronismo, áudio e ausência de cortes de fala. Conferir especialmente o início, os números, a explicação visual e a conclusão.
 7. Corrigir problemas em edição, sem consumir uma nova geração de avatar se a gravação continua válida. Caso falte saldo, preservar os materiais e solicitar autorização antes de qualquer nova gravação.
 8. Exportar, verificar dimensões, duração, reprodução e áudio; salvar como versão identificável, sem apagar versões anteriores. Informar se a revisão se limitou a quadros e análise técnica de áudio, em vez de afirmar que houve escuta integral.
-9. Entregar o vídeo final para aprovação. Não publicar nem alterar agenda de publicações sem solicitação específica.
+9. Entregar o vídeo final e a respectiva descrição para aprovação. Não publicar nem alterar agenda de publicações sem solicitação específica.
 
 ### Checklist de aceitação
 
@@ -108,6 +130,8 @@ Aplicar o conceito de planejamento estratégico em seguida: conhecer mercado e o
 - [ ] Capa oficial identificada quando houver citação de livro.
 - [ ] Voz, contexto e duração natural preservados; trilha sem competir com a fala.
 - [ ] MP4 vertical Full HD conferido e versão final salva.
+- [ ] Descrição de Instagram individual entregue, com exatamente cinco hashtags relevantes e fonte/período dos dados quando aplicável.
+- [ ] Para aula do minicurso, descrição começa com `Vídeo NN/20 - Minicurso gratuito de gestão estratégica para o MEI.` (NN de 01 a 20, conforme a aula).
 - [ ] Sem divulgação de produto nem postagem automática sem autorização.
 
 ## 7. Histórico do aprendizado (atualização contínua)
@@ -118,5 +142,6 @@ Aplicar o conceito de planejamento estratégico em seguida: conhecer mercado e o
 | Identidade forte para o MEI — Comece pelo Porquê | Legendas maiores; capa oficial na citação; Círculo Dourado em etapas; substituir cartões abstratos pela metáfora das fachadas idênticas. Versão revisada: 27 s. |
 | Dor do MEI — Planejamento estratégico | Apresentar dados estatísticos em gráficos proporcionais com fonte; imagens realistas da dor e das ações de gestão; exemplo visual de meta versus realizado. Edição final: 43 s, Full HD vertical. |
 | Pandemia — Planejamento estratégico e gestão de riscos | Contextualizar os fechamentos definitivos estimados pelo IBGE na primeira quinzena de junho de 2020: todas as causas de encerramento, não exclusivamente a pandemia nem especificamente MEIs. Mostrar os denominadores separadamente. Distinguir imagem ilustrativa de registro histórico. Explicar gestão de riscos em três passos concretos: queda nas vendas, reserva financeira e canais alternativos de venda. Usar fotos licenciadas ([Pexels](https://www.pexels.com/license/)) e preservar a gravação válida. Edição final: 33 s, Full HD vertical; revisão por quadros e análise técnica de áudio. |
+| Minicurso gratuito de gestão estratégica para o MEI — 20 Reels | Documentar roteiro completo, objetivo, direção visual, referências e descrição pronta para Instagram por aula. Cada vídeo novo tem descrição com exatamente cinco hashtags; nas 20 aulas, usar cabeçalho obrigatório numerado de 01/20 a 20/20. Duração aproximada de 60 s. |
 
 Este guia documenta o padrão editorial; não contém mídias, credenciais, identificadores privados nem alterações na automação ou na agenda de publicações.
