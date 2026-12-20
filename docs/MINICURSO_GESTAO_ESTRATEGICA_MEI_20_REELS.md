@@ -1,10 +1,10 @@
 # Minicurso gratuito de gestão estratégica para o MEI
 
 **Série:** Do MEI à empresa de sucesso  
-**Versão:** 2.4 · 20/12/2026  
+**Versão:** 2.5 · 20/12/2026  
 **Formato:** 20 Reels de aproximadamente 60 segundos, 9:16, 1080 × 1920.  
 **Público:** microempreendedores individuais.  
-**Status:** 01/20 publicado em teste antecipado, em 20/12/2026 às 00:21 no Acre (02:21 Brasília, 05:21 UTC). Confirmado pelo GitHub Actions e `publicados.csv`. Aula 02/20 produzida, revisão 4 explicitamente aprovada pelo Marcelo em 20/12/2026, e incluída na agenda de 21/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aula 03/20 produzida e incluída na agenda de 22/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aula 04/20 produzida e incluída na agenda de 23/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aula 05/20 produzida, revisada e incluída na agenda de 24/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aulas 06–20 aguardam produção e permanecem no horário normal.
+**Status:** 01/20 publicado em teste antecipado, em 20/12/2026 às 00:21 no Acre (02:21 Brasília, 05:21 UTC). Confirmado pelo GitHub Actions e `publicados.csv`. Aula 02/20 produzida, revisão 4 explicitamente aprovada pelo Marcelo em 20/12/2026, e incluída na agenda de 21/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aula 03/20 produzida e incluída na agenda de 22/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aula 04/20 produzida e incluída na agenda de 23/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aula 05/20 produzida, revisada, explicitamente aprovada por Marcelo e incluída na agenda de 24/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aula 06/20 produzida e revisada com o novo look escolhido explicitamente por Marcelo, e incluída na agenda de 25/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aulas 07–20 aguardam produção e permanecem no horário normal.
 **Publicação:** uma aula diária às 06:00 no Acre (08:00 Brasília, 11:00 UTC), uma hora antes do primeiro post já existente, em ordem de 01/20 a 20/20.
 
 Objetivo: ensinar identidade empresarial, reconhecer dores e possíveis causas, aplicar planejamento estratégico, organizar resultados, preparar a continuidade e evolução do negócio. Cada aula tem objetivo, texto narrado, orientação visual e descrição para Instagram em formato de miniaula escrita, com dor, motivo, orientação, exercício prático e exatamente cinco hashtags.
@@ -275,6 +275,8 @@ Uma identidade forte não depende apenas do que a empresa diz, mas daquilo que f
 ### Reel 06/20 — Por que o cliente deveria escolher você?
 
 **Objetivo:** Compreender posicionamento e diferenciação.
+
+**Produção (20/12/2026):** master no projeto HeyGen “Minicurso MEI 06 de 20 — Posicionamento estratégico”, look Curlyhaired host at a studio microphone escolhido por Marcelo para esta aula, mesma voz clonada da aula 05. Roteiro integral, 48,12 s, 1080 × 1920; 44 legendas em linha única com baseline global y=1505, revisão de 16 quadros e cinco recortes ampliados; análise técnica de áudio sem escuta integral. Animação de três fachadas iguais, preço versus valor percebido, exemplo ilustrativo da costureira e exercício progressivo em três passos. Cópia final de publicação `posts/05_reels/minicurso_mei_06.mp4`; duração, resolução e áudio preservados; agenda de 25/12/2026 às 06h Acre, sem alterações aos demais posts.
 
 **Roteiro narrado**
 
