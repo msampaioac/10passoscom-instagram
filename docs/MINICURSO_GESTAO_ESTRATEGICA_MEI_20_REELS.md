@@ -1,10 +1,10 @@
 # Minicurso gratuito de gestão estratégica para o MEI
 
 **Série:** Do MEI à empresa de sucesso  
-**Versão:** 2.0 · 20/12/2026  
+**Versão:** 2.1 · 20/12/2026  
 **Formato:** 20 Reels de aproximadamente 60 segundos, 9:16, 1080 × 1920.  
 **Público:** microempreendedores individuais.  
-**Status:** 01/20 publicado em teste antecipado, em 20/12/2026 às 00:21 no Acre (02:21 Brasília, 05:21 UTC). Confirmado pelo GitHub Actions e `publicados.csv`. Aula 02/20 produzida, revisão 4 explicitamente aprovada pelo Marcelo em 20/12/2026, e incluída na agenda de 21/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aula 03/20: roteiro e descrição atualizados a pedido do Marcelo para conectar missão e propósito; aguarda produção. Aulas 04–20 aguardam produção e permanecem no horário normal.
+**Status:** 01/20 publicado em teste antecipado, em 20/12/2026 às 00:21 no Acre (02:21 Brasília, 05:21 UTC). Confirmado pelo GitHub Actions e `publicados.csv`. Aula 02/20 produzida, revisão 4 explicitamente aprovada pelo Marcelo em 20/12/2026, e incluída na agenda de 21/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aula 03/20 produzida e incluída na agenda de 22/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aulas 04–20 aguardam produção e permanecem no horário normal.
 **Publicação:** uma aula diária às 06:00 no Acre (08:00 Brasília, 11:00 UTC), uma hora antes do primeiro post já existente, em ordem de 01/20 a 20/20.
 
 Objetivo: ensinar identidade empresarial, reconhecer dores e possíveis causas, aplicar planejamento estratégico, organizar resultados, preparar a continuidade e evolução do negócio. Cada aula tem objetivo, texto narrado, orientação visual e descrição para Instagram em formato de miniaula escrita, com dor, motivo, orientação, exercício prático e exatamente cinco hashtags.
@@ -130,6 +130,8 @@ Complete: “Minha empresa existe para ajudar [público] a [benefício]”. Use 
 ### Reel 03/20 — O que é a missão de uma empresa?
 
 **Objetivo:** Ensinar a diferença complementar entre o propósito (porquê) e a missão (compromisso de atuação), conectando a aula anterior e orientando o MEI a construir sua missão.
+
+**Produção e agendamento:** vídeo final com 52,52 s, 1080 × 1920, H.264/AAC, 25 fps. Avatar/look de podcast à mesa e voz autorizada preservados no ritmo natural; 43 legendas de uma única linha, centro fixo x=540 e y=1480, cada caixa medida; conferência de 16 quadros renderizados e análise técnica do áudio (não houve escuta integral). As legendas seguem os intervalos SRT reais; a distribuição de palavras dentro dos blocos é aproximada. Gráficos animados com eixo e espaçamentos uniformes; exemplos fotográficos ilustrativos licenciados Pexels: [Gustavo Fring, confeitaria](https://www.pexels.com/photo/female-confectioner-decorating-cake-with-chocolate-in-contemporary-kitchen-3983579/), [Kampus Production, celebração familiar](https://www.pexels.com/photo/family-by-table-with-birthday-cake-6305835/), [Felicity Tai, produto artesanal](https://www.pexels.com/photo/a-pastry-chef-making-a-cake-with-fruits-topping-7966072/), [James Collington, escolha na confeitaria](https://www.pexels.com/photo/woman-choosing-pastries-in-bakery-shop-30512701/). [Versão de publicação](../posts/05_reels/minicurso_mei_03.mp4). Horário programado: 22/12/2026 às 06h Acre; ID `mini-mei-03`.
 
 **Roteiro narrado**
 

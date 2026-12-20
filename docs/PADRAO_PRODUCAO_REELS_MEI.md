@@ -1,6 +1,6 @@
 # Padrão de produção de Reels educativos para MEI
 
-**Versão:** 2.1 · 20/12/2026  
+**Versão:** 2.2 · 20/12/2026  
 **Objetivo:** transformar o aprendizado das edições de vídeos sobre planejamento estratégico, identidade empresarial e dores do microempreendedor individual em um padrão repetível de roteiro, edição, revisão e entrega.
 
 ## 0. Regra permanente: aprendizado cumulativo
@@ -157,7 +157,7 @@ A importação, o agendamento e a publicação fazem parte de etapas distintas. 
 - [ ] Look profissional aprovado.
 - [ ] Roteiro aprovado, com gancho, dor, solução e encerramento.
 - [ ] Estatísticas verificadas e contextualizadas.
-- [ ] Legendas em uma única linha, grandes, legíveis, sincronizadas, alinhadas pelo centro na mesma altura em todas as cenas, suficientemente baixas para não cobrir o ponto focal, e com palavras de destaque; manter enquadramento original.
+- [ ] Legendas em uma única linha, grandes, legíveis, sincronizadas, alinhadas pelo centro na mesma altura em todas as cenas, medidas individualmente pela caixa efetivamente desenhada e verificadas em quadros renderizados (incluir as mais longas e transições), suficientemente baixas para não cobrir o ponto focal, e com palavras de destaque; manter enquadramento original.
 - [ ] Imagens concretas e profissionais que explicam a fala.
 - [ ] Gráficos e comparações legíveis; resultados hipotéticos rotulados; conferir alinhamento geométrico e espaçamento em pixels dos diagramas em todos os estágios.
 - [ ] Capa oficial identificada quando houver citação de livro.
@@ -188,5 +188,7 @@ A importação, o agendamento e a publicação fazem parte de etapas distintas. 
 | Aula 02/20 — revisão visual e correção da revisão (20/12/2026) | A primeira revisão separou a legenda numa faixa própria e reenquadrou o avatar, abordagem rejeitada pelo Marcelo por mudar desnecessariamente a composição. Orientação definitiva: restaurar imagens e avatar de tela cheia, manter identidade e estilo da legenda, apenas alinhá-la e posicioná-la mais abaixo; refazer somente a geometria do Círculo Dourado com diferença radial de 100 px, contorno uniforme e centro estável, rótulos centrados nas faixas. Não fazer alterações adicionais não solicitadas. Preservar roteiro, áudio, descrição, horário e demais posts. |
 
 | Aula 02/20 — revisão exclusiva de legendas | Marcelo esclareceu: não alterar absolutamente nenhum outro elemento do vídeo; legendas apenas em uma linha por vez, centralizadas e um pouco abaixo da revisão anterior. Eixo fixo x=540, y=1480, em 1080 × 1920. Dividir os blocos longos dentro dos intervalos anteriores (sincronismo interno aproximado); preservar cores, fundo local, layout visual, diagrama e áudio. Verificar a ausência de legendas anteriores residuais. |
+
+| Aula 03/20 — missão e propósito | Reutilizar rigorosamente a legenda aprovada na aula 02: linha única em todas as cenas, eixo x=540/y=1480, fonte 72 px, largura textual máxima 820 px, fundo local 114 px. Validar numericamente a caixa pintada de todas as legendas, o alinhamento vertical/horizontal e a ausência de quebra, com conferência de quadros renderizados; usar SRT real, preservar a sequência textual completa e não separar nomes próprios. 43 legendas medidas; 16 quadros revisados. Gráfico de propósito e missão em estágios narrados, caixas com espaçamento constante, rótulos centrados; imagens ilustrativas distintas de confeitaria, celebração, trabalho artesanal e atendimento. Manter o look original em tela cheia; não criar área vazia para legendas. Duração natural 52,52 s. Revisão por amostragem de quadros e análise técnica do áudio, sem escuta integral. |
 
 Este guia documenta o padrão editorial e a integração com a fila; não contém mídias, credenciais ou identificadores privados.
