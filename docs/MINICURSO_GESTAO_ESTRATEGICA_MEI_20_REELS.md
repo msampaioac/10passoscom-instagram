@@ -1,15 +1,28 @@
 # Minicurso gratuito de gestão estratégica para o MEI
 
 **Série:** Do MEI à empresa de sucesso  
-**Versão:** 2.7 · 20/12/2026  
+**Versão:** 2.8 · 20/12/2026  
 **Formato:** 20 Reels de aproximadamente 60 segundos, 9:16, 1080 × 1920.  
 **Público:** microempreendedores individuais.  
-**Status:** 01/20 publicado em teste antecipado, em 20/12/2026 às 00:21 no Acre (02:21 Brasília, 05:21 UTC). Confirmado pelo GitHub Actions e `publicados.csv`. Aula 02/20 produzida, revisão 4 explicitamente aprovada pelo Marcelo em 20/12/2026, e incluída na agenda de 21/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aula 03/20 produzida e incluída na agenda de 22/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aula 04/20 produzida e incluída na agenda de 23/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aula 05/20 produzida, revisada, explicitamente aprovada por Marcelo e incluída na agenda de 24/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aula 06/20 produzida e revisada com o novo look escolhido explicitamente por Marcelo, aprovada por Marcelo e incluída na agenda de 25/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aula 07/20 produzida e revisada com o look aprovado da aula 06, incluída na agenda de 26/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aula 08/20 produzida e revisada com o look aprovado das aulas 06–07 e incluída na agenda de 27/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aulas 09–20 aguardam produção e permanecem no horário normal.
+**Status:** 01/20 publicado em teste antecipado, em 20/12/2026 às 00:21 no Acre (02:21 Brasília, 05:21 UTC). Confirmado pelo GitHub Actions e `publicados.csv`. Aula 02/20 produzida, revisão 4 explicitamente aprovada pelo Marcelo em 20/12/2026, e incluída na agenda de 21/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aula 03/20 produzida e incluída na agenda de 22/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aula 04/20 produzida e incluída na agenda de 23/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aula 05/20 produzida, revisada, explicitamente aprovada por Marcelo e incluída na agenda de 24/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aula 06/20 produzida e revisada com o novo look escolhido explicitamente por Marcelo, aprovada por Marcelo e incluída na agenda de 25/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aula 07/20 produzida e revisada com o look aprovado da aula 06, incluída na agenda de 26/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aula 08/20 produzida e revisada com o look aprovado das aulas 06–07 e incluída na agenda de 27/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aulas 09–20 com abordagem pedagógica revisada; roteiros e descrições preparados para conferência antes da gravação. Novo look a confirmar para a produção; não existe agendamento das aulas 09–20 enquanto não houver mídia final.
 **Publicação:** uma aula diária às 06:00 no Acre (08:00 Brasília, 11:00 UTC), uma hora antes do primeiro post já existente, em ordem de 01/20 a 20/20.
 
 Objetivo: ensinar identidade empresarial, reconhecer dores e possíveis causas, aplicar planejamento estratégico, organizar resultados, preparar a continuidade e evolução do negócio. Cada aula tem objetivo, texto narrado, orientação visual e descrição para Instagram em formato de miniaula escrita, com dor, motivo, orientação, exercício prático e exatamente cinco hashtags.
 
 Aplicar a [Skill de produção cumulativa](PADRAO_PRODUCAO_REELS_MEI.md). Preservar o look de podcast à mesa escolhido por Marcelo (Marcelo Sampaio podcasting at desk), sua voz autorizada e enquadramento original; mudar look ou cenário somente mediante solicitação. Aplicar os parâmetros técnicos de [REELS_MEI_CONFIG.json](REELS_MEI_CONFIG.json) e o checklist do padrão cumulativo antes de enviar cada aula. Legendas legíveis, sincronizadas e em uma única linha por vez, imagens profissionais/licenciadas, gráficos proporcionalmente corretos, fontes no vídeo e na descrição quando houver estatísticas. Sem publicidade do GePro. As referências temporais são aproximações; ajustar ao ritmo real da voz sem acelerar artificialmente. Enviar apenas o vídeo final de cada nova aula ao agendador do perfil @10passoscom, junto com sua descrição, conforme a seção 5.2 da Skill. Preservar os quatro posts atuais e não incluir vídeos anteriores ao minicurso.
+
+## Proposta pedagógica revisada — 20/12/2026
+
+Por orientação de Marcelo, preservar integralmente os oito vídeos já produzidos e transformar as aulas restantes em uma jornada de **construção do planejamento estratégico do próprio MEI**. Cada aula começa por uma dor reconhecível, investiga possíveis causas sem atribuição causal indevida, apresenta solução prática, exercício e uma entrega que passa a integrar o plano. Conectar uma aula à anterior; utilizar a confeitaria fictícia como estudo de caso recorrente a partir da aula 11 e exemplos ilustrativos profissionais. Não limitar a série a conceitos ou ferramentas isoladas.
+
+- **Módulo 1 — Identidade empresarial (01–06):** propósito, missão, visão, valores e posicionamento.
+- **Módulo 2 — Dores e diagnóstico (07–10):** concorrência, fidelização, demanda e saúde financeira.
+- **Módulo 3 — Planejamento estratégico na prática (11–16):** direção, FOFA, prioridades, metas, ações e indicadores.
+- **Módulo 4 — Sobrevivência e crescimento (17–20):** processos, vulnerabilidades, riscos e consolidação.
+
+**Entrega final:** planejamento estratégico simplificado de uma página, com horizonte inicial de 90 dias: identidade; diagnóstico FOFA e situação financeira; prioridade estratégica; objetivo/meta; três ações 5W2H; indicadores e rotina semanal de revisão; riscos, prevenção e contingência. Sem promessa de crescimento garantido ou mudança obrigatória de porte. O caderno de exercícios complementar é uma sugestão a avaliar, não um material já produzido.
+
+Manter o padrão de edição cumulativo, fontes oficiais para estatísticas, descrição-miniaula com cinco hashtags e nenhuma publicidade GePro. Ajustes pontuais de gancho nas aulas 11, 12, 15 e 20 reforçam a dor antes da solução; aferir duração natural após a gravação. Confirmar look e descrição antes da produção.
 
 ## Índice
 
@@ -21,18 +34,18 @@ Aplicar a [Skill de produção cumulativa](PADRAO_PRODUCAO_REELS_MEI.md). Preser
 - 06/20 — Por que o cliente deveria escolher você?
 - 07/20 — Você está preso em uma guerra de preços?
 - 08/20 — Por que seus clientes não voltam?
-- 09/20 — Por que você não consegue vender o suficiente?
+- 09/20 — Por que sua empresa não vende o suficiente?
 - 10/20 — Você trabalha muito, mas não sobra dinheiro?
-- 11/20 — O que é planejamento estratégico?
-- 12/20 — Conheça sua empresa com a análise SWOT
+- 11/20 — Como o planejamento estratégico pode transformar sua empresa?
+- 12/20 — Você realmente conhece sua empresa?
 - 13/20 — Nem toda oportunidade vale a pena
 - 14/20 — Transforme seus sonhos em metas
-- 15/20 — Como criar um plano de ação
-- 16/20 — Como saber se sua estratégia está funcionando?
+- 15/20 — Como tirar seu planejamento do papel?
+- 16/20 — Sua estratégia está funcionando?
 - 17/20 — Sua empresa está preparada para crescer?
 - 18/20 — Por que tantos MEIs encerram suas atividades?
 - 19/20 — O que a pandemia ensinou aos empreendedores?
-- 20/20 — Você pode deixar de ser MEI e construir uma grande empresa?
+- 20/20 — Do MEI à empresa de sucesso
 
 ## Módulo 1 — Identidade empresarial
 
@@ -317,6 +330,8 @@ Teste a proposta em conversas reais com clientes. Diferenciar-se não é promete
 
 ---
 
+## Módulo 2 — Dores do empreendedor e diagnóstico
+
 ### Reel 07/20 — Você está preso em uma guerra de preços?
 
 **Objetivo:** Relacionar falta de diferenciação e pressão por descontos.
@@ -414,27 +429,33 @@ Faça pequenas correções a cada semana. Fidelização é construída com valor
 
 ---
 
-### Reel 09/20 — Por que você não consegue vender o suficiente?
+### Reel 09/20 — Por que sua empresa não vende o suficiente?
 
 **Objetivo:** Ensinar a investigar a demanda antes de intensificar a divulgação.
 
+**Dor:** Investir em divulgação e descontos sem conseguir vender o suficiente.
+
+**Solução:** Investigar demanda e público, relacionar necessidades à missão e ao posicionamento e testar uma melhoria.
+
+**Entrega para o planejamento de 90 dias:** Conversar com cinco clientes e identificar uma melhoria na oferta.
+
 **Roteiro narrado**
 
-Você divulga sua empresa todos os dias, mas as vendas continuam abaixo do esperado?
+Você divulga sua empresa, publica nas redes sociais, oferece descontos, mas as vendas continuam abaixo do esperado?
 
-Na sondagem do Sebrae de maio de 2025, 23,1% dos MEIs apontaram a demanda insuficiente como um obstáculo ao desenvolvimento do negócio.
+Em maio de 2025, uma pesquisa do Sebrae apontou que 23,1% dos MEIs consultados identificavam a demanda insuficiente como uma limitação ao desenvolvimento do negócio.
 
-Mas vender pouco pode ter diferentes causas: público inadequado, comunicação pouco clara, preço incompatível ou mudanças no mercado.
+Mas será que o problema é apenas a falta de divulgação?
 
-O planejamento estratégico ajuda você a investigar essas hipóteses.
+Talvez você esteja oferecendo a solução errada, para o público errado ou comunicando mal o valor daquilo que vende.
 
-Converse com cinco clientes, descubra quais necessidades eles possuem e compare suas expectativas com o que sua empresa oferece.
+Retome a missão e o posicionamento que você definiu nas aulas anteriores.
 
-A partir disso, escolha uma melhoria para testar durante as próximas semanas.
+Converse com cinco clientes atuais ou potenciais. Descubra suas necessidades e por que comprariam de você.
 
-Antes de investir mais para vender, certifique-se de que está oferecendo a solução certa para as pessoas certas.
+Antes de investir mais em divulgação, descubra se sua empresa oferece aquilo que seu cliente realmente precisa.
 
-**Direção visual:** Gráfico proporcional de 23,1% com fonte e período; animação necessidade do cliente → solução oferecida.
+**Direção visual:** Gráfico proporcional de 23,1% com fonte e período; público → necessidade → solução. Retomar missão e posicionamento; fotos profissionais ilustrativas. Desafio: conversar com cinco clientes atuais ou potenciais.
 
 **Fontes:**
 - [Sebrae — Sondagem Econômica do MEI, maio de 2025 (divulgada em 30/06/2025)](https://agenciasebrae.com.br/economia-e-politica/otimismo-marca-o-mes-de-maio-entre-microempreendedores-individuais/)
@@ -443,18 +464,18 @@ Antes de investir mais para vender, certifique-se de que está oferecendo a solu
 
 Vídeo 09/20 - Minicurso gratuito de gestão estratégica para o MEI.
 
-Por que você não consegue vender o suficiente?
+Por que sua empresa não vende o suficiente?
 
-Em maio de 2025, 23,1% dos MEIs apontaram demanda insuficiente como fator limitativo na sondagem do Sebrae. Vender pouco pode envolver público, oferta, comunicação, preço ou mudanças externas.
+Seu negócio vende pouco mesmo com divulgação frequente? Antes de investir mais ou reduzir preços, investigue qual necessidade o cliente tem e se sua oferta atende a essa necessidade. Em maio de 2025, 23,1% dos MEIs consultados pelo Sebrae apontaram demanda insuficiente como fator que limitava o desenvolvimento do negócio.
 
-O planejamento estratégico ajuda a investigar essas hipóteses antes de gastar mais com divulgação.
+O planejamento começa com a compreensão do mercado. Retome sua missão e seu posicionamento das aulas anteriores. Compare o que o seu público valoriza com o que sua empresa entrega. Não presuma que o problema seja apenas marketing: investigue hipóteses.
 
 Exercício prático:
 1. Converse com cinco clientes atuais ou potenciais.
-2. Pergunte o que precisam, o que valorizam e por que compram ou não.
-3. Escolha uma melhoria na oferta, teste durante algumas semanas e compare o resultado.
+2. Registre suas necessidades e motivos de compra ou não compra.
+3. Escolha uma melhoria na oferta, teste-a por algumas semanas e registre o resultado.
 
-Evite interpretar toda queda nas vendas como falta de divulgação. Conhecer o mercado é parte fundamental da estratégia comercial.
+Leve a principal necessidade encontrada para o diagnóstico estratégico. Conhecer o cliente vem antes de investir mais para vender.
 
 Fonte: Sebrae — Sondagem Econômica do MEI, maio de 2025 (divulgada em 30/06/2025): https://agenciasebrae.com.br/economia-e-politica/otimismo-marca-o-mes-de-maio-entre-microempreendedores-individuais/
 
@@ -466,23 +487,29 @@ Fonte: Sebrae — Sondagem Econômica do MEI, maio de 2025 (divulgada em 30/06/2
 
 **Objetivo:** Relacionar gestão financeira, prioridades e sustentabilidade.
 
+**Dor:** Trabalhar e faturar, mas não saber se há lucro ou dinheiro para pagar contas.
+
+**Solução:** Distinguir faturamento, lucro e caixa; separar registros e conhecer receitas, custos, despesas e prazos.
+
+**Entrega para o planejamento de 90 dias:** Calcular o resultado do último mês, verificar o caixa e registrar prazos.
+
 **Roteiro narrado**
 
-Você trabalha o mês inteiro, vende seus produtos, paga as contas e, no final, não sabe quanto realmente ganhou?
+Você trabalha o mês inteiro, atende clientes, vende seus produtos e, quando chega o fim do mês, não sabe quanto realmente ganhou?
 
-Em maio de 2025, 25,5% dos MEIs apontaram o custo financeiro como um fator limitante ao desenvolvimento, segundo o Sebrae.
+Em maio de 2025, 25,5% dos MEIs consultados pelo Sebrae apontaram o custo financeiro como uma limitação ao crescimento do negócio.
 
-O primeiro passo para enfrentar dificuldades financeiras é conhecer seus próprios números.
+Imagine que sua empresa faturou cinco mil reais e teve quatro mil reais em custos e despesas. Nesse exemplo simplificado, o resultado foi de mil reais.
 
-Separe as finanças pessoais das empresariais. Registre as receitas, os custos diretamente ligados às vendas e as despesas fixas.
+Mas atenção: lucro não é necessariamente dinheiro disponível no caixa.
 
-Descubra se o preço que você cobra é suficiente para cobrir seus gastos e proporcionar lucro.
+Separe suas finanças pessoais das empresariais. Registre receitas, gastos e prazos de recebimento e pagamento.
 
-Com essas informações, seu planejamento estratégico passa a considerar metas realistas e investimentos sustentáveis.
+Com esses dados, você poderá estabelecer metas e avaliar investimentos com mais segurança.
 
-Faturar não é a mesma coisa que lucrar. Conhecer essa diferença pode melhorar suas decisões.
+Vender mais é importante. Construir uma empresa financeiramente saudável é fundamental.
 
-**Direção visual:** Gráfico proporcional de 25,5% com fonte e período; exemplo fictício rotulado de faturamento menos custos e despesas.
+**Direção visual:** Gráfico proporcional de 25,5% e fonte/período; exemplo fictício: R$ 5.000 de faturamento − R$ 4.000 de custos/despesas = R$ 1.000 de resultado simplificado. Diferenciar lucro e caixa, sem pressupor que sejam iguais. Fonte para fluxo de caixa/indicadores: https://blog.rn.sebrae.com.br/indicadores-de-desempenho-para-mei/.
 
 **Fontes:**
 - [Sebrae — Sondagem Econômica do MEI, maio de 2025 (divulgada em 30/06/2025)](https://agenciasebrae.com.br/economia-e-politica/otimismo-marca-o-mes-de-maio-entre-microempreendedores-individuais/)
@@ -493,104 +520,126 @@ Vídeo 10/20 - Minicurso gratuito de gestão estratégica para o MEI.
 
 Você trabalha muito, mas não sobra dinheiro?
 
-Em maio de 2025, 25,5% dos MEIs apontaram o custo financeiro como fator limitativo, segundo o Sebrae. Conhecer os números do próprio negócio é o primeiro passo para decidir melhor.
+Vender não significa necessariamente lucrar. Quando as finanças pessoais e empresariais estão misturadas, o empreendedor pode trabalhar muito sem saber o resultado nem o dinheiro disponível. Na sondagem do Sebrae de maio de 2025, 25,5% dos MEIs consultados apontaram custo financeiro como fator limitativo.
 
-Faturamento corresponde às vendas; lucro é o resultado após custos e despesas. O caixa também depende dos prazos de recebimento e pagamento.
+Em um exemplo ilustrativo, R$ 5.000 de faturamento menos R$ 4.000 em custos e despesas resulta em R$ 1.000. O saldo de caixa pode ser diferente, pois entradas e pagamentos ocorrem em datas diferentes. Conhecer ambos orienta metas, preços e investimentos.
 
 Exercício prático:
-1. Separe registros pessoais e empresariais.
-2. Anote receitas, custos, despesas e prazos de pagamento.
-3. Calcule o resultado do período e confira o caixa disponível.
+1. Separe os registros pessoais e empresariais.
+2. Anote faturamento, custos, despesas e prazos de recebimento e pagamento.
+3. Calcule o resultado do período e acompanhe o caixa; procure orientação adequada se precisar reorganizar dívidas.
 
-Use as informações para avaliar preços, gastos e metas. Se precisar contratar crédito ou reorganizar dívidas, procure orientação contábil ou financeira adequada.
+Registre o resultado e os limites financeiros no seu planejamento. Faturamento, lucro e caixa respondem a perguntas diferentes.
 
 Fonte: Sebrae — Sondagem Econômica do MEI, maio de 2025 (divulgada em 30/06/2025): https://agenciasebrae.com.br/economia-e-politica/otimismo-marca-o-mes-de-maio-entre-microempreendedores-individuais/
+
+Referência complementar — Sebrae, indicadores de desempenho para MEI: https://blog.rn.sebrae.com.br/indicadores-de-desempenho-para-mei/
 
 #MEI #GestaoFinanceira #Lucro #ControleFinanceiro #PlanejamentoEstrategico
 
 ---
 
-### Reel 11/20 — O que é planejamento estratégico?
+## Módulo 3 — Planejamento estratégico na prática
+
+### Reel 11/20 — Como o planejamento estratégico pode transformar sua empresa?
 
 **Objetivo:** Apresentar o planejamento como ferramenta acessível ao MEI.
 
+**Dor:** Resolver urgências diariamente sem uma direção clara para o negócio.
+
+**Solução:** Transformar identidade e diagnóstico em direção, objetivos, ações e rotina de revisão.
+
+**Entrega para o planejamento de 90 dias:** Responder onde estou, aonde quero chegar e como chegar; recuperar a identidade das aulas 01–06.
+
 **Roteiro narrado**
 
-Você acredita que planejamento estratégico é uma ferramenta exclusiva das grandes empresas?
+Você passa o dia resolvendo urgências e termina o mês sem saber se seu negócio realmente avançou?
 
-Na verdade, qualquer empreendedor pode utilizar seus princípios para organizar o negócio.
+Nas aulas anteriores, construímos a identidade e identificamos as dores da empresa. Agora, como transformar esse conhecimento em resultados?
 
-Planejar estrategicamente significa compreender onde sua empresa está, definir aonde deseja chegar e escolher as ações necessárias para alcançar seus objetivos.
+É aqui que entra o planejamento estratégico.
 
-Imagine um MEI que trabalha com alimentação e deseja aumentar suas vendas. Antes de comprar novos equipamentos, ele precisa conhecer seus clientes, avaliar seus recursos e identificar oportunidades.
+Imagine uma pequena confeitaria que deseja se tornar referência em bolos para festas em sua cidade.
 
-Depois, estabelece uma meta e um plano de ação.
+Ela precisa conhecer sua realidade, compreender seu mercado, estabelecer objetivos e definir as ações necessárias para alcançá-los.
 
-Comece respondendo a três perguntas: qual é minha situação atual? Qual resultado quero alcançar? O que preciso fazer para chegar lá?
+Pegue uma folha de papel e responda a três perguntas: onde minha empresa está hoje? Aonde quero chegar? O que preciso fazer para chegar lá?
 
-O planejamento estratégico ajuda a transformar esforço em direção.
+Nas próximas aulas, vamos transformar essas respostas em um planejamento estratégico.
 
-**Direção visual:** Fluxo animado: Onde estou? (diagnóstico) → Aonde quero chegar? (objetivos/metas) → Como chegar lá? (plano de ação).
+Você não precisa ter uma grande empresa para começar a pensar estrategicamente.
+
+**Direção visual:** Diagnóstico → direção estratégica → execução. Introduzir confeitaria fictícia como estudo de caso recorrente, a partir da identidade definida anteriormente.
 
 **Descrição para Instagram**
 
 Vídeo 11/20 - Minicurso gratuito de gestão estratégica para o MEI.
 
-O que é planejamento estratégico?
+Como o planejamento estratégico pode transformar sua empresa?
 
-O empreendedor passa o dia resolvendo urgências e pode terminar a semana sem saber se o negócio avançou. Planejamento estratégico ajuda a estabelecer uma direção para não decidir apenas por reação.
+Trabalhar o dia inteiro resolvendo urgências não significa avançar em direção aos objetivos da empresa. Sem planejamento, recursos limitados podem ser utilizados em decisões desconectadas da identidade e das necessidades do cliente.
 
-Planejar é compreender a situação atual, definir objetivos e escolher ações possíveis com os recursos disponíveis.
+A estratégia começa com três perguntas: onde estou, aonde quero chegar e como chegar? Nas aulas anteriores você definiu sua identidade e investigou as dores do negócio. Agora vai usar essas informações para construir seu planejamento de uma página para os próximos 90 dias. Uma pequena confeitaria fictícia será nosso exemplo recorrente.
 
 Exercício prático:
-1. Onde estou? Registre resultados e dificuldades.
-2. Aonde quero chegar? Escolha um resultado desejado.
-3. Como chegar lá? Defina ações, recursos e prazos.
+1. Recupere propósito, missão, visão, valores e posicionamento.
+2. Registre resultados, dores e situação atual.
+3. Defina a direção desejada e abra uma folha para o plano de 90 dias.
 
-Reserve um momento semanal para verificar o progresso e ajustar as ações. Planejamento não elimina imprevistos, mas ajuda a decidir com mais clareza quando eles acontecem.
+Esta é a base do plano que vamos completar nas próximas aulas. Planejamento não elimina imprevistos, mas orienta as decisões.
 
 #MEI #PlanejamentoEstrategico #GestaoEmpresarial #Metas #Empreendedorismo
 
 ---
 
-### Reel 12/20 — Conheça sua empresa com a análise SWOT
+### Reel 12/20 — Você realmente conhece sua empresa?
 
 **Objetivo:** Ensinar o diagnóstico estratégico por meio da análise FOFA.
 
+**Dor:** Ter muitos problemas e não saber por onde começar.
+
+**Solução:** Separar fatores internos e externos com a FOFA e priorizar uma oportunidade e uma fraqueza.
+
+**Entrega para o planejamento de 90 dias:** Elaborar a matriz FOFA e escolher uma oportunidade e uma fraqueza a tratar.
+
 **Roteiro narrado**
 
-Você sabe quais são as principais forças e fraquezas da sua empresa?
+Quando todos os problemas parecem urgentes, como saber por onde começar?
 
-Uma ferramenta chamada análise SWOT, também conhecida como FOFA, ajuda a organizar essa reflexão.
+Antes de definir como crescer, você precisa conhecer sua realidade.
 
-As forças representam aquilo que sua empresa faz bem. As fraquezas são aspectos internos que precisam melhorar. As oportunidades são condições externas que podem favorecer o negócio. E as ameaças são fatores externos que podem prejudicá-lo.
+Uma ferramenta chamada análise SWOT, ou matriz FOFA, pode ajudar.
 
-Uma pequena confeitaria, por exemplo, pode ter produtos excelentes, pouca capacidade de produção, demanda crescente por encomendas e aumento no preço dos ingredientes.
+Imagine nossa pequena confeitaria.
 
-Divida uma folha em quatro partes e registre esses elementos.
+Sua força é a qualidade dos bolos. Sua fraqueza é a capacidade limitada de produção. Sua oportunidade é o aumento da procura por festas personalizadas. E sua ameaça é o crescimento do preço dos ingredientes.
 
-Depois, escolha uma oportunidade para explorar e uma fraqueza para corrigir.
+Forças e fraquezas estão relacionadas ao ambiente interno. Oportunidades e ameaças vêm do ambiente externo.
 
-Conhecer sua realidade é o primeiro passo para planejar.
+Divida uma folha em quatro partes e faça essa mesma análise para o seu negócio.
 
-**Direção visual:** Matriz FOFA em quatro quadrantes: qualidade dos produtos, baixa capacidade produtiva, aumento de encomendas e aumento dos custos. Identificar análise como exemplo ilustrativo.
+Depois, escolha uma oportunidade que deseja aproveitar e uma fraqueza que precisa corrigir.
+
+Uma boa estratégia começa com um diagnóstico honesto da realidade.
+
+**Direção visual:** Matriz FOFA com quatro quadrantes e distinção interno/externo: qualidade dos bolos, capacidade limitada, procura por festas personalizadas, aumento de preço dos ingredientes. Exemplo ilustrativo.
 
 **Descrição para Instagram**
 
 Vídeo 12/20 - Minicurso gratuito de gestão estratégica para o MEI.
 
-Conheça sua empresa com a análise SWOT
+Você realmente conhece sua empresa?
 
-Quando todos os problemas parecem urgentes, o MEI precisa distinguir o que está sob seu controle das condições externas do mercado.
+Quando todos os problemas parecem urgentes, fica difícil saber quais resolver primeiro. A análise SWOT, ou FOFA, ajuda a separar forças e fraquezas internas de oportunidades e ameaças externas.
 
-A análise SWOT, ou FOFA, organiza forças e fraquezas internas, oportunidades e ameaças externas. Uma confeitaria pode ter produtos excelentes, capacidade produtiva limitada, demanda crescente e aumento do custo dos ingredientes.
+Na confeitaria fictícia, a qualidade dos bolos é uma força; a capacidade limitada de produção, uma fraqueza; a procura por festas personalizadas, uma oportunidade; e o aumento no preço dos ingredientes, uma ameaça. Não é suficiente preencher os quadrantes: o diagnóstico deve orientar escolhas.
 
 Exercício prático:
-1. Divida uma folha em quatro quadrantes.
-2. Registre fatos concretos de cada categoria.
-3. Escolha uma força para potencializar, uma fraqueza para corrigir, uma oportunidade para testar e uma ameaça para acompanhar.
+1. Divida uma folha em quatro quadrantes e use fatos concretos.
+2. Registre forças, fraquezas, oportunidades e ameaças.
+3. Escolha uma oportunidade a explorar e uma fraqueza a corrigir.
 
-Priorize conforme impacto e possibilidade de ação. O diagnóstico deve servir às decisões, não apenas produzir uma lista.
+Guarde essa matriz: ela vai fundamentar as escolhas estratégicas da próxima aula. Um diagnóstico só tem valor quando orienta ação.
 
 #MEI #AnaliseSWOT #AnaliseFOFA #PlanejamentoEstrategico #GestaoEmpresarial
 
@@ -600,23 +649,31 @@ Priorize conforme impacto e possibilidade de ação. O diagnóstico deve servir 
 
 **Objetivo:** Ensinar a estabelecer prioridades estratégicas.
 
+**Dor:** Aceitar oportunidades desalinhadas e comprometer recursos escassos.
+
+**Solução:** Filtrar oportunidades por identidade, capacidade, viabilidade e diagnóstico SWOT.
+
+**Entrega para o planejamento de 90 dias:** Selecionar uma oportunidade prioritária alinhada à identidade, capacidade e viabilidade para os próximos 90 dias.
+
 **Roteiro narrado**
 
 Você já aceitou um serviço que não dominava ou comprou um equipamento simplesmente porque parecia uma boa oportunidade?
 
-Nem toda oportunidade contribui para o crescimento da sua empresa.
+Um dos maiores desafios do empreendedor é saber dizer não.
 
-A identidade empresarial e o planejamento estratégico ajudam a avaliar quais decisões estão alinhadas ao seu propósito, aos seus objetivos e aos recursos disponíveis.
+Imagine que nossa confeitaria receba propostas para vender salgados, oferecer refeições e produzir bolos personalizados.
 
-Antes de iniciar uma nova atividade, faça três perguntas: isso atende ao público que quero conquistar? Tenho capacidade para entregar com qualidade? Essa oportunidade pode gerar resultado financeiro saudável?
+Será que todas essas oportunidades contribuem para sua visão de futuro?
 
-Se as respostas forem incertas, faça um teste pequeno antes de comprometer grandes recursos.
+Antes de decidir, faça três perguntas: essa oportunidade está alinhada à minha identidade? Tenho capacidade para atender com qualidade? Ela pode gerar um resultado financeiro saudável?
 
-Estratégia não é fazer tudo o que aparece.
+Se as respostas forem incertas, faça um pequeno teste antes de comprometer seus recursos.
 
-É escolher conscientemente aquilo que contribui para os resultados que você deseja alcançar.
+Utilize também a análise SWOT da aula anterior para avaliar os riscos.
 
-**Direção visual:** Funil de oportunidades com filtros de público, capacidade de entrega e viabilidade financeira.
+Estratégia não é tentar fazer tudo. É escolher aquilo que realmente contribui para os seus objetivos.
+
+**Direção visual:** Funil animado: identidade, capacidade e viabilidade financeira; mostrar oportunidades hipotéticas da confeitaria e retomar análise SWOT.
 
 **Descrição para Instagram**
 
@@ -624,16 +681,16 @@ Vídeo 13/20 - Minicurso gratuito de gestão estratégica para o MEI.
 
 Nem toda oportunidade vale a pena
 
-Aceitar todos os serviços, comprar equipamentos por impulso ou ampliar a variedade sem conhecer a demanda pode dispersar recursos e comprometer a qualidade.
+Aceitar todos os serviços ou comprar equipamentos por impulso pode dispersar recursos e comprometer a qualidade. O problema nem sempre é falta de esforço: pode ser falta de prioridade.
 
-Uma decisão estratégica precisa fazer sentido diante do propósito, dos objetivos e da capacidade do negócio. Avalie se a oportunidade atende seu público, se consegue entregar bem e se o resultado esperado justifica o esforço.
+Use sua identidade, visão e matriz FOFA para avaliar cada oportunidade. Na confeitaria do exemplo, vender salgados, oferecer refeições e produzir bolos personalizados são alternativas distintas. Qual atende melhor ao público, à capacidade e ao resultado financeiro desejado? Teste em pequena escala quando houver incerteza.
 
 Exercício prático:
-1. Liste três oportunidades em avaliação.
-2. Compare alinhamento à identidade, capacidade e viabilidade financeira.
-3. Escolha uma para testar em pequena escala antes de assumir compromissos maiores.
+1. Liste três oportunidades ligadas ao diagnóstico da aula anterior.
+2. Compare alinhamento, capacidade e viabilidade financeira.
+3. Selecione uma para testar nos próximos 90 dias.
 
-Estratégia envolve escolha. Proteger seus recursos para o que realmente importa também é criar valor.
+Registre sua oportunidade prioritária. Estratégia significa proteger recursos para aquilo que realmente importa.
 
 #MEI #Estrategia #TomadaDeDecisao #Prioridades #PlanejamentoEstrategico
 
@@ -643,23 +700,31 @@ Estratégia envolve escolha. Proteger seus recursos para o que realmente importa
 
 **Objetivo:** Ensinar a construção de metas mensuráveis.
 
+**Dor:** Querer crescer sem saber quanto, quando ou como medir o resultado.
+
+**Solução:** Transformar objetivo em resultado específico mensurável com prazo e viabilidade.
+
+**Entrega para o planejamento de 90 dias:** Estabelecer um objetivo e uma meta mensurável de 90 dias, com valor atual, valor desejado e prazo.
+
 **Roteiro narrado**
 
-Você tem como objetivo vender mais? Então precisa transformar essa intenção em uma meta que possa acompanhar.
+Você deseja que sua empresa cresça. Mas como saberá se realmente está crescendo?
 
-Dizer que deseja aumentar as vendas não esclarece quanto pretende crescer nem quando deseja alcançar esse resultado.
+Existe uma diferença entre ter um objetivo e estabelecer uma meta.
 
-Imagine um empreendedor que vende cinquenta produtos por mês. Ele pode estabelecer como meta alcançar sessenta vendas mensais dentro de três meses, desde que tenha capacidade e demanda para isso.
+Imagine que nossa confeitaria tenha como objetivo ampliar sua presença no mercado de festas.
 
-Agora existe um resultado específico, mensurável e com prazo.
+Atualmente, ela vende cinquenta bolos por mês. Uma possível meta seria alcançar sessenta vendas mensais dentro de noventa dias, desde que exista demanda e capacidade de produção.
 
-Escolha uma meta para sua empresa: vendas, satisfação dos clientes, redução de desperdícios ou aumento da lucratividade.
+Isso representa um crescimento de vinte por cento.
 
-Registre o resultado atual, o resultado desejado e o prazo.
+Agora temos um resultado que pode ser medido e um prazo para alcançá-lo.
 
-Uma boa meta transforma uma intenção em um compromisso que pode ser acompanhado.
+Escolha um objetivo para sua empresa e registre três informações: o resultado atual, o resultado desejado e o prazo.
 
-**Direção visual:** Exemplo ilustrativo: 50 vendas mensais → meta de 60 vendas em 90 dias (+20%). Mostrar valores e prazo.
+Uma meta bem definida ajuda a transformar sua visão de futuro em um compromisso concreto.
+
+**Direção visual:** Gráfico proporcional: 50 bolos vendidos/mês → meta de 60/mês em 90 dias (+20%); cenário hipotético, sem garantia; diferenciar objetivo e meta.
 
 **Descrição para Instagram**
 
@@ -667,132 +732,156 @@ Vídeo 14/20 - Minicurso gratuito de gestão estratégica para o MEI.
 
 Transforme seus sonhos em metas
 
-“Quero vender mais” é uma intenção. Sem quantidade e prazo, fica difícil saber se suas ações funcionaram.
+Querer vender mais é uma intenção, mas sem um resultado mensurável e um prazo não será possível avaliar o progresso. Um objetivo indica uma direção; a meta estabelece o resultado a alcançar.
 
-Uma meta define um resultado específico, mensurável e com prazo, considerando demanda e capacidade. Exemplo ilustrativo: passar de 50 para 60 vendas mensais em três meses é uma meta de crescimento de 20%.
+Exemplo ilustrativo: a confeitaria pretende fortalecer sua presença no mercado de festas e considera passar de 50 para 60 bolos vendidos por mês em 90 dias. O crescimento pretendido é de 20%, desde que demanda, capacidade e saúde financeira sustentem a meta.
 
 Exercício prático:
-1. Escolha um resultado importante.
-2. Registre o valor atual e o desejado.
-3. Defina um prazo e a frequência de revisão.
+1. Escolha um objetivo estratégico conectado à visão e à prioridade escolhida.
+2. Registre situação atual, resultado desejado e prazo de 90 dias.
+3. Confirme se a meta é compatível com demanda e capacidade.
 
-Se os indicadores revelarem obstáculos, revise as ações ou a própria meta quando necessário. Metas orientam decisões, não devem gerar pressão sem fundamento.
+Registre a meta na sua folha de planejamento. Ela será a referência para o plano de ação e os indicadores das próximas aulas.
 
 #MEI #MetasEmpresariais #PlanejamentoEstrategico #Resultados #GestaoEmpresarial
 
 ---
 
-### Reel 15/20 — Como criar um plano de ação
+### Reel 15/20 — Como tirar seu planejamento do papel?
 
 **Objetivo:** Ensinar a aplicar os princípios da ferramenta 5W2H.
 
+**Dor:** Definir metas, mas deixá-las esquecidas na rotina.
+
+**Solução:** Detalhar três ações com 5W2H e prazo.
+
+**Entrega para o planejamento de 90 dias:** Registrar três ações 5W2H ligadas à meta.
+
 **Roteiro narrado**
 
-Você já definiu uma meta, mas não conseguiu colocá-la em prática?
+Você já estabeleceu uma meta e percebeu que ela ficou esquecida na rotina? Na aula anterior, definimos uma meta. Agora precisamos decidir como alcançá-la.
 
-Provavelmente está faltando um plano de ação.
+Uma ferramenta chamada 5W2H pode ajudar a transformar objetivos em ações.
 
-Uma ferramenta conhecida como 5W2H ajuda a transformar objetivos em tarefas organizadas.
+Ela é composta por sete perguntas: o que fazer, por que fazer, onde, quando, por quem, como e quanto custará.
 
-Ela orienta você a definir o que será feito, por que será feito, onde, quando, por quem, como e quanto custará.
+Imagine que nossa confeitaria queira aumentar suas vendas de cinquenta para sessenta bolos por mês.
 
-Imagine que sua meta seja conquistar novos clientes. Uma ação pode ser criar um catálogo digital até sexta-feira, utilizando fotos dos seus próprios produtos e respeitando um orçamento definido.
+Uma ação seria criar um catálogo digital para divulgar seus bolos personalizados pelo WhatsApp, até sexta-feira, utilizando fotos próprias, com um orçamento definido.
 
-Escolha uma meta e registre pelo menos três ações necessárias para alcançá-la.
+O próprio empreendedor seria responsável pela execução.
 
-Estabeleça prazos e acompanhe sua execução.
+Retome sua meta e registre três ações, respondendo às sete perguntas para cada uma.
 
-Uma estratégia começa a gerar valor quando deixa de ser apenas uma ideia e se transforma em ação.
+Um planejamento só começa a gerar valor quando se transforma em ação.
 
-**Direção visual:** Revelar as sete perguntas do 5W2H progressivamente; exemplo prático do catálogo digital.
+**Direção visual:** Revelar sete perguntas 5W2H e exemplo do catálogo digital: divulgar bolos personalizados via WhatsApp até sexta-feira, fotos próprias, orçamento definido e responsável empreendedor. Conectar meta 50 → 60 vendas/mês.
 
 **Descrição para Instagram**
 
 Vídeo 15/20 - Minicurso gratuito de gestão estratégica para o MEI.
 
-Como criar um plano de ação
+Como tirar seu planejamento do papel?
 
-Você já definiu uma meta e percebeu que ela ficou esquecida na rotina? Um plano de ação converte objetivos em tarefas executáveis.
+Metas esquecidas na rotina são um sinal de que falta organização da execução. O 5W2H transforma objetivos em ações, especificando o que fazer, por quê, onde, quando, por quem, como e quanto custará.
 
-A ferramenta 5W2H organiza sete perguntas: o que fazer, por quê, onde, quando, por quem, como e quanto custará. Ela ajuda a prever recursos, responsabilidades e prazos.
+Na confeitaria fictícia, uma ação para avançar de 50 a 60 vendas mensais é criar um catálogo de bolos personalizados pelo WhatsApp até sexta-feira, com fotos próprias, responsável definido e orçamento compatível. Não basta definir a meta; é preciso organizar o caminho.
 
 Exercício prático:
-1. Escolha uma meta.
-2. Escreva três ações necessárias, respondendo às sete perguntas para cada uma.
-3. Defina o primeiro prazo e revise semanalmente o andamento.
+1. Retome a meta da aula 14.
+2. Defina três ações, preenchendo as sete perguntas do 5W2H para cada uma.
+3. Estabeleça o primeiro prazo e revise a execução semanalmente.
 
-Exemplo: fotografar os produtos e organizar um catálogo digital até sexta-feira, com orçamento definido. É assim que uma estratégia sai do papel.
+Leve as três ações para seu plano de 90 dias. Planejamento ganha valor quando se transforma em execução.
 
 #MEI #5W2H #PlanoDeAcao #PlanejamentoEstrategico #GestaoEmpresarial
 
 ---
 
-### Reel 16/20 — Como saber se sua estratégia está funcionando?
+### Reel 16/20 — Sua estratégia está funcionando?
 
 **Objetivo:** Ensinar a acompanhar indicadores de desempenho.
 
+**Dor:** Não saber se as ações melhoraram os resultados.
+
+**Solução:** Comparar meta e resultado em unidades/períodos iguais, investigar desvios e corrigir ações.
+
+**Entrega para o planejamento de 90 dias:** Escolher três indicadores, registrar metas e resultados e estabelecer revisão semanal.
+
 **Roteiro narrado**
 
-Você consegue dizer se sua empresa está melhorando ou apenas tem essa impressão?
+Você consegue dizer se sua empresa está evoluindo ou apenas tem essa impressão?
 
-Os indicadores de desempenho ajudam a acompanhar os resultados do negócio com base em informações concretas.
+Os indicadores de desempenho ajudam a responder essa pergunta.
 
-Comece com três indicadores: faturamento, lucro e quantidade de clientes.
+Nossa confeitaria estabeleceu uma meta de vender sessenta bolos por mês. No último mês do prazo definido, vendeu quarenta e oito.
 
-Imagine que sua meta mensal seja vender sessenta produtos, mas você vendeu quarenta e oito. Isso significa que alcançou oitenta por cento da meta.
+Isso significa que alcançou oitenta por cento da meta.
 
-Agora investigue o que aconteceu: faltou demanda, divulgação, capacidade produtiva ou organização?
+Agora, em vez de simplesmente cobrar mais resultados, precisamos entender o que aconteceu.
 
-Acompanhe seus indicadores regularmente e utilize as informações para corrigir suas ações.
+Faltaram clientes? Houve problemas na divulgação? A capacidade de produção foi insuficiente?
 
-Não é necessário começar com sistemas complexos. Uma folha de controle pode ser suficiente.
+Escolha indicadores relacionados aos seus objetivos, como faturamento, lucro, vendas ou satisfação dos clientes.
 
-O importante é aprender com os resultados e tomar decisões melhores.
+Reserve alguns minutos por semana para acompanhar seus resultados e ajustar suas ações.
 
-**Direção visual:** Exemplo ilustrativo: realizado 48 de 60 vendas (80% da meta), divergência de 12 vendas. Barras proporcionais comparáveis.
+Planejamento estratégico não é um documento estático. É um processo contínuo de aprendizagem e melhoria.
+
+**Direção visual:** Comparar 48 vendas no último mês do prazo com a meta de 60 vendas/mês: 80%, diferença de 12; exemplo fictício, gráfico proporcional. Medir → analisar → corrigir.
 
 **Descrição para Instagram**
 
 Vídeo 16/20 - Minicurso gratuito de gestão estratégica para o MEI.
 
-Como saber se sua estratégia está funcionando?
+Sua estratégia está funcionando?
 
-Sem indicadores, você pode decidir apenas pela sensação de que o negócio está melhor ou pior. Os números ajudam a investigar o que aconteceu.
+Quando o empreendedor não mede os resultados, pode continuar realizando ações que não funcionam ou descartar iniciativas promissoras cedo demais. Os indicadores mostram a diferença entre o que se planejou e o que aconteceu.
 
-Comece com faturamento, lucro, clientes ou vendas. Compare resultado e meta usando a mesma unidade e período. Exemplo ilustrativo: 48 vendas diante de uma meta de 60 representam 80% de realização.
+No exemplo ilustrativo, a meta é vender 60 bolos por mês; no último mês do prazo, foram 48, ou 80% da meta. Faltaram 12 vendas. Investigue as possíveis causas: demanda, divulgação, capacidade ou qualidade, e decida o que ajustar.
 
 Exercício prático:
-1. Escolha três indicadores ligados aos seus objetivos.
-2. Registre valores e metas mensalmente.
-3. Analise os desvios e escolha uma ação corretiva.
+1. Escolha três indicadores ligados aos objetivos.
+2. Registre valores e metas no mesmo período e unidade.
+3. Reserve alguns minutos toda semana para investigar desvios e decidir uma ação corretiva.
 
-Medir só gera valor quando a informação é usada para aprender e tomar decisões melhores.
+Registre indicadores, frequência de revisão e ações corretivas. Medir para aprender e decidir melhor é parte da estratégia.
 
 #MEI #IndicadoresDeDesempenho #Metas #Resultados #PlanejamentoEstrategico
 
 ---
 
+## Módulo 4 — Sobrevivência e crescimento
+
 ### Reel 17/20 — Sua empresa está preparada para crescer?
 
 **Objetivo:** Explicar a diferença entre crescer e escalar um negócio.
 
+**Dor:** Aumentar a demanda sem capacidade para preservar qualidade e prazo.
+
+**Solução:** Mapear processos e capacidade, remover gargalos e padronizar antes de expandir.
+
+**Entrega para o planejamento de 90 dias:** Identificar e melhorar um gargalo operacional.
+
 **Roteiro narrado**
 
-Imagine que sua quantidade de clientes dobre amanhã. Você conseguiria atender todos eles mantendo a qualidade?
+Imagine que amanhã sua quantidade de clientes dobre. Você conseguiria atender todos eles mantendo a qualidade?
 
-Crescer significa ampliar os resultados da empresa. Escalar significa aumentar sua capacidade de gerar resultados sem que os recursos e custos precisem crescer na mesma proporção.
+Existe uma diferença entre crescer e escalar um negócio.
 
-Antes de buscar mais clientes, organize seus processos.
+Crescer significa ampliar os resultados. Escalar significa ampliar esses resultados sem que os recursos e os custos tenham necessariamente que aumentar na mesma proporção.
 
-Uma confeitaria pode padronizar suas receitas, controlar insumos, organizar encomendas e estabelecer prazos de produção.
+Nossa confeitaria pode padronizar receitas, organizar encomendas, controlar ingredientes e melhorar seu processo de produção.
 
-Assim, consegue avaliar sua capacidade de atendimento e identificar onde precisa investir.
+Dessa maneira, poderá identificar desperdícios e aproveitar melhor sua capacidade.
 
-Registre as etapas do seu principal serviço e identifique quais atividades podem ser simplificadas ou automatizadas.
+Faça um exercício: descreva todas as etapas do seu principal serviço e identifique quais atividades podem ser simplificadas, padronizadas ou automatizadas.
 
-Uma empresa preparada para crescer não depende apenas do esforço individual do empreendedor. Ela desenvolve processos capazes de sustentar sua evolução.
+Antes de buscar mais clientes, prepare sua empresa para atendê-los.
 
-**Direção visual:** Comparar operação desorganizada e estruturada; sequência de processo da confeitaria e capacidade de atendimento.
+Uma empresa organizada tem melhores condições de sustentar seu crescimento.
+
+**Direção visual:** Comparação de operação desorganizada e estruturada; etapas da confeitaria, receitas, pedidos, insumos e prazos; capacidade e gargalos.
 
 **Descrição para Instagram**
 
@@ -800,16 +889,16 @@ Vídeo 17/20 - Minicurso gratuito de gestão estratégica para o MEI.
 
 Sua empresa está preparada para crescer?
 
-Mais clientes podem trazer oportunidades, mas também atrasos, desperdícios e queda na qualidade quando toda a operação depende do esforço individual do dono.
+Mais clientes podem significar mais atrasos, desperdícios e queda na qualidade se a operação não estiver preparada. Crescimento é ampliar resultados; escala é ampliar sua capacidade de entregar valor sem que recursos e custos tenham de subir na mesma proporção.
 
-Crescer é ampliar resultados. Escalar é aumentar a capacidade de entregar valor sem que recursos e custos cresçam necessariamente na mesma proporção. Processos, capacidade e finanças precisam acompanhar a demanda.
+Na confeitaria fictícia, padronizar receitas, organizar encomendas, controlar ingredientes e prazos pode melhorar a capacidade e reduzir retrabalho. Antes de investir mais em divulgação, conheça a capacidade real e os gargalos da operação.
 
 Exercício prático:
-1. Descreva as etapas do seu principal serviço.
-2. Identifique gargalos, retrabalhos e tarefas repetitivas.
-3. Padronize uma etapa e avalie a qualidade e o tempo de execução.
+1. Mapeie as etapas do principal serviço ou produto.
+2. Identifique o maior gargalo, desperdício ou retrabalho.
+3. Padronize uma etapa e compare tempo, capacidade e qualidade.
 
-Antes de ampliar a divulgação, verifique sua capacidade real de atender. Crescimento sustentável depende de organização e resultados saudáveis.
+Inclua a melhoria operacional no plano de ação. Crescimento sustentável exige capacidade, qualidade e resultados saudáveis.
 
 #MEI #Escalabilidade #CrescimentoEmpresarial #GestaoDeProcessos #Empreendedorismo
 
@@ -819,23 +908,29 @@ Antes de ampliar a divulgação, verifique sua capacidade real de atender. Cresc
 
 **Objetivo:** Conscientizar sobre a importância da preparação empresarial.
 
+**Dor:** Temer o encerramento do negócio e não saber quais vulnerabilidades tratar.
+
+**Solução:** Usar diagnóstico, finanças, metas e indicadores para reconhecer vulnerabilidades e escolher prevenção.
+
+**Entrega para o planejamento de 90 dias:** Identificar a principal vulnerabilidade do negócio e a medida preventiva.
+
 **Roteiro narrado**
 
-Você sabia que aproximadamente três em cada dez MEIs encerravam suas atividades em até cinco anos, segundo uma pesquisa do Sebrae de 2020?
+Você sabia que, segundo uma pesquisa do Sebrae referente a 2020, aproximadamente três em cada dez MEIs encerravam suas atividades em até cinco anos?
 
-O levantamento identificou uma taxa de mortalidade empresarial de vinte e nove por cento entre os MEIs.
+O levantamento identificou uma taxa de mortalidade de vinte e nove por cento entre os MEIs, vinte e um vírgula seis por cento entre as microempresas e dezessete por cento entre as empresas de pequeno porte.
 
-Entre as microempresas, essa taxa foi de vinte e um vírgula seis por cento. Nas empresas de pequeno porte, dezessete por cento.
+Esses números não significam que crescer garante sobrevivência.
 
-Esses números não significam que aumentar o porte garante sobrevivência.
+Mas nos convidam a refletir sobre a preparação necessária para administrar um negócio.
 
-Mas reforçam a importância de se preparar para os desafios da gestão.
+Conhecer seu mercado, controlar suas finanças, acompanhar indicadores e identificar riscos são práticas importantes.
 
-Conhecer seu mercado, controlar suas finanças, estabelecer metas e acompanhar resultados são práticas que podem melhorar suas decisões.
+Revise seu planejamento e pergunte: qual situação poderia comprometer a continuidade da minha empresa?
 
-Empreender envolve riscos. Desenvolver capacidade de gestão é uma forma de enfrentá-los.
+Empreender envolve riscos. Preparar-se para enfrentá-los é uma decisão estratégica.
 
-**Direção visual:** Gráficos proporcionais separados e comparáveis: MEI 29%; microempresa 21,6%; empresa de pequeno porte 17%. Identificar pesquisa de 2020 e taxa em até cinco anos; evitar inferência causal.
+**Direção visual:** Barras de mesma escala 0–100%: MEI 29%, microempresa 21,6%, pequeno porte 17%. Estudo histórico de 2020 e janela de cinco anos; sem inferência causal de porte ou planejamento.
 
 **Fontes:**
 - [Sebrae — Sobrevivência de Empresas 2020 (divulgada em 16/06/2021)](https://agenciasebrae.com.br/economia-e-politica/tres-em-cada-10-mei-fecham-as-portas-em-ate-cinco-anos-de-atividade-no-brasil/)
@@ -846,16 +941,16 @@ Vídeo 18/20 - Minicurso gratuito de gestão estratégica para o MEI.
 
 Por que tantos MEIs encerram suas atividades?
 
-A pesquisa Sobrevivência de Empresas do Sebrae, referente a 2020, apontou taxas de encerramento em até cinco anos de 29% para MEIs, 21,6% para microempresas e 17% para empresas de pequeno porte. Esses dados históricos não são uma previsão individual nem demonstram que mudar de porte garante sobrevivência.
+A pesquisa Sobrevivência de Empresas 2020, do Sebrae, apontou encerramentos em até cinco anos de 29% para MEIs, 21,6% para microempresas e 17% para empresas de pequeno porte. São dados históricos, não uma previsão individual nem prova de que mudar de porte ou adotar uma ferramenta garanta sobrevivência.
 
-Empreender exige lidar com demanda, custos, concorrência e imprevistos. Capacidade de gestão ajuda a reconhecer problemas e agir.
+Para enfrentar as dificuldades, revise o diagnóstico, a situação financeira, a demanda, a execução do plano e os indicadores. Identificar vulnerabilidades cedo ajuda a escolher medidas preventivas.
 
 Exercício prático:
-1. Identifique o principal risco do seu negócio.
-2. Revise custos, caixa e demanda.
-3. Escolha uma medida preventiva e acompanhe os resultados.
+1. Revise finanças, mercado, clientes e capacidade da empresa.
+2. Registre sua principal vulnerabilidade no planejamento.
+3. Escolha uma medida preventiva e um indicador de alerta.
 
-O objetivo não é causar medo, mas estimular uma gestão mais preparada.
+Registre a vulnerabilidade para construir seu plano de gestão de riscos na próxima aula. O propósito é preparar-se, não causar medo.
 
 Fonte: Sebrae — Sobrevivência de Empresas 2020 (divulgada em 16/06/2021): https://agenciasebrae.com.br/economia-e-politica/tres-em-cada-10-mei-fecham-as-portas-em-ate-cinco-anos-de-atividade-no-brasil/
 
@@ -867,23 +962,29 @@ Fonte: Sebrae — Sobrevivência de Empresas 2020 (divulgada em 16/06/2021): htt
 
 **Objetivo:** Introduzir gestão de riscos e continuidade do negócio.
 
+**Dor:** Uma crise, atraso ou imprevisto interromper a operação.
+
+**Solução:** Identificar riscos, prevenir e preparar alternativas de continuidade adequadas aos recursos disponíveis.
+
+**Entrega para o planejamento de 90 dias:** Identificar três riscos, respectivas medidas preventivas e alternativas de continuidade.
+
 **Roteiro narrado**
 
-Sua empresa está preparada para enfrentar uma crise?
+Se uma crise impedisse sua empresa de funcionar amanhã, você teria um plano para continuar operando?
 
-Segundo o IBGE, na primeira quinzena de junho de 2020, mais de quinhentas e vinte e duas mil empresas haviam interrompido suas atividades, temporária ou definitivamente, em razão da pandemia.
+Segundo o IBGE, na primeira quinzena de junho de 2020, cerca de quinhentas e vinte e três mil empresas estavam com suas atividades interrompidas, temporária ou definitivamente, em razão da pandemia.
 
-Desse total, noventa e nove vírgula dois por cento eram de pequeno porte.
+Desse grupo, noventa e nove vírgula dois por cento eram empresas com até quarenta e nove empregados.
 
-Uma das lições desse período é a importância da gestão de riscos.
+Uma importante lição desse período é a necessidade de gerenciar riscos.
 
-Identifique situações que poderiam prejudicar seu negócio: perda de clientes, falta de fornecedores, problemas de saúde ou dificuldades financeiras.
+Identifique situações como perda de clientes, falta de fornecedores, problemas de saúde e dificuldades financeiras.
 
-Depois, estabeleça medidas preventivas, busque construir uma reserva financeira e desenvolva alternativas de atendimento e venda.
+Para cada risco, estabeleça uma ação preventiva e uma alternativa de continuidade.
 
-Você não consegue prever todas as crises. Mas pode preparar sua empresa para reagir melhor quando elas acontecerem.
+Você não pode impedir todas as crises. Mas pode preparar sua empresa para reagir melhor quando elas acontecerem.
 
-**Direção visual:** Comércios fechados (rotular imagem ilustrativa), 522,7 mil e 99,2% em gráficos distintos. Contextualizar universo pesquisado, fechamento temporário ou definitivo especificamente por pandemia; não são dados exclusivos do MEI. Animação ameaça → prevenção → plano de contingência.
+**Direção visual:** Comércios fechados (imagem ilustrativa); 522,7 mil empresas com atividades interrompidas temporária ou definitivamente em razão da pandemia na primeira quinzena de junho de 2020; 99,2% desse grupo tinham até 49 empregados. Não exclusivo de MEIs. Risco → prevenção → contingência.
 
 **Fontes:**
 - [IBGE — Pesquisa Pulso Empresa, divulgação de 16/07/2020](https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/28294-pesquisa-pulso-empresa-entre-as-empresas-que-estavam-fechadas-na-1-quinzena-de-junho-39-4-encerraram-atividades-por-causa-da-pandemia)
@@ -895,16 +996,16 @@ Vídeo 19/20 - Minicurso gratuito de gestão estratégica para o MEI.
 
 O que a pandemia ensinou aos empreendedores?
 
-Segundo o IBGE, na primeira quinzena de junho de 2020, 522,7 mil empresas interromperam atividades temporária ou definitivamente por causa da pandemia; 99,2% eram de pequeno porte. O levantamento não representa exclusivamente MEIs.
+Uma interrupção inesperada pode comprometer vendas, entregas e recebimentos. Segundo a Pesquisa Pulso Empresa do IBGE, na primeira quinzena de junho de 2020, 522,7 mil empresas estavam com atividades interrompidas temporária ou definitivamente por causa da pandemia. Desse grupo, 99,2% tinham até 49 empregados. O levantamento não se restringe a MEIs.
 
-Gestão de riscos significa identificar ameaças, avaliar possíveis impactos e preparar respostas proporcionais aos recursos do negócio.
+Gestão de riscos e continuidade ajudam a identificar situações que podem prejudicar o negócio, escolher medidas preventivas e preparar alternativas proporcionais aos recursos.
 
 Exercício prático:
-1. Liste três situações que poderiam interromper seu trabalho.
-2. Defina uma medida preventiva para cada uma.
-3. Prepare alternativas de fornecedores, atendimento e venda e planeje uma reserva compatível com seu caixa.
+1. Liste três riscos capazes de interromper sua atividade.
+2. Defina uma medida preventiva e uma alternativa de continuidade para cada risco.
+3. Avalie fornecedores, alternativas de atendimento e reserva conforme seu caixa.
 
-Não existe garantia contra todas as crises. Preparar alternativas ajuda a reduzir vulnerabilidade e reagir com mais rapidez.
+Inclua riscos, prevenção e contingência na sua folha de planejamento. Preparação ajuda a reagir melhor, mas não garante que crises sejam evitadas.
 
 Fontes: IBGE — Pesquisa Pulso Empresa, divulgação de 16/07/2020: https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/28294-pesquisa-pulso-empresa-entre-as-empresas-que-estavam-fechadas-na-1-quinzena-de-junho-39-4-encerraram-atividades-por-causa-da-pandemia; IBGE — Apresentação dos resultados, página 9: https://agenciadenoticias.ibge.gov.br/media/com_mediaibge/arquivos/548281f191c80ecbbb69846b0d745eb5.pdf
 
@@ -912,25 +1013,33 @@ Fontes: IBGE — Pesquisa Pulso Empresa, divulgação de 16/07/2020: https://age
 
 ---
 
-### Reel 20/20 — Você pode deixar de ser MEI e construir uma grande empresa?
+### Reel 20/20 — Do MEI à empresa de sucesso
 
-**Objetivo:** Concluir a jornada mostrando caminhos para a evolução sustentável.
+**Objetivo:** Consolidar a jornada em um planejamento estratégico próprio de 90 dias, preparando o MEI para evoluir de forma sustentável.
+
+**Dor:** Desejar evoluir, mas não saber como reunir as decisões em um plano executável.
+
+**Solução:** Consolidar um plano de uma página para 90 dias, revisar semanalmente e planejar eventual mudança de porte com orientação.
+
+**Entrega para o planejamento de 90 dias:** Consolidar o planejamento estratégico de uma página para os próximos 90 dias e definir uma rotina semanal de revisão.
 
 **Roteiro narrado**
 
-Ser MEI pode representar o início de uma grande trajetória empresarial.
+Você quer que sua empresa cresça, mas não sabe por onde começar? Ser MEI pode representar o início de uma grande trajetória empresarial.
 
-Em uma pesquisa do Sebrae e da Fundação Getulio Vargas divulgada em março de 2026, vinte e cinco por cento dos MEIs demonstraram interesse em mudar de porte. Outros vinte vírgula cinco por cento consideravam essa possibilidade.
+Em uma pesquisa divulgada pelo Sebrae e pela Fundação Getulio Vargas, em março de 2026, vinte e cinco por cento dos MEIs demonstraram interesse em mudar de porte. Outros vinte vírgula cinco por cento consideravam essa possibilidade.
 
-Mas crescer exige preparação.
+Ao longo deste minicurso, você aprendeu a construir sua identidade, diagnosticar problemas, definir metas, criar planos de ação, acompanhar indicadores e gerenciar riscos.
 
-Uma identidade forte ajuda a definir quem sua empresa é. O planejamento estratégico estabelece a direção. A gestão financeira sustenta as decisões. Os indicadores mostram os resultados. E a gestão de riscos contribui para a continuidade.
+Agora, reúna todos esses exercícios em seu planejamento estratégico para os próximos noventa dias.
 
-Quando sua operação justificar uma mudança de porte, procure orientação contábil para planejar essa transição.
+Reserve um momento semanal para acompanhar sua evolução.
 
-Você não precisa se tornar uma grande empresa amanhã. Precisa começar hoje a construir uma empresa preparada para o futuro.
+Quando chegar o momento de mudar de porte, procure orientação contábil para planejar essa transição.
 
-**Direção visual:** Apresentar 25% com interesse e 20,5% considerando (categorias distintas; 45,5% juntos); mostrar trajetória ilustrativa MEI → microempresa → empresa de pequeno porte → empresa de maior porte como possibilidade, não obrigação ou garantia.
+Você não precisa ser uma grande empresa hoje. Precisa começar a construir hoje a empresa que deseja ter no futuro.
+
+**Direção visual:** 25% com interesse e 20,5% cogitando mudança de porte (categorias distintas, 45,5% juntos); fonte Sebrae/FGV, março/2026. Retrospectiva e consolidação do plano de 90 dias. Trajetória possível MEI → microempresa → pequeno porte → maior porte; não é obrigação nem garantia.
 
 **Fontes:**
 - [Sebrae/FGV — Sondagem Econômica do MEI (divulgada em 13/03/2026)](https://agenciasebrae.com.br/dados/crescer-e-desejo-dos-microempreendedores-individuais/)
@@ -939,18 +1048,18 @@ Você não precisa se tornar uma grande empresa amanhã. Precisa começar hoje a
 
 Vídeo 20/20 - Minicurso gratuito de gestão estratégica para o MEI.
 
-Você pode deixar de ser MEI e construir uma grande empresa?
+Do MEI à empresa de sucesso
 
-Na sondagem divulgada pelo Sebrae e pela FGV em março de 2026, 25% dos MEIs demonstraram interesse em mudar de porte e outros 20,5% consideravam essa possibilidade. Isso não significa que todo negócio precise crescer.
+Em pesquisa divulgada em março de 2026 pelo Sebrae e pela FGV, 25% dos MEIs tinham interesse em mudar de porte e outros 20,5% cogitavam essa possibilidade. Crescer é uma possibilidade, não uma obrigação.
 
-Uma evolução sustentável começa com identidade, planejamento, controles financeiros, processos, indicadores e gestão de riscos.
+Ao longo do minicurso, você construiu sua identidade, investigou mercado e finanças, elaborou diagnóstico, selecionou prioridades, definiu metas, ações e indicadores e identificou riscos. Agora é hora de reunir essas decisões em um plano estratégico de uma página para os próximos 90 dias.
 
 Exercício prático:
-1. Revise propósito, missão, visão e valores.
-2. Atualize suas metas e identifique a capacidade necessária.
-3. Procure orientação contábil quando a operação justificar uma transição de porte.
+1. Reúna identidade, diagnóstico FOFA, prioridades, objetivos, metas, plano de ação, indicadores e riscos em uma página.
+2. Escolha as ações dos próximos 90 dias e reserve um horário semanal de revisão.
+3. Avalie sua capacidade de crescimento e, quando justificar mudança de porte, procure orientação contábil.
 
-O tamanho da empresa deve servir aos seus objetivos. O importante é construir um negócio organizado, saudável e preparado para evoluir.
+O tamanho da empresa deve servir aos seus objetivos. O importante é construir um negócio organizado, saudável e preparado para evoluir. Você já tem as ferramentas para começar.
 
 Fonte: Sebrae/FGV — Sondagem Econômica do MEI (divulgada em 13/03/2026): https://agenciasebrae.com.br/dados/crescer-e-desejo-dos-microempreendedores-individuais/
 
