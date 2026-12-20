@@ -1,6 +1,6 @@
 # Padrão de produção de Reels educativos para MEI
 
-**Versão:** 2.0 · 20/12/2026  
+**Versão:** 2.1 · 20/12/2026  
 **Objetivo:** transformar o aprendizado das edições de vídeos sobre planejamento estratégico, identidade empresarial e dores do microempreendedor individual em um padrão repetível de roteiro, edição, revisão e entrega.
 
 ## 0. Regra permanente: aprendizado cumulativo
@@ -51,8 +51,8 @@ Os tempos são referências de planejamento. A edição final segue as falas e o
 - Legendar toda a fala, sincronizando as entradas e saídas com os tempos reais do áudio (SRT/alinhamento).
 - Usar fonte sem serifa e em negrito, branca com contorno escuro/sombra leve. Referência em 1080 × 1920: aproximadamente 76–90 px, adaptados ao comprimento da frase.
 - Destacar uma palavra ou expressão relevante por trecho em âmbar `#FFB600`: MEI, propósito, custos, demanda, metas, resultados, decisões. Usar vermelho profundo `#790909` somente como fundo de uma chamada pontual com texto claro, conforme contraste e finalidade. Não usar verde como cor editorial de destaque.
-- Preferir blocos curtos, com no máximo duas linhas sempre que possível; evitar cobrir rosto, microfone, o ponto focal da imagem, créditos, informação principal do gráfico ou áreas de interface das redes sociais. Manter o enquadramento original e a imagem em tela cheia; não criar faixas exclusivas, recortes ou áreas vazias para resolver um problema pontual de legenda sem solicitação.
-- Centralizar os blocos e as linhas pela caixa efetivamente desenhada de texto, mantendo um eixo horizontal e vertical estável entre legendas de uma e duas linhas. Na aula 02, preservar estilo e fundo local da legenda e deslocar o centro para baixo (x=540, y=1360 em 1080 × 1920); para novos vídeos, conferir o posicionamento conforme a tomada e a interface da rede social, sem recortar a imagem nem impor uma faixa vazia.
+- Usar exclusivamente **uma linha por vez** nas legendas, com frases curtas e divisão natural dos trechos longos; evitar cobrir rosto, microfone, o ponto focal da imagem, créditos, informação principal do gráfico ou áreas de interface das redes sociais. Manter o enquadramento original e a imagem em tela cheia; não criar faixas exclusivas, recortes ou áreas vazias para resolver um problema pontual de legenda sem solicitação.
+- Centralizar cada linha pela caixa efetivamente desenhada de texto; manter a mesma altura e eixo horizontal/vertical em todas as falas, sem quebra de linha. Na aula 02, preservar estilo e fundo local da legenda e posicionar o centro em x=540, y=1480 em 1080 × 1920, 120 px abaixo da revisão 3. Fonte 72 px, faixa máxima de texto 820 px, fundo local de altura fixa 114 px; para novos vídeos, conferir o posicionamento conforme a tomada e a interface da rede social, sem recortar a imagem nem impor uma faixa vazia.
 - Conferir ortografia, pontuação, acentuação e representação dos percentuais (25,5%, 23,1%).
 
 ## 4. Imagens e animações: clareza antes de decoração
@@ -157,7 +157,7 @@ A importação, o agendamento e a publicação fazem parte de etapas distintas. 
 - [ ] Look profissional aprovado.
 - [ ] Roteiro aprovado, com gancho, dor, solução e encerramento.
 - [ ] Estatísticas verificadas e contextualizadas.
-- [ ] Legendas grandes, legíveis, sincronizadas, alinhadas pelo centro, suficientemente baixas para não cobrir o ponto focal, e com palavras de destaque; manter enquadramento original.
+- [ ] Legendas em uma única linha, grandes, legíveis, sincronizadas, alinhadas pelo centro na mesma altura em todas as cenas, suficientemente baixas para não cobrir o ponto focal, e com palavras de destaque; manter enquadramento original.
 - [ ] Imagens concretas e profissionais que explicam a fala.
 - [ ] Gráficos e comparações legíveis; resultados hipotéticos rotulados; conferir alinhamento geométrico e espaçamento em pixels dos diagramas em todos os estágios.
 - [ ] Capa oficial identificada quando houver citação de livro.
@@ -186,5 +186,7 @@ A importação, o agendamento e a publicação fazem parte de etapas distintas. 
 | Aula 02/20 — Propósito empresarial | Aplicação da nova paleta da marca, com âmbar para palavras-chave e vermelho profundo com letras claras para propósito, exercício e ênfase. Capa oficial da [edição comemorativa (Sextante, 2026)](https://sextante.com.br/products/comece-pelo-porque-edicao-comemorativa-revista-e-atualizada), identificada com autor e editora; Círculo Dourado revelado em etapas na ordem real da fala (O quê, Como, Por quê), núcleo em vermelho profundo. Fotos ilustrativas licenciadas Pexels: [Alex Ozerov-Meyer, corte de cabelo](https://www.pexels.com/photo/woman-holding-comb-and-scissors-17784000/) e [RDNE Stock Project, autoestima](https://www.pexels.com/photo/a-woman-looking-at-the-mirror-7755209/). Corrigir sobreposição de legendas com crédito do livro e contorno do diagrama, preservando a zona central de leitura; enquadrar foto para manter o sorriso identificável. Duração natural 42,56 s, 1080 × 1920; revisão por quadros de amostra e análise técnica de áudio, sem escuta integral. |
 
 | Aula 02/20 — revisão visual e correção da revisão (20/12/2026) | A primeira revisão separou a legenda numa faixa própria e reenquadrou o avatar, abordagem rejeitada pelo Marcelo por mudar desnecessariamente a composição. Orientação definitiva: restaurar imagens e avatar de tela cheia, manter identidade e estilo da legenda, apenas alinhá-la e posicioná-la mais abaixo; refazer somente a geometria do Círculo Dourado com diferença radial de 100 px, contorno uniforme e centro estável, rótulos centrados nas faixas. Não fazer alterações adicionais não solicitadas. Preservar roteiro, áudio, descrição, horário e demais posts. |
+
+| Aula 02/20 — revisão exclusiva de legendas | Marcelo esclareceu: não alterar absolutamente nenhum outro elemento do vídeo; legendas apenas em uma linha por vez, centralizadas e um pouco abaixo da revisão anterior. Eixo fixo x=540, y=1480, em 1080 × 1920. Dividir os blocos longos dentro dos intervalos anteriores (sincronismo interno aproximado); preservar cores, fundo local, layout visual, diagrama e áudio. Verificar a ausência de legendas anteriores residuais. |
 
 Este guia documenta o padrão editorial e a integração com a fila; não contém mídias, credenciais ou identificadores privados.
