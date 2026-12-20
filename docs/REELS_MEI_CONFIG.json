@@ -1,5 +1,5 @@
 {
-  "versao": "2.5",
+  "versao": "2.6",
   "atualizado_em": "2026-12-20",
   "referencia": "docs/PADRAO_PRODUCAO_REELS_MEI.md",
   "serie": "Do MEI à empresa de sucesso",
@@ -52,6 +52,7 @@
   },
   "animacoes": {
     "principio": "revelação progressiva sincronizada à fala; transições suaves; não animar sem propósito didático",
+    "transicao_entre_cenas": "passagem de 0,20 s através do fundo marinho entre cenas com títulos diferentes, fotos ou avatar; não sobrepor títulos ou elementos ao rosto; manter legenda independente",
     "circulo_dourado": {
       "centro_x_px": 540,
       "centro_y_px": 730,
