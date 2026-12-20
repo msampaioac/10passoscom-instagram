@@ -1,6 +1,6 @@
 # Padrão de produção de Reels educativos para MEI
 
-**Versão:** 1.4 · 19/12/2026  
+**Versão:** 1.5 · 19/12/2026  
 **Objetivo:** transformar o aprendizado das edições de vídeos sobre planejamento estratégico, identidade empresarial e dores do microempreendedor individual em um padrão repetível de roteiro, edição, revisão e entrega.
 
 ## 0. Regra permanente: aprendizado cumulativo
@@ -95,13 +95,29 @@ Para cada aula do [minicurso gratuito de gestão estratégica para o MEI](MINICU
 
 Para a segunda aula, usar `Vídeo 02/20 - Minicurso gratuito de gestão estratégica para o MEI.`, e assim sucessivamente até `Vídeo 20/20 - Minicurso gratuito de gestão estratégica para o MEI.`. Não atribuir uma numeração falsa a vídeos que não façam parte da série.
 
-Após a linha inicial, escrever um parágrafo curto e específico sobre o aprendizado, com convite educativo à aplicação prática quando pertinente. Quando houver dados estatísticos, indicar a fonte e o período ou data de divulgação; incluir o link do documento oficial quando disponível. Finalizar com **exatamente cinco hashtags relevantes** ao tema, sem repetições, preferindo `#MEI` e termos específicos da aula. Para vídeos avulsos, também entregar uma descrição temática com exatamente cinco hashtags; não usar o cabeçalho do minicurso se não pertencer a ele. Manter o conteúdo educativo, sem promoção do GePro, enquanto não houver autorização.
+Após a linha inicial, escrever uma **miniaula escrita complementar ao vídeo**, não apenas uma legenda curta. Apresentar título da aula, dor do MEI e possíveis causas (sem atribuir causalidade sem evidência), explicar o conceito e por que importa, orientar uma ação concreta, incluir exercício prático ou passos aplicáveis e concluir com uma síntese ou incentivo coerente. A descrição deve aprofundar o aprendizado, ser legível em parágrafos e respeitar a capacidade de publicação do Instagram. Preservar a mesma proposta do roteiro, fontes e contexto. Quando houver dados estatísticos, indicar a fonte e o período ou data de divulgação; incluir o link do documento oficial quando disponível. Finalizar com **exatamente cinco hashtags relevantes** ao tema, sem repetições, preferindo `#MEI` e termos específicos da aula. Para vídeos avulsos, também entregar uma descrição temática com exatamente cinco hashtags; não usar o cabeçalho do minicurso se não pertencer a ele. Manter o conteúdo educativo, sem promoção do GePro, enquanto não houver autorização.
 
 **Exemplo de descrição da aula 01:**
 
 Vídeo 01/20 - Minicurso gratuito de gestão estratégica para o MEI.
 
-Sua empresa é mais do que um CNPJ e um logotipo. Aprenda o que é identidade empresarial e descubra três características pelas quais deseja ser reconhecido pelos clientes. Comece hoje a construir um negócio com direção própria.
+Sua empresa tem identidade ou apenas um CNPJ?
+
+Muitos empreendedores enfrentam dificuldades para conquistar clientes, fidelizar consumidores e se diferenciar da concorrência. Frequentemente, acreditam que o problema está apenas no preço ou na falta de divulgação, quando uma das possíveis causas é a ausência de uma identidade empresarial clara.
+
+Ter identidade empresarial vai muito além de possuir um nome, um logotipo ou um CNPJ. Significa compreender quem sua empresa é, por que ela existe, quais princípios orientam suas decisões e qual valor entrega aos clientes.
+
+Quando essa identidade está bem definida, fica mais fácil direcionar suas estratégias, comunicar seus diferenciais e construir relacionamentos de confiança com o mercado.
+
+Exercício prático:
+
+1. Qual problema minha empresa resolve?
+2. Por que meus clientes deveriam escolher meu negócio?
+3. Quais três características desejo que sejam associadas à minha empresa?
+
+Escreva suas respostas. Elas serão o ponto de partida para a construção da sua identidade empresarial e do seu planejamento estratégico.
+
+Lembre-se: ser pequeno não significa pensar pequeno.
 
 #MEI #IdentidadeEmpresarial #PlanejamentoEstrategico #Empreendedorismo #GestaoEmpresarial
 
@@ -147,7 +163,7 @@ A importação, o agendamento e a publicação fazem parte de etapas distintas. 
 - [ ] Capa oficial identificada quando houver citação de livro.
 - [ ] Voz, contexto e duração natural preservados; trilha sem competir com a fala.
 - [ ] MP4 vertical Full HD conferido e versão final salva.
-- [ ] Descrição de Instagram individual entregue, com exatamente cinco hashtags relevantes e fonte/período dos dados quando aplicável.
+- [ ] Descrição de Instagram individual em formato de miniaula escrita: título, dor e possíveis causas, importância, orientação, exercício prático, exatamente cinco hashtags relevantes e fonte/período dos dados quando aplicável.
 - [ ] Para aula do minicurso, descrição começa com `Vídeo NN/20 - Minicurso gratuito de gestão estratégica para o MEI.` (NN de 01 a 20, conforme a aula).
 - [ ] Para novos Reels do minicurso, arquivo final disponível em `posts/05_reels/`, registro válido e único em `agenda.csv` às 06:00 no Acre e descrição verificada; se bloqueado, informar.
 - [ ] Sem divulgação de produto nem postagem fora da autorização de agendamento.
