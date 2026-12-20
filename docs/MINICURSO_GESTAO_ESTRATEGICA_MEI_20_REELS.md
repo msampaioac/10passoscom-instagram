@@ -1,10 +1,10 @@
 # Minicurso gratuito de gestão estratégica para o MEI
 
 **Série:** Do MEI à empresa de sucesso  
-**Versão:** 2.9 · 20/12/2026  
+**Versão:** 2.10 · 20/12/2026  
 **Formato:** 20 Reels de aproximadamente 60 segundos, 9:16, 1080 × 1920.  
 **Público:** microempreendedores individuais.  
-**Status:** 01/20 publicado em teste antecipado, em 20/12/2026 às 00:21 no Acre (02:21 Brasília, 05:21 UTC). Confirmado pelo GitHub Actions e `publicados.csv`. Aula 02/20 produzida, revisão 4 explicitamente aprovada pelo Marcelo em 20/12/2026, e incluída na agenda de 21/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aula 03/20 produzida e incluída na agenda de 22/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aula 04/20 produzida e incluída na agenda de 23/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aula 05/20 produzida, revisada, explicitamente aprovada por Marcelo e incluída na agenda de 24/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aula 06/20 produzida e revisada com o novo look escolhido explicitamente por Marcelo, aprovada por Marcelo e incluída na agenda de 25/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aula 07/20 produzida e revisada com o look aprovado da aula 06, incluída na agenda de 26/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aula 08/20 produzida e revisada com o look aprovado das aulas 06–07 e incluída na agenda de 27/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aula 09/20 produzida e revisada com Photo Avatar escolhido e roteiro/descrição aprovados por Marcelo, incluída na agenda de 28/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aulas 10–20 com abordagem pedagógica revisada; roteiros e descrições preparados para conferência antes da gravação. Não existe agendamento das aulas 10–20 enquanto não houver mídia final.
+**Status:** 01/20 publicado em teste antecipado, em 20/12/2026 às 00:21 no Acre (02:21 Brasília, 05:21 UTC). Confirmado pelo GitHub Actions e `publicados.csv`. Aula 02/20 produzida, revisão 4 explicitamente aprovada pelo Marcelo em 20/12/2026, e incluída na agenda de 21/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aula 03/20 produzida e incluída na agenda de 22/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aula 04/20 produzida e incluída na agenda de 23/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aula 05/20 produzida, revisada, explicitamente aprovada por Marcelo e incluída na agenda de 24/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aula 06/20 produzida e revisada com o novo look escolhido explicitamente por Marcelo, aprovada por Marcelo e incluída na agenda de 25/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aula 07/20 produzida e revisada com o look aprovado da aula 06, incluída na agenda de 26/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aula 08/20 produzida e revisada com o look aprovado das aulas 06–07 e incluída na agenda de 27/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aula 09/20 produzida e revisada com Photo Avatar escolhido e roteiro/descrição aprovados por Marcelo, incluída na agenda de 28/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aula 10/20 reformulada para evitar repetição, produzida e revisada com Photo Avatar confirmado e roteiro/descrição aprovados por Marcelo, incluída na agenda de 29/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aulas 11–20 com abordagem pedagógica revisada; roteiros e descrições preparados para conferência antes da gravação. Não existe agendamento das aulas 11–20 enquanto não houver mídia final.
 **Publicação:** uma aula diária às 06:00 no Acre (08:00 Brasília, 11:00 UTC), uma hora antes do primeiro post já existente, em ordem de 01/20 a 20/20.
 
 Objetivo: ensinar identidade empresarial, reconhecer dores e possíveis causas, aplicar planejamento estratégico, organizar resultados, preparar a continuidade e evolução do negócio. Cada aula tem objetivo, texto narrado, orientação visual e descrição para Instagram em formato de miniaula escrita, com dor, motivo, orientação, exercício prático e exatamente cinco hashtags.
@@ -35,7 +35,7 @@ Manter o padrão de edição cumulativo, fontes oficiais para estatísticas, des
 - 07/20 — Você está preso em uma guerra de preços?
 - 08/20 — Por que seus clientes não voltam?
 - 09/20 — Por que sua empresa não vende o suficiente?
-- 10/20 — Você trabalha muito, mas não sobra dinheiro?
+- 10/20 — O dinheiro da empresa é seu?
 - 11/20 — Como o planejamento estratégico pode transformar sua empresa?
 - 12/20 — Você realmente conhece sua empresa?
 - 13/20 — Nem toda oportunidade vale a pena
@@ -485,59 +485,67 @@ Fonte: Sebrae — Sondagem Econômica do MEI, maio de 2025 (divulgada em 30/06/2
 
 ---
 
-### Reel 10/20 — Você trabalha muito, mas não sobra dinheiro?
+### Reel 10/20 — O dinheiro da empresa é seu?
 
-**Objetivo:** Relacionar gestão financeira, prioridades e sustentabilidade.
+**Objetivo:** Ensinar a separar finanças pessoais e empresariais, distinguir resultado e caixa e diagnosticar a capacidade financeira antes de planejar o crescimento.
 
-**Dor:** Trabalhar e faturar, mas não saber se há lucro ou dinheiro para pagar contas.
+**Dor:** Misturar os recursos pessoais e empresariais, sem saber o lucro ou o dinheiro disponível no caixa.
 
-**Solução:** Distinguir faturamento, lucro e caixa; separar registros e conhecer receitas, custos, despesas e prazos.
+**Solução:** Separar registros, distinguir faturamento/resultado de fluxo de caixa, identificar recebimentos e pagamentos e projetar o caixa.
 
-**Entrega para o planejamento de 90 dias:** Calcular o resultado do último mês, verificar o caixa e registrar prazos.
+**Entrega para o planejamento de 90 dias:** Elaborar uma projeção de caixa para os próximos 30 dias, registrando receitas, despesas, valores a receber, contas a pagar, saldo e prazos.
+
+**Produção e agendamento (20/12/2026):** Marcelo pediu revisão contra os vídeos anteriores; comparação com as 20 aulas e a transcrição do vídeo anterior “Dor do MEI | Planejamento Estratégico” revelou repetição parcial de abertura e de 25,5% (Sebrae, maio/2025). Roteiro substituído com foco em separação financeira e fluxo de caixa, novo dado de 63% dos MEIs consultados na pesquisa divulgada em março/2023, e entrega de projeção de 30 dias. Marcelo aprovou novo roteiro/descrição e confirmou explicitamente Photo Avatar da aula 09, voz clonada autorizada. Edição 54,08 s, 1080 × 1920, 25 fps, H.264/AAC; gráfico proporcional 529/840 px, período e fonte; cálculo ilustrativo progressivo R$ 5.000 − R$ 4.000 = R$ 1.000, distinção resultado/caixa e projeção de caixa (saldo inicial + recebimentos previstos − pagamentos previstos). Fotos ilustrativas licenciadas: [Mikhail Nilov](https://www.pexels.com/photo/woman-sitting-at-table-while-using-a-calculator-8297211/) e [kaboompics](https://www.pexels.com/photo/person-holding-oink-calculator-7680744/) ([licença Pexels](https://www.pexels.com/license/)). 46 blocos de legenda, largura efetiva ≤820 px, centro x540/y1480, baseline y1505; SRT corresponde integralmente às 123 palavras do roteiro, subdivisões internas aproximadas. Revisão de 22 quadros e cinco recortes ampliados, análise técnica de áudio (média −19,6 dB, pico −2,7 dB), sem escuta integral. Preservar avatar durante a pergunta inicial; transições de 0,20 s através de marinho entre cenas diferentes; cartões progressivos no mesmo quadro mantêm título e cartões anteriores estáticos. Edição alternativa devido ao limite diário do sandbox HeyGen. Master e materiais transferidos ao projeto HeyGen; master confirmado pronto. Cópia final [minicurso_mei_10.mp4](../posts/05_reels/minicurso_mei_10.mp4), 8.796.736 bytes, SHA Git `a460b19e34a61134232f9e73874153f7815db858`, áudio idêntico ao master, SSIM amostral 0,984079. Fila `mini-mei-10`, 29/12/2026, 06h Acre / 08h Brasília / 11h UTC, quatro posts preservados; publicação depende da execução do agendador.
 
 **Roteiro narrado**
 
-Você trabalha o mês inteiro, atende clientes, vende seus produtos e, quando chega o fim do mês, não sabe quanto realmente ganhou?
+Você sabe diferenciar o dinheiro da sua empresa do seu dinheiro pessoal?
 
-Em maio de 2025, 25,5% dos MEIs consultados pelo Sebrae apontaram o custo financeiro como uma limitação ao crescimento do negócio.
+Uma pesquisa divulgada pelo Sebrae em 2023 revelou que 63% dos MEIs consultados utilizavam contas pessoais para pagar despesas empresariais.
 
-Imagine que sua empresa faturou cinco mil reais e teve quatro mil reais em custos e despesas. Nesse exemplo simplificado, o resultado foi de mil reais.
+Essa mistura dificulta identificar se o negócio realmente gera lucro.
 
-Mas atenção: lucro não é necessariamente dinheiro disponível no caixa.
+Imagine uma empresa que faturou cinco mil reais e teve quatro mil reais em custos e despesas. Seu resultado foi de mil reais.
 
-Separe suas finanças pessoais das empresariais. Registre receitas, gastos e prazos de recebimento e pagamento.
+Entretanto, se parte das vendas ainda não foi recebida, o dinheiro disponível no caixa pode ser insuficiente.
 
-Com esses dados, você poderá estabelecer metas e avaliar investimentos com mais segurança.
+Para construir seu planejamento estratégico, comece separando suas finanças e registrando receitas, despesas, valores a receber e contas a pagar.
 
-Vender mais é importante. Construir uma empresa financeiramente saudável é fundamental.
+Projete seu caixa para os próximos trinta dias.
 
-**Direção visual:** Gráfico proporcional de 25,5% e fonte/período; exemplo fictício: R$ 5.000 de faturamento − R$ 4.000 de custos/despesas = R$ 1.000 de resultado simplificado. Diferenciar lucro e caixa, sem pressupor que sejam iguais. Fonte para fluxo de caixa/indicadores: https://blog.rn.sebrae.com.br/indicadores-de-desempenho-para-mei/.
+Antes de planejar o crescimento da sua empresa, descubra sua verdadeira capacidade financeira.
+
+**Direção visual:** Avatar à abertura e encerramento, fotos ilustrativas profissionais, gráfico proporcional de 63% com período/população/fonte, distinção entre contas pessoais e empresariais, exemplo fictício com os valores R$ 5.000 − R$ 4.000 = R$ 1.000 em cartões progressivos, resultado ≠ caixa e sequência de quatro registros; projeção do caixa dos próximos 30 dias. Paleta e legendas do padrão técnico vigente.
 
 **Fontes:**
-- [Sebrae — Sondagem Econômica do MEI, maio de 2025 (divulgada em 30/06/2025)](https://agenciasebrae.com.br/economia-e-politica/otimismo-marca-o-mes-de-maio-entre-microempreendedores-individuais/)
+- [Sebrae — Hábitos de Uso de Produtos Financeiros, segunda edição, divulgada em 22/03/2023](https://agenciasebrae.com.br/dados/tres-a-cada-cinco-empresarios-ja-pagaram-despesas-da-empresa-com-sua-conta-pessoa-fisica/). Entrevistas de 07/12/2022 a 20/01/2023, 6.126 entrevistas no total, incluindo os diferentes portes; o percentual de 63% refere-se aos MEIs consultados, não a todos os entrevistados.
+- [Sebrae/RN — Indicadores de desempenho para MEI](https://blog.rn.sebrae.com.br/indicadores-de-desempenho-para-mei/).
 
 **Descrição para Instagram**
 
 Vídeo 10/20 - Minicurso gratuito de gestão estratégica para o MEI.
 
-Você trabalha muito, mas não sobra dinheiro?
+O dinheiro da empresa é seu?
 
-Vender não significa necessariamente lucrar. Quando as finanças pessoais e empresariais estão misturadas, o empreendedor pode trabalhar muito sem saber o resultado nem o dinheiro disponível. Na sondagem do Sebrae de maio de 2025, 25,5% dos MEIs consultados apontaram custo financeiro como fator limitativo.
+Misturar as finanças pessoais e empresariais pode dificultar a identificação do lucro e comprometer o crescimento do negócio.
 
-Em um exemplo ilustrativo, R$ 5.000 de faturamento menos R$ 4.000 em custos e despesas resulta em R$ 1.000. O saldo de caixa pode ser diferente, pois entradas e pagamentos ocorrem em datas diferentes. Conhecer ambos orienta metas, preços e investimentos.
+Uma pesquisa divulgada pelo Sebrae em 2023 revelou que 63% dos MEIs consultados utilizavam contas pessoais para pagar despesas empresariais.
+
+Para construir um planejamento estratégico realista, é fundamental conhecer a capacidade financeira da sua empresa.
 
 Exercício prático:
-1. Separe os registros pessoais e empresariais.
-2. Anote faturamento, custos, despesas e prazos de recebimento e pagamento.
-3. Calcule o resultado do período e acompanhe o caixa; procure orientação adequada se precisar reorganizar dívidas.
 
-Registre o resultado e os limites financeiros no seu planejamento. Faturamento, lucro e caixa respondem a perguntas diferentes.
+1. Separe suas finanças pessoais das empresariais.
+2. Registre suas receitas e despesas.
+3. Identifique os valores a receber e as contas a pagar.
+4. Projete seu fluxo de caixa para os próximos 30 dias.
 
-Fonte: Sebrae — Sondagem Econômica do MEI, maio de 2025 (divulgada em 30/06/2025): https://agenciasebrae.com.br/economia-e-politica/otimismo-marca-o-mes-de-maio-entre-microempreendedores-individuais/
+Utilize essas informações como parte do diagnóstico do seu planejamento estratégico.
 
-Referência complementar — Sebrae, indicadores de desempenho para MEI: https://blog.rn.sebrae.com.br/indicadores-de-desempenho-para-mei/
+Fonte: Sebrae — Pesquisa Hábitos de Uso de Produtos Financeiros, março de 2023.
+https://agenciasebrae.com.br/dados/tres-a-cada-cinco-empresarios-ja-pagaram-despesas-da-empresa-com-sua-conta-pessoa-fisica/
 
-#MEI #GestaoFinanceira #Lucro #ControleFinanceiro #PlanejamentoEstrategico
+#MEI #GestaoFinanceira #FluxoDeCaixa #PlanejamentoEstrategico #Empreendedorismo
 
 ---
 
