@@ -1,6 +1,6 @@
 # Padrão de produção de Reels educativos para MEI
 
-**Versão:** 1.3 · 19/12/2026  
+**Versão:** 1.4 · 19/12/2026  
 **Objetivo:** transformar o aprendizado das edições de vídeos sobre planejamento estratégico, identidade empresarial e dores do microempreendedor individual em um padrão repetível de roteiro, edição, revisão e entrega.
 
 ## 0. Regra permanente: aprendizado cumulativo
@@ -13,7 +13,7 @@ A cada vídeo ou revisão concluída:
 2. Incorporar as correções ao padrão antes de começar o próximo vídeo; não repetir uma falha já corrigida.
 3. Atualizar o histórico de aprendizados e versionar o guia no GitHub. Registrar limitações de revisão ou gênese dos materiais quando relevantes.
 4. Usar o checklist deste guia na produção e na entrega. Não regenerar gravações válidas só para aprimorar legendas, imagens ou gráficos.
-5. Em conflito, a orientação explícita para o vídeo atual prevalece; registrar exceções sem apagar o padrão geral. Não publicar nem trocar avatar/look sem autorização.
+5. Em conflito, a orientação explícita para o vídeo atual prevalece; registrar exceções sem apagar o padrão geral. Não publicar fora da autorização registrada na seção 5.2 nem trocar avatar/look sem autorização.
 
 Assim, cada entrega é uma evolução cumulativa da anterior, com consistência editorial e melhora contínua.
 
@@ -105,7 +105,24 @@ Sua empresa é mais do que um CNPJ e um logotipo. Aprenda o que é identidade em
 
 #MEI #IdentidadeEmpresarial #PlanejamentoEstrategico #Empreendedorismo #GestaoEmpresarial
 
-Documentar a descrição juntamente com roteiro, direção visual e referências. Conferir numeração, texto e quantidade de hashtags antes da entrega. Produzir a descrição não autoriza publicar o vídeo.
+Documentar a descrição juntamente com roteiro, direção visual e referências. Conferir numeração, texto e quantidade de hashtags antes da entrega. Produzir a descrição isoladamente não autoriza publicar o vídeo; aplicar a autorização de agendamento dos vídeos finais do minicurso da seção 5.2.
+
+## 5.2. Integração com a fila de publicação do Instagram
+
+**Autorização do proprietário (19/12/2026):** os novos vídeos do minicurso, a partir da aula 01/20, devem ser enviados à automação existente do perfil @10passoscom depois da conclusão da versão final. Não incluir os vídeos produzidos antes do minicurso. A autorização é para colocar o arquivo final na agenda automática, não para postar de imediato ou publicar versões brutas/testes.
+
+**Horário diário:** 06:00 no Acre (Rio Branco), 08:00 em Brasília, 11:00 UTC. É uma hora antes do primeiro post existente. Preservar integralmente os quatro posts da agenda (07:00, 10:00, 13:00 e 16:00 no Acre). Incluir no máximo uma aula por dia, em ordem de 01/20 a 20/20, na primeira data futura disponível. Se o vídeo não estiver pronto para a janela do dia, utilizar a próxima data disponível, sem compensar com duas aulas no mesmo dia.
+
+**Fluxo para cada nova entrega:**
+
+1. Revisar o roteiro, o look autorizado, a versão final MP4 e a descrição (incluindo datas/fontes, cabeçalho numerado e cinco hashtags).
+2. Enviar somente o MP4 final para `posts/05_reels/minicurso_mei_NN.mp4` no repositório `msampaioac/10passoscom-instagram` (NN = 01 a 20). A rotina existente `.github/workflows/importar-reels.yml` importa arquivos por ID do Google Drive; também é possível enviar o MP4 ao GitHub por um método autorizado de transferência de arquivo. Verificar o arquivo efetivamente disponível no repositório antes de agendar. Não tratar link temporário de download do HeyGen como URL pública permanente nem gravar tokens ou links assinados no repositório público.
+3. Inserir uma linha em `agenda.csv` na ordem cronológica, preservando as linhas já existentes e usando o ID único `mini-mei-NN`, série `05_reels`, caminho do arquivo e descrição integral. Data/hora de Brasília: `AAAA-MM-DD 08:00`; data/hora UTC: `AAAA-MM-DDT11:00:00Z`. Escapar a legenda corretamente (CSV, com quebras de linha e aspas quando necessárias). Retirar sintaxe Markdown de links na descrição do Instagram, mantendo URL oficial legível quando aplicável.
+4. Conferir a inexistência de outro Reel na mesma data e do ID em `agenda.csv` ou `publicados.csv`. Verificar a sequência das aulas, que o arquivo está pronto, que o horário é futuro e que a agenda anterior permanece intacta. Não criar entradas de vídeos ainda não gerados.
+5. Deixar `publicar.py` e `.github/workflows/publicar.yml` executarem no horário. O agendador reconhece MP4 e usa a publicação REELS; o relógio auxiliar `.github/workflows/relogio.yml` inclui 11:05 UTC como acionamento de apoio (horário alvo da agenda: 11:00 UTC). Consultar `publicados.csv` para comprovar publicação; se falhar, não duplicar nem publicar duas aulas num mesmo dia. Não declarar um Reel publicado só por estar agendado.
+6. Após incluir a linha, verificar no GitHub o caminho, legenda, ID e data/hora e informar ao solicitante se o vídeo foi realmente enviado e está agendado. Se a transferência falhar, preservar o arquivo final e informar o bloqueio, sem criar linha que aponta para mídia inexistente.
+
+A importação, o agendamento e a publicação fazem parte de etapas distintas. Nenhuma publicação imediata deve ser disparada à margem do agendador. A programação está sujeita aos atrasos do GitHub Actions e da API do Instagram.
 
 ## 6. Fluxo operacional e controle de qualidade
 
@@ -117,7 +134,7 @@ Documentar a descrição juntamente com roteiro, direção visual e referências
 6. Revisar a montagem em tamanho de celular: legibilidade, hierarquia, compreensão sem ambiguidade, transições, sincronismo, áudio e ausência de cortes de fala. Conferir especialmente o início, os números, a explicação visual e a conclusão.
 7. Corrigir problemas em edição, sem consumir uma nova geração de avatar se a gravação continua válida. Caso falte saldo, preservar os materiais e solicitar autorização antes de qualquer nova gravação.
 8. Exportar, verificar dimensões, duração, reprodução e áudio; salvar como versão identificável, sem apagar versões anteriores. Informar se a revisão se limitou a quadros e análise técnica de áudio, em vez de afirmar que houve escuta integral.
-9. Entregar o vídeo final e a respectiva descrição para aprovação. Não publicar nem alterar agenda de publicações sem solicitação específica.
+9. Entregar o vídeo final e a respectiva descrição; para os novos Reels do minicurso, completar a transferência e inclusão na fila conforme a seção 5.2. Não publicar imediatamente nem alterar os quatro posts existentes.
 
 ### Checklist de aceitação
 
@@ -132,7 +149,8 @@ Documentar a descrição juntamente com roteiro, direção visual e referências
 - [ ] MP4 vertical Full HD conferido e versão final salva.
 - [ ] Descrição de Instagram individual entregue, com exatamente cinco hashtags relevantes e fonte/período dos dados quando aplicável.
 - [ ] Para aula do minicurso, descrição começa com `Vídeo NN/20 - Minicurso gratuito de gestão estratégica para o MEI.` (NN de 01 a 20, conforme a aula).
-- [ ] Sem divulgação de produto nem postagem automática sem autorização.
+- [ ] Para novos Reels do minicurso, arquivo final disponível em `posts/05_reels/`, registro válido e único em `agenda.csv` às 06:00 no Acre e descrição verificada; se bloqueado, informar.
+- [ ] Sem divulgação de produto nem postagem fora da autorização de agendamento.
 
 ## 7. Histórico do aprendizado (atualização contínua)
 
@@ -143,5 +161,6 @@ Documentar a descrição juntamente com roteiro, direção visual e referências
 | Dor do MEI — Planejamento estratégico | Apresentar dados estatísticos em gráficos proporcionais com fonte; imagens realistas da dor e das ações de gestão; exemplo visual de meta versus realizado. Edição final: 43 s, Full HD vertical. |
 | Pandemia — Planejamento estratégico e gestão de riscos | Contextualizar os fechamentos definitivos estimados pelo IBGE na primeira quinzena de junho de 2020: todas as causas de encerramento, não exclusivamente a pandemia nem especificamente MEIs. Mostrar os denominadores separadamente. Distinguir imagem ilustrativa de registro histórico. Explicar gestão de riscos em três passos concretos: queda nas vendas, reserva financeira e canais alternativos de venda. Usar fotos licenciadas ([Pexels](https://www.pexels.com/license/)) e preservar a gravação válida. Edição final: 33 s, Full HD vertical; revisão por quadros e análise técnica de áudio. |
 | Minicurso gratuito de gestão estratégica para o MEI — 20 Reels | Documentar roteiro completo, objetivo, direção visual, referências e descrição pronta para Instagram por aula. Cada vídeo novo tem descrição com exatamente cinco hashtags; nas 20 aulas, usar cabeçalho obrigatório numerado de 01/20 a 20/20. Duração aproximada de 60 s. |
+| Integração com agendador Instagram (19/12/2026) | Um novo Reel diário, a partir de 01/20, uma hora antes do primeiro post: 06h Acre, 08h Brasília, 11h UTC. Preservar os quatro posts e os vídeos anteriores fora da fila; enviar somente o MP4 final e registrar descrição em `agenda.csv`. |
 
-Este guia documenta o padrão editorial; não contém mídias, credenciais, identificadores privados nem alterações na automação ou na agenda de publicações.
+Este guia documenta o padrão editorial e a integração com a fila; não contém mídias, credenciais ou identificadores privados.
