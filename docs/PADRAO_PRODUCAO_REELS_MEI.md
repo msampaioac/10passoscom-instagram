@@ -1,6 +1,6 @@
 # Padrão de produção de Reels educativos para MEI
 
-**Versão:** 1.9 · 20/12/2026  
+**Versão:** 2.0 · 20/12/2026  
 **Objetivo:** transformar o aprendizado das edições de vídeos sobre planejamento estratégico, identidade empresarial e dores do microempreendedor individual em um padrão repetível de roteiro, edição, revisão e entrega.
 
 ## 0. Regra permanente: aprendizado cumulativo
@@ -41,7 +41,7 @@ Os tempos são referências de planejamento. A edição final segue as falas e o
 
 - Usar o avatar/look explicitamente aprovado, preferencialmente com aparência de consultor de negócios, vestuário profissional e ambiente compatível (estúdio ou escritório de consultoria).
 - Confirmar separadamente o look e o roteiro antes de iniciar gravação. Não substituir o avatar silenciosamente.
-- Preservar voz autorizada, fundo e ritmo natural; ajustar discretamente o enquadramento somente quando necessário para garantir uma área independente de legendas e visuais sem sobrepor o avatar. Preservar rosto e elementos essenciais do cenário, como o microfone. Alterar roupa ou cenário somente quando solicitado.
+- Preservar voz autorizada, enquadramento original, fundo e ritmo natural. Alterar roupa ou cenário somente quando solicitado.
 - Usar formato **9:16, 1080 × 1920, MP4 (H.264/AAC)**, adequado a Reels. Preservar a cadência nativa da gravação.
 - Identidade editorial: manter o fundo azul-marinho profundo (`#102737`) e a tipografia branca de alto contraste (`#F4F7F3`). A partir da aula 02/20, substituir o verde-esmeralda de destaque pela paleta institucional 10Passos.com (Manual Técnico E40-R6 aprovado): **Âmbar `#FFB600`** como destaque principal para palavras-chave, números, conceitos, setas e elementos animados; **Vermelho Profundo `#790909`** como destaque complementar e pontual para dores, ênfases editoriais e chamadas à ação, preferencialmente em caixas preenchidas com texto branco/marfim para preservar o contraste. Não aplicar vermelho escuro como texto isolado sobre fundo escuro; não usar branco sobre âmbar. Manter o ouro institucional (`#DAA520`) pontual quando necessário. Não alterar o avatar, o cenário, o ritmo, o roteiro, a descrição ou os demais elementos aprovados por causa da troca cromática.
 - Evitar poluição visual, interfaces que se assemelhem a slides carregados, textos pequenos e animações meramente decorativas.
@@ -51,8 +51,8 @@ Os tempos são referências de planejamento. A edição final segue as falas e o
 - Legendar toda a fala, sincronizando as entradas e saídas com os tempos reais do áudio (SRT/alinhamento).
 - Usar fonte sem serifa e em negrito, branca com contorno escuro/sombra leve. Referência em 1080 × 1920: aproximadamente 76–90 px, adaptados ao comprimento da frase.
 - Destacar uma palavra ou expressão relevante por trecho em âmbar `#FFB600`: MEI, propósito, custos, demanda, metas, resultados, decisões. Usar vermelho profundo `#790909` somente como fundo de uma chamada pontual com texto claro, conforme contraste e finalidade. Não usar verde como cor editorial de destaque.
-- Preferir blocos curtos, com no máximo duas linhas sempre que possível. Reservar uma faixa própria de legendas, sem cobrir qualquer parte do avatar, imagens, gráficos, créditos ou outros elementos de conteúdo, e respeitar as áreas de interface das redes sociais.
-- Centralizar horizontal e verticalmente cada bloco de legenda dentro de uma faixa exclusiva, de largura e altura estáveis, abaixo do conteúdo visual, com quebras equilibradas e tamanho de fonte consistente. Manter o mesmo eixo em todas as tomadas; nunca posicionar a legenda sobre o conteúdo visual. Conferir todas as transições e os trechos de duas linhas.
+- Preferir blocos curtos, com no máximo duas linhas sempre que possível; evitar cobrir rosto, microfone, o ponto focal da imagem, créditos, informação principal do gráfico ou áreas de interface das redes sociais. Manter o enquadramento original e a imagem em tela cheia; não criar faixas exclusivas, recortes ou áreas vazias para resolver um problema pontual de legenda sem solicitação.
+- Centralizar os blocos e as linhas pela caixa efetivamente desenhada de texto, mantendo um eixo horizontal e vertical estável entre legendas de uma e duas linhas. Na aula 02, preservar estilo e fundo local da legenda e deslocar o centro para baixo (x=540, y=1360 em 1080 × 1920); para novos vídeos, conferir o posicionamento conforme a tomada e a interface da rede social, sem recortar a imagem nem impor uma faixa vazia.
 - Conferir ortografia, pontuação, acentuação e representação dos percentuais (25,5%, 23,1%).
 
 ## 4. Imagens e animações: clareza antes de decoração
@@ -61,7 +61,7 @@ Cada imagem deve traduzir algo que está sendo falado. Evitar cartões abstratos
 
 **Aprendizado da sequência “Sem identidade”:** em vez de cinco cartões indistintos, utilizar três fachadas comerciais idênticas, identificando a empresa central com uma seta e as laterais como concorrentes. A conclusão é visualmente imediata: “O cliente não vê diferença”. Trata-se de um exemplo didático, não de uma estatística.
 
-**Aprendizado da sequência de propósito:** quando houver referência a um livro, inserir a capa oficial da edição citada no momento da fala, em canto que não obstrua o rosto, com identificação de autoria/editora. O Círculo Dourado deve mostrar círculos rigorosamente concêntricos, com centro fixo, proporções estáveis, espaçamento e rótulos legíveis. Revelar as etapas progressivamente conforme a fala por contraste/cor, sem deslocar ou redimensionar os círculos. Reservar um espaço exclusivo para o diagrama, separado da legenda. Utilizar fontes confiáveis e imagens cuja utilização esteja autorizada; não usar uma capa inventada como se fosse a real.
+**Aprendizado da sequência de propósito:** quando houver referência a um livro, inserir a capa oficial da edição citada no momento da fala, em canto que não obstrua o rosto, com identificação de autoria/editora. O diagrama Por quê → Como → O quê deve revelar suas partes progressivamente e com nomes legíveis. Círculo Dourado: usar um centro fixo, raios com diferença exata em pixels e contornos de espessura constante; posicionar os rótulos pelo centro óptico das faixas e não animar a escala ou o deslocamento dos anéis. Na aula 02, raios 300/200/100 px e traço de 8 px, centro x=540, y=730, em 1080 × 1920. A animação realça a cor sem alterar a geometria. Utilizar fontes confiáveis e imagens cuja utilização esteja autorizada; não usar uma capa inventada como se fosse a real.
 
 **Aprendizado da sequência de dor:** utilizar imagens profissionais, realistas e coerentes com a rotina de pequenos negócios, por exemplo:
 
@@ -69,7 +69,7 @@ Cada imagem deve traduzir algo que está sendo falado. Evitar cartões abstratos
 - Proprietário de pequeno comércio ouvindo um cliente para entender o mercado.
 - Empreendedor registrando prioridades, recursos e metas em um plano de ação.
 
-Intercalar imagens com o apresentador em área visual exclusiva, mantendo o rosto e os elementos essenciais do cenário livres de sobreposição, com movimento suave e sem reutilizar a mesma imagem em intervalos distintos. Imagens geradas ou ilustrativas não são evidência documental de uma empresa real. Usar visualização clara e simples, com uma informação dominante por cena.
+Intercalar imagens com o apresentador em tela cheia, com movimento suave e sem reutilizar a mesma imagem em intervalos distintos. Imagens geradas ou ilustrativas não são evidência documental de uma empresa real. Usar visualização clara e simples, com uma informação dominante por cena.
 
 ## 5. Estatísticas e evidências
 
@@ -157,9 +157,9 @@ A importação, o agendamento e a publicação fazem parte de etapas distintas. 
 - [ ] Look profissional aprovado.
 - [ ] Roteiro aprovado, com gancho, dor, solução e encerramento.
 - [ ] Estatísticas verificadas e contextualizadas.
-- [ ] Legendas grandes, legíveis, sincronizadas, com palavras de destaque e eixo estável, numa faixa independente, sem sobreposição ao avatar, às imagens, aos gráficos ou aos créditos.
+- [ ] Legendas grandes, legíveis, sincronizadas, alinhadas pelo centro, suficientemente baixas para não cobrir o ponto focal, e com palavras de destaque; manter enquadramento original.
 - [ ] Imagens concretas e profissionais que explicam a fala.
-- [ ] Gráficos e comparações legíveis, com alinhamento conferido em todas as fases de animação; círculos concêntricos de centro fixo; resultados hipotéticos rotulados.
+- [ ] Gráficos e comparações legíveis; resultados hipotéticos rotulados; conferir alinhamento geométrico e espaçamento em pixels dos diagramas em todos os estágios.
 - [ ] Capa oficial identificada quando houver citação de livro.
 - [ ] Voz, contexto e duração natural preservados; trilha sem competir com a fala.
 - [ ] MP4 vertical Full HD conferido e versão final salva.
@@ -185,6 +185,6 @@ A importação, o agendamento e a publicação fazem parte de etapas distintas. 
 
 | Aula 02/20 — Propósito empresarial | Aplicação da nova paleta da marca, com âmbar para palavras-chave e vermelho profundo com letras claras para propósito, exercício e ênfase. Capa oficial da [edição comemorativa (Sextante, 2026)](https://sextante.com.br/products/comece-pelo-porque-edicao-comemorativa-revista-e-atualizada), identificada com autor e editora; Círculo Dourado revelado em etapas na ordem real da fala (O quê, Como, Por quê), núcleo em vermelho profundo. Fotos ilustrativas licenciadas Pexels: [Alex Ozerov-Meyer, corte de cabelo](https://www.pexels.com/photo/woman-holding-comb-and-scissors-17784000/) e [RDNE Stock Project, autoestima](https://www.pexels.com/photo/a-woman-looking-at-the-mirror-7755209/). Corrigir sobreposição de legendas com crédito do livro e contorno do diagrama, preservando a zona central de leitura; enquadrar foto para manter o sorriso identificável. Duração natural 42,56 s, 1080 × 1920; revisão por quadros de amostra e análise técnica de áudio, sem escuta integral. |
 
-| Aula 02/20 — revisão visual (20/12/2026) | Correção solicitada por Marcelo: legendas centralizadas em faixa exclusiva abaixo do conteúdo visual, sem sobrepor avatar nem fotografias, créditos ou diagramas; altura e eixo estáveis em todas as cenas. Círculo Dourado alinhado em círculos concêntricos de centro fixo, com rótulos claros e ênfase cromática progressiva, sem deslocamento. Reenquadramento do apresentador para preservar rosto e microfone na área visual, sem mudar o look ou a gravação. Substituir somente o MP4 agendado, preservando descrição, data, ID e demais posts. |
+| Aula 02/20 — revisão visual e correção da revisão (20/12/2026) | A primeira revisão separou a legenda numa faixa própria e reenquadrou o avatar, abordagem rejeitada pelo Marcelo por mudar desnecessariamente a composição. Orientação definitiva: restaurar imagens e avatar de tela cheia, manter identidade e estilo da legenda, apenas alinhá-la e posicioná-la mais abaixo; refazer somente a geometria do Círculo Dourado com diferença radial de 100 px, contorno uniforme e centro estável, rótulos centrados nas faixas. Não fazer alterações adicionais não solicitadas. Preservar roteiro, áudio, descrição, horário e demais posts. |
 
 Este guia documenta o padrão editorial e a integração com a fila; não contém mídias, credenciais ou identificadores privados.
