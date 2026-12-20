@@ -1,21 +1,24 @@
 # Agendador do Instagram @10passoscom
 
-Publica sozinho os 200 posts da agenda (`agenda.csv`) pela API oficial do Instagram, às 9h, 11h, 13h e 15h de Brasília, de 18/12/2026 a 05/02/2027.
+Publica os conteúdos da agenda (`agenda.csv`) pela API oficial do Instagram. A agenda original de 200 posts de imagem vai de dezembro de 2026 a 05/02/2027. Os quatro horários regulares são 9h, 12h, 15h e 18h de Brasília (7h, 10h, 13h e 16h no Acre). O minicurso de 20 Reels tem uma janela diária adicional às **8h de Brasília (6h no Acre, 11h UTC)**, uma hora antes do primeiro post, sem substituir os posts existentes.
 
-Ordem do dia: Dica de Gestão, Citação livre, Citação de livro, Frase autoral. Cada post sai com legenda e 5 hashtags.
+Ordem do dia: Reel do minicurso (quando houver arquivo final agendado), Dica de Gestão, Citação livre, Citação de livro, Frase autoral. Cada publicação sai com legenda e 5 hashtags.
 
 ## Como funciona
-- `posts/`: as 200 artes em JPEG (o Instagram só aceita JPEG pela API).
+- `posts/`: artes em JPEG; `posts/05_reels/`: arquivos MP4 finais dos Reels (adicionados à medida que forem produzidos).
 - `agenda.csv`: data, hora, arquivo e legenda de cada post.
 - `publicar.py`: publica o que estiver na hora (no máximo 2 por execução) e anota em `publicados.csv`, para nunca repetir.
-- `.github/workflows/publicar.yml`: o GitHub roda o script 4 vezes por dia.
+- `.github/workflows/publicar.yml`: o GitHub verifica a agenda a cada 10 minutos.
+- `.github/workflows/relogio.yml`: acionamento auxiliar às 11:05, 12:05, 15:05, 18:05 e 21:05 UTC.
+- `.github/workflows/importar-reels.yml`: rotina existente de importação de MP4 do Drive. Após importar, cadastrar o vídeo e sua legenda em `agenda.csv`.
+- [Minicurso: roteiros e descrições](docs/MINICURSO_GESTAO_ESTRATEGICA_MEI_20_REELS.md) e [Skill de produção e integração com a agenda](docs/PADRAO_PRODUCAO_REELS_MEI.md).
 
 Para mudar uma legenda, uma data ou tirar um post, é só editar a linha dele no `agenda.csv`.
 
 ## Configuração (uma vez só)
 
 ### 1. Repositório público
-As imagens precisam de um link público para o Instagram baixar.
+As imagens e os MP4 finais precisam de um link público para o Instagram baixar.
 Settings > General > Danger Zone > Change visibility > Public.
 (Não há senha nem token aqui. O token fica guardado como segredo, que ninguém vê.)
 
