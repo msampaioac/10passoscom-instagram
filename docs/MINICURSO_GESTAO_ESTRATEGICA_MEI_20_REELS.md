@@ -1,10 +1,10 @@
 # Minicurso gratuito de gestão estratégica para o MEI
 
 **Série:** Do MEI à empresa de sucesso  
-**Versão:** 2.5 · 20/12/2026  
+**Versão:** 2.6 · 20/12/2026  
 **Formato:** 20 Reels de aproximadamente 60 segundos, 9:16, 1080 × 1920.  
 **Público:** microempreendedores individuais.  
-**Status:** 01/20 publicado em teste antecipado, em 20/12/2026 às 00:21 no Acre (02:21 Brasília, 05:21 UTC). Confirmado pelo GitHub Actions e `publicados.csv`. Aula 02/20 produzida, revisão 4 explicitamente aprovada pelo Marcelo em 20/12/2026, e incluída na agenda de 21/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aula 03/20 produzida e incluída na agenda de 22/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aula 04/20 produzida e incluída na agenda de 23/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aula 05/20 produzida, revisada, explicitamente aprovada por Marcelo e incluída na agenda de 24/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aula 06/20 produzida e revisada com o novo look escolhido explicitamente por Marcelo, e incluída na agenda de 25/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aulas 07–20 aguardam produção e permanecem no horário normal.
+**Status:** 01/20 publicado em teste antecipado, em 20/12/2026 às 00:21 no Acre (02:21 Brasília, 05:21 UTC). Confirmado pelo GitHub Actions e `publicados.csv`. Aula 02/20 produzida, revisão 4 explicitamente aprovada pelo Marcelo em 20/12/2026, e incluída na agenda de 21/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aula 03/20 produzida e incluída na agenda de 22/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aula 04/20 produzida e incluída na agenda de 23/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aula 05/20 produzida, revisada, explicitamente aprovada por Marcelo e incluída na agenda de 24/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aula 06/20 produzida e revisada com o novo look escolhido explicitamente por Marcelo, aprovada por Marcelo e incluída na agenda de 25/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aula 07/20 produzida e revisada com o look aprovado da aula 06, incluída na agenda de 26/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aulas 08–20 aguardam produção e permanecem no horário normal.
 **Publicação:** uma aula diária às 06:00 no Acre (08:00 Brasília, 11:00 UTC), uma hora antes do primeiro post já existente, em ordem de 01/20 a 20/20.
 
 Objetivo: ensinar identidade empresarial, reconhecer dores e possíveis causas, aplicar planejamento estratégico, organizar resultados, preparar a continuidade e evolução do negócio. Cada aula tem objetivo, texto narrado, orientação visual e descrição para Instagram em formato de miniaula escrita, com dor, motivo, orientação, exercício prático e exatamente cinco hashtags.
@@ -320,6 +320,8 @@ Teste a proposta em conversas reais com clientes. Diferenciar-se não é promete
 ### Reel 07/20 — Você está preso em uma guerra de preços?
 
 **Objetivo:** Relacionar falta de diferenciação e pressão por descontos.
+
+**Produção (20/12/2026):** master no projeto HeyGen “Minicurso MEI 07 de 20 — Guerra de preços”, look Curlyhaired host at a studio microphone e mesma voz clonada da aula 06, conforme autorização. Roteiro integral, duração natural 48,04 s, 1080 × 1920. Gráfico de 22,1% dos MEIs consultados com escala 0–100, fonte Sebrae e período maio/2025, sem inferir causalidade. Animações e fotos ilustrativas de entrega e atendimento, comparação preço versus valor. 43 legendas em linha única com baseline y=1505, revisão de 16 quadros e cinco recortes ampliados, análise técnica do áudio sem escuta integral; subdivisões internas aproximadas. Cópia de publicação `posts/05_reels/minicurso_mei_07.mp4`, mesma duração, resolução e áudio; agenda de 26/12/2026 às 06h Acre, sem alterar os outros posts.
 
 **Roteiro narrado**
 
