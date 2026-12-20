@@ -1,6 +1,6 @@
 # Padrão de produção de Reels educativos para MEI
 
-**Versão:** 2.3 · 20/12/2026  
+**Versão:** 2.4 · 20/12/2026  
 **Objetivo:** transformar o aprendizado das edições de vídeos sobre planejamento estratégico, identidade empresarial e dores do microempreendedor individual em um padrão repetível de roteiro, edição, revisão e entrega.
 
 ## 0. Regra permanente: aprendizado cumulativo
@@ -192,5 +192,7 @@ A importação, o agendamento e a publicação fazem parte de etapas distintas. 
 | Aula 03/20 — missão e propósito | Reutilizar rigorosamente a legenda aprovada na aula 02: linha única em todas as cenas, eixo x=540/y=1480, fonte 72 px, largura textual máxima 820 px, fundo local 114 px. Validar numericamente a caixa pintada de todas as legendas, o alinhamento vertical/horizontal e a ausência de quebra, com conferência de quadros renderizados; usar SRT real, preservar a sequência textual completa e não separar nomes próprios. 43 legendas medidas; 16 quadros revisados. Gráfico de propósito e missão em estágios narrados, caixas com espaçamento constante, rótulos centrados; imagens ilustrativas distintas de confeitaria, celebração, trabalho artesanal e atendimento. Manter o look original em tela cheia; não criar área vazia para legendas. Duração natural 52,52 s. Revisão por amostragem de quadros e análise técnica do áudio, sem escuta integral. |
 
 | Aula 03/20 → aula 04/20 — correção tipográfica solicitada por Marcelo | O posicionamento geral das legendas estava centralizado, mas palavras da mesma linha ainda apresentavam alturas distintas: o código anterior usava a âncora de topo `lt` separadamente em cada palavra. A solução é uma baseline comum fixa (`ls`) para todas as palavras, mantendo o eixo x=540, y=1480 do fundo local, altura 114 px, mesma fonte/tamanho e destaques cromáticos. Validar a baseline das palavras e o centro horizontal de todas as frases; inspecionar especialmente trechos com acentos, maiúsculas e descendentes na imagem renderizada. Aplicar em todos os próximos vídeos; não modificar vídeos já produzidos sem solicitação. |
+
+| Aula 04/20 — validação da linha de base comum | Aplicar `anchor="ls"` a cada palavra, com baseline global y=1505 px (82 px no fundo local de 114 px), eixo de centro x=540/y=1480 e fonte 72 px. Recortar somente horizontalmente; não recalcular altura ou deslocamento vertical a partir da caixa de tinta de palavras isoladas. Acentos, ascendentes e descendentes mantêm suas formas tipográficas naturais, sem alterar a baseline. Verificação numérica de 42 legendas, revisão de 16 quadros e 5 recortes ampliados com linha-guia de QA (ausente no vídeo final). Cores âmbar e vermelho profundo, fotos ilustrativas de manutenção e atendimento profissional, gráfico de etapas com espaçamento consistente. Duração natural 47,64 s. Revisão amostrada de imagem e análise técnica de áudio, sem escuta integral; subdivisão interna dos intervalos SRT aproximada. Manter esse ajuste em todos os próximos Reels. Não modificar vídeos anteriores sem solicitação. |
 
 Este guia documenta o padrão editorial e a integração com a fila; não contém mídias, credenciais ou identificadores privados.

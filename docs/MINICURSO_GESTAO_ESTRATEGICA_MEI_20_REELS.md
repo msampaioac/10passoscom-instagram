@@ -1,10 +1,10 @@
 # Minicurso gratuito de gestão estratégica para o MEI
 
 **Série:** Do MEI à empresa de sucesso  
-**Versão:** 2.1 · 20/12/2026  
+**Versão:** 2.2 · 20/12/2026  
 **Formato:** 20 Reels de aproximadamente 60 segundos, 9:16, 1080 × 1920.  
 **Público:** microempreendedores individuais.  
-**Status:** 01/20 publicado em teste antecipado, em 20/12/2026 às 00:21 no Acre (02:21 Brasília, 05:21 UTC). Confirmado pelo GitHub Actions e `publicados.csv`. Aula 02/20 produzida, revisão 4 explicitamente aprovada pelo Marcelo em 20/12/2026, e incluída na agenda de 21/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aula 03/20 produzida e incluída na agenda de 22/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aulas 04–20 aguardam produção e permanecem no horário normal.
+**Status:** 01/20 publicado em teste antecipado, em 20/12/2026 às 00:21 no Acre (02:21 Brasília, 05:21 UTC). Confirmado pelo GitHub Actions e `publicados.csv`. Aula 02/20 produzida, revisão 4 explicitamente aprovada pelo Marcelo em 20/12/2026, e incluída na agenda de 21/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aula 03/20 produzida e incluída na agenda de 22/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aula 04/20 produzida e incluída na agenda de 23/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aulas 05–20 aguardam produção e permanecem no horário normal.
 **Publicação:** uma aula diária às 06:00 no Acre (08:00 Brasília, 11:00 UTC), uma hora antes do primeiro post já existente, em ordem de 01/20 a 20/20.
 
 Objetivo: ensinar identidade empresarial, reconhecer dores e possíveis causas, aplicar planejamento estratégico, organizar resultados, preparar a continuidade e evolução do negócio. Cada aula tem objetivo, texto narrado, orientação visual e descrição para Instagram em formato de miniaula escrita, com dor, motivo, orientação, exercício prático e exatamente cinco hashtags.
@@ -181,6 +181,8 @@ O propósito dá sentido à empresa. A missão orienta seu trabalho de cada dia.
 ### Reel 04/20 — Onde você quer que sua empresa esteja no futuro?
 
 **Objetivo:** Construir uma visão de futuro.
+
+**Produção e agendamento (20/12/2026):** Reel concluído com 47,64 s, 1080 × 1920, 25 fps, look de podcast à mesa e voz anteriormente selecionados. 42 legendas de uma linha, com baseline fixa y=1505 px, eixo x=540/y=1480 do fundo local, fonte 72 px; correspondência integral do texto e verificação numérica de todos os blocos. Revisão visual de 16 quadros e 5 recortes ampliados; sincronização interna aproximada dentro dos intervalos reais do SRT; análise técnica de áudio, sem escuta integral. Linha do tempo Hoje → Daqui a 3 anos, ações de capacitação, processos e clientes e exercício prático. Fotografias ilustrativas licenciadas: [Bulat843](https://www.pexels.com/photo/technician-examining-computer-hardware-components-31725401/) e [Mikhail Nilov](https://www.pexels.com/photo/man-and-a-woman-looking-at-a-laptop-computer-6893914/). [Versão de publicação](../posts/05_reels/minicurso_mei_04.mp4), fila `mini-mei-04`, 23/12/2026 06h Acre (08h Brasília, 11h UTC).
 
 **Roteiro narrado**
 
