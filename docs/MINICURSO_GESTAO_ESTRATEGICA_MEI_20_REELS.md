@@ -1,10 +1,10 @@
 # Minicurso gratuito de gestão estratégica para o MEI
 
 **Série:** Do MEI à empresa de sucesso  
-**Versão:** 1.9 · 20/12/2026  
+**Versão:** 2.0 · 20/12/2026  
 **Formato:** 20 Reels de aproximadamente 60 segundos, 9:16, 1080 × 1920.  
 **Público:** microempreendedores individuais.  
-**Status:** 01/20 publicado em teste antecipado, em 20/12/2026 às 00:21 no Acre (02:21 Brasília, 05:21 UTC). Confirmado pelo GitHub Actions e `publicados.csv`. Aula 02/20 produzida, revisão 4 explicitamente aprovada pelo Marcelo em 20/12/2026, e incluída na agenda de 21/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aulas 03–20 aguardam produção e permanecem no horário normal.
+**Status:** 01/20 publicado em teste antecipado, em 20/12/2026 às 00:21 no Acre (02:21 Brasília, 05:21 UTC). Confirmado pelo GitHub Actions e `publicados.csv`. Aula 02/20 produzida, revisão 4 explicitamente aprovada pelo Marcelo em 20/12/2026, e incluída na agenda de 21/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aula 03/20: roteiro e descrição atualizados a pedido do Marcelo para conectar missão e propósito; aguarda produção. Aulas 04–20 aguardam produção e permanecem no horário normal.
 **Publicação:** uma aula diária às 06:00 no Acre (08:00 Brasília, 11:00 UTC), uma hora antes do primeiro post já existente, em ordem de 01/20 a 20/20.
 
 Objetivo: ensinar identidade empresarial, reconhecer dores e possíveis causas, aplicar planejamento estratégico, organizar resultados, preparar a continuidade e evolução do negócio. Cada aula tem objetivo, texto narrado, orientação visual e descrição para Instagram em formato de miniaula escrita, com dor, motivo, orientação, exercício prático e exatamente cinco hashtags.
@@ -129,42 +129,48 @@ Complete: “Minha empresa existe para ajudar [público] a [benefício]”. Use 
 
 ### Reel 03/20 — O que é a missão de uma empresa?
 
-**Objetivo:** Ensinar a construir uma missão empresarial.
+**Objetivo:** Ensinar a diferença complementar entre o propósito (porquê) e a missão (compromisso de atuação), conectando a aula anterior e orientando o MEI a construir sua missão.
 
 **Roteiro narrado**
 
-Você sabe explicar, em uma única frase, qual é a missão da sua empresa?
+Na aula anterior, vimos, com Simon Sinek, que o propósito é a razão de existir de uma empresa. Mas então, para que serve a missão?
 
-A missão representa aquilo que seu negócio se compromete a entregar à sociedade e aos seus clientes no presente.
+Se o propósito explica por que sua empresa existe, a missão transforma esse porquê em um compromisso concreto: o que você entrega, para quem e qual benefício oferece.
 
-Ela não precisa ser uma frase complicada ou bonita para colocar na parede.
+Imagine uma pequena confeitaria. Seu propósito é fortalecer os vínculos familiares por meio de momentos de celebração. Sua missão pode ser oferecer produtos artesanais de qualidade que tornem as comemorações familiares mais especiais.
 
-Imagine uma pequena confeitaria cuja missão seja tornar as comemorações familiares mais especiais, oferecendo produtos artesanais de qualidade.
+Com essa missão, fica mais fácil decidir o que vender, como atender e quais padrões de qualidade manter.
 
-Essa missão ajuda a definir quais produtos oferecer, como atender e quais padrões de qualidade manter.
+Agora responda: o que minha empresa oferece, para quem e qual benefício entrega?
 
-Para criar a sua, responda: o que minha empresa faz, para quem ela faz e qual benefício entrega?
+Lembre-se: o propósito dá sentido à empresa. A missão orienta seu trabalho de cada dia.
 
-Uma missão bem definida transforma o trabalho diário em uma direção comum.
+**Direção visual:** conexão com a aula 02 por meio de uma comparação em duas etapas, "PROPÓSITO — Por que existimos?" e "MISSÃO — O que entregamos, para quem e qual benefício?". Exemplo ilustrativo de uma confeitaria atendendo uma família; fórmula visual em três etapas: O que ofereço + Para quem + Qual benefício. Encerrar com "O propósito dá sentido. A missão orienta." Usar look de podcast à mesa aprovado, manter imagens e avatar no enquadramento original, cores da marca, legendas em linha única, centralizadas e mais abaixo (padrão aprovado na aula 02). Não apresentar a missão como um novo círculo do modelo de Sinek.
 
-**Direção visual:** Confeitaria atendendo uma família; fórmula visual: O que faço + Para quem + Qual benefício.
+**Referência conceitual:** [O Círculo Dourado — Simon Sinek, material oficial](https://simonsinek.com/wp-content/uploads/2023/03/Golden-Circle-Collection.pdf#page=1). O propósito corresponde ao WHY; a distinção prática de missão é uma aplicação de planejamento estratégico, não uma definição literal adicional do Círculo Dourado.
 
 **Descrição para Instagram**
 
 Vídeo 03/20 - Minicurso gratuito de gestão estratégica para o MEI.
 
-O que é a missão de uma empresa?
+O que é a missão de uma empresa e como ela se diferencia do propósito?
 
-Se você tem dificuldade para decidir o que oferecer, para quem vender ou como orientar seu atendimento, talvez ainda não tenha definido claramente o compromisso central do negócio.
+Se você tem dificuldade para decidir o que vender, para quem vender, como atender ou quais oportunidades aceitar, talvez ainda não tenha definido claramente o compromisso central do seu negócio.
 
-A missão empresarial descreve o que a empresa entrega hoje, a quem atende e qual benefício oferece. Não é apenas uma frase institucional: serve para escolher produtos, serviços e padrões de qualidade.
+Na aula anterior, vimos que, no modelo de Simon Sinek, o propósito é o porquê da existência da empresa, para além do lucro. A missão, no planejamento estratégico, transforma esse propósito em um compromisso concreto de atuação: o que a empresa entrega hoje, a quem atende e qual benefício proporciona.
+
+Imagine uma confeitaria. Seu propósito pode ser fortalecer os vínculos familiares por meio de celebrações. Sua missão pode ser oferecer produtos artesanais de qualidade que tornem as comemorações familiares mais especiais.
+
+Uma missão bem definida ajuda a selecionar produtos e serviços, orientar o atendimento, estabelecer padrões de qualidade e avaliar se as oportunidades estão alinhadas à identidade do negócio.
 
 Exercício prático:
-1. Liste o que você faz de melhor.
-2. Identifique seu público prioritário.
-3. Descreva a necessidade que resolve.
+1. Retome o propósito definido na aula anterior: por que sua empresa existe?
+2. Identifique o que você entrega e para quem.
+3. Descreva o benefício que deseja proporcionar.
 
-Una as respostas em uma frase simples e compare suas ações atuais com essa missão. Se não estiverem alinhadas, avalie o que precisa mudar.
+Una as respostas: “Minha empresa oferece [produto ou serviço] para [público], proporcionando [benefício]”. Verifique se suas decisões do dia a dia refletem esse compromisso.
+
+O propósito dá sentido à empresa. A missão orienta seu trabalho de cada dia.
 
 #MEI #MissaoEmpresarial #IdentidadeEmpresarial #GestaoEmpresarial #PlanejamentoEstrategico
 
