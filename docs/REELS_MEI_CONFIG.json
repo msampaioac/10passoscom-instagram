@@ -1,0 +1,110 @@
+{
+  "versao": "2.5",
+  "atualizado_em": "2026-12-20",
+  "referencia": "docs/PADRAO_PRODUCAO_REELS_MEI.md",
+  "serie": "Do MEI à empresa de sucesso",
+  "perfil": "@10passoscom",
+  "video": {
+    "largura_px": 1080,
+    "altura_px": 1920,
+    "proporcao": "9:16",
+    "container": "MP4",
+    "codec_video": "H.264",
+    "codec_audio": "AAC",
+    "fps_referencia": 25,
+    "segundos_alvo_minicurso": 60,
+    "preservar_ritmo_natural": true,
+    "look": "Marcelo Sampaio podcasting at desk",
+    "voz": "clone autorizado de Marcelo Sampaio",
+    "enquadramento": "original em tela cheia; jamais recortar para resolver legendas"
+  },
+  "paleta": {
+    "fundo_marinho": "#102737",
+    "texto_claro": "#F4F7F3",
+    "destaque_ambar": "#FFB600",
+    "destaque_vermelho_profundo": "#790909",
+    "ouro_pontual": "#DAA520",
+    "verde_destaque_permitido": false
+  },
+  "legendas": {
+    "fonte": "sans-serif negrito",
+    "fonte_px": 72,
+    "largura_max_texto_px": 820,
+    "centro_x_px": 540,
+    "centro_y_px": 1480,
+    "altura_fundo_px": 114,
+    "baseline_global_px": 1505,
+    "baseline_local_px": 82,
+    "anchor_pillow": "ls",
+    "linhas_max": 1,
+    "preenchimento_fundo_rgba": [
+      8,
+      17,
+      24,
+      218
+    ],
+    "contorno_texto_px": 1,
+    "contorno_texto": "#0E0F12",
+    "raio_fundo_px": 24,
+    "padding_horizontal_total_px": 46,
+    "recorte": "somente horizontal",
+    "sincronizacao": "SRT real; subdivisões dentro dos intervalos devem ser estimadas apenas quando não houver timestamps por palavra"
+  },
+  "animacoes": {
+    "principio": "revelação progressiva sincronizada à fala; transições suaves; não animar sem propósito didático",
+    "circulo_dourado": {
+      "centro_x_px": 540,
+      "centro_y_px": 730,
+      "raios_px": [
+        300,
+        200,
+        100
+      ],
+      "traco_px": 8,
+      "ordem": "seguir fala",
+      "geometria_fixa": true
+    },
+    "graficos": {
+      "percentuais_escala": [
+        0,
+        100
+      ],
+      "fonte_periodo_denominador": true,
+      "rotular_exemplos": true
+    },
+    "fotos": "profissionais, realistas, licenciadas, contextualizadas e sem obstrução dos pontos focais",
+    "livros": "capa oficial da edição citada com autoria/editora, no momento da citação"
+  },
+  "publicacao": {
+    "timezone": "America/Rio_Branco",
+    "hora_acre": "06:00",
+    "hora_brasilia": "08:00",
+    "hora_utc": "11:00",
+    "max_reels_por_dia": 1,
+    "posts_preservar_acre": [
+      "07:00",
+      "10:00",
+      "13:00",
+      "16:00"
+    ],
+    "id": "mini-mei-NN",
+    "serie_csv": "05_reels",
+    "arquivo": "posts/05_reels/minicurso_mei_NN.mp4",
+    "agenda": "agenda.csv",
+    "confirmacao": "publicados.csv",
+    "descricao_inicio": "Vídeo NN/20 - Minicurso gratuito de gestão estratégica para o MEI.",
+    "hashtags": 5,
+    "gepro_publicidade": false
+  },
+  "qa": {
+    "verificar_todos_blocos_legenda": true,
+    "verificar_baseline_comum": true,
+    "amostras_quadros_referencia": 16,
+    "recortes_ampliados_referencia": 5,
+    "verificar_todos_tipos_de_transicao": true,
+    "validar_audio_e_reproducao": true,
+    "confirmar_arquivo_e_agenda": true,
+    "nao_declarar_escuta_integral_sem_escutar": true,
+    "preservar_versoes_anteriores": true
+  }
+}

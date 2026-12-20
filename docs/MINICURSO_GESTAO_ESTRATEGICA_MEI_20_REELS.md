@@ -1,7 +1,7 @@
 # Minicurso gratuito de gestão estratégica para o MEI
 
 **Série:** Do MEI à empresa de sucesso  
-**Versão:** 2.2 · 20/12/2026  
+**Versão:** 2.3 · 20/12/2026  
 **Formato:** 20 Reels de aproximadamente 60 segundos, 9:16, 1080 × 1920.  
 **Público:** microempreendedores individuais.  
 **Status:** 01/20 publicado em teste antecipado, em 20/12/2026 às 00:21 no Acre (02:21 Brasília, 05:21 UTC). Confirmado pelo GitHub Actions e `publicados.csv`. Aula 02/20 produzida, revisão 4 explicitamente aprovada pelo Marcelo em 20/12/2026, e incluída na agenda de 21/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aula 03/20 produzida e incluída na agenda de 22/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aula 04/20 produzida e incluída na agenda de 23/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aulas 05–20 aguardam produção e permanecem no horário normal.
@@ -9,7 +9,7 @@
 
 Objetivo: ensinar identidade empresarial, reconhecer dores e possíveis causas, aplicar planejamento estratégico, organizar resultados, preparar a continuidade e evolução do negócio. Cada aula tem objetivo, texto narrado, orientação visual e descrição para Instagram em formato de miniaula escrita, com dor, motivo, orientação, exercício prático e exatamente cinco hashtags.
 
-Aplicar a [Skill de produção cumulativa](PADRAO_PRODUCAO_REELS_MEI.md). Usar look profissional de consultor e cenário de escritório, após confirmação do avatar. Legendas legíveis, sincronizadas e em uma única linha por vez, imagens profissionais/licenciadas, gráficos proporcionalmente corretos, fontes no vídeo e na descrição quando houver estatísticas. Sem publicidade do GePro. As referências temporais são aproximações; ajustar ao ritmo real da voz sem acelerar artificialmente. Enviar apenas o vídeo final de cada nova aula ao agendador do perfil @10passoscom, junto com sua descrição, conforme a seção 5.2 da Skill. Preservar os quatro posts atuais e não incluir vídeos anteriores ao minicurso.
+Aplicar a [Skill de produção cumulativa](PADRAO_PRODUCAO_REELS_MEI.md). Preservar o look de podcast à mesa escolhido por Marcelo (Marcelo Sampaio podcasting at desk), sua voz autorizada e enquadramento original; mudar look ou cenário somente mediante solicitação. Aplicar os parâmetros técnicos de [REELS_MEI_CONFIG.json](REELS_MEI_CONFIG.json) e o checklist do padrão cumulativo antes de enviar cada aula. Legendas legíveis, sincronizadas e em uma única linha por vez, imagens profissionais/licenciadas, gráficos proporcionalmente corretos, fontes no vídeo e na descrição quando houver estatísticas. Sem publicidade do GePro. As referências temporais são aproximações; ajustar ao ritmo real da voz sem acelerar artificialmente. Enviar apenas o vídeo final de cada nova aula ao agendador do perfil @10passoscom, junto com sua descrição, conforme a seção 5.2 da Skill. Preservar os quatro posts atuais e não incluir vídeos anteriores ao minicurso.
 
 ## Índice
 

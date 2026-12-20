@@ -1,6 +1,6 @@
 # Padrão de produção de Reels educativos para MEI
 
-**Versão:** 2.4 · 20/12/2026  
+**Versão:** 2.5 · 20/12/2026  
 **Objetivo:** transformar o aprendizado das edições de vídeos sobre planejamento estratégico, identidade empresarial e dores do microempreendedor individual em um padrão repetível de roteiro, edição, revisão e entrega.
 
 ## 0. Regra permanente: aprendizado cumulativo
@@ -16,6 +16,31 @@ A cada vídeo ou revisão concluída:
 5. Em conflito, a orientação explícita para o vídeo atual prevalece; registrar exceções sem apagar o padrão geral. Não publicar fora da autorização registrada na seção 5.2 nem trocar avatar/look sem autorização.
 
 Assim, cada entrega é uma evolução cumulativa da anterior, com consistência editorial e melhora contínua.
+
+## 0.1. Contrato de produção permanente — referência técnica atual
+
+**Não reiniciar a edição a partir de um modelo genérico.** O padrão é cumulativo e aplica-se a todos os próximos vídeos de Marcelo Sampaio / 10Passos.com. A configuração [REELS_MEI_CONFIG.json](REELS_MEI_CONFIG.json) concentra os valores a reutilizar; este documento explica a intenção de cada parâmetro. A instrução [AGENTS.md](../AGENTS.md) obriga a consulta do padrão e do roteiro antes de executar novas tarefas no repositório. Em caso de mudança explicitamente solicitada, sincronizar os parâmetros, o histórico e o checklist; não sobrescrever correções anteriores.
+
+| Elemento | Padrão operacional vigente |
+|---|---|
+| Vídeo | Vertical 9:16, 1080 × 1920, MP4 H.264/AAC, 25 fps quando compatível com a gravação; miniaula ~60 s, sem aceleração artificial. |
+| Apresentador | **Marcelo Sampaio podcasting at desk**, look já selecionado; voz clonada autorizada, ritmo natural, imagem original de tela cheia. Não presumir aprovação de um novo look. |
+| Identidade | Fundo marinho #102737; texto branco/marfim #F4F7F3; âmbar #FFB600 como destaque principal; vermelho profundo #790909 pontual, com texto claro; ouro #DAA520 pontual. Sem destaque verde. |
+| Legenda | Uma única linha, mesma fonte negrito 72 px, largura efetiva de texto ≤820 px, centro x540/y1480, fundo local 114 px, baseline global y1505 px (local y82). Mesmo eixo em todos os trechos e cores. |
+| Composição | Fotografias realistas, licenciadas e ilustrativas; apresentador e fotos preservados em tela cheia. Separar áreas de gráfico, imagem, títulos, créditos e legenda; não cobrir rosto ou ponto focal. |
+| Animação | Revelar elementos conforme a narrativa; usar movimento suave e espaçamento constante. Geometria, alinhamento e proporções calculados em pixels; não produzir movimento meramente decorativo. |
+| Círculo Dourado | Centro (540,730), raios 300/200/100 px, traço 8 px; rótulos centralizados nas faixas; realce por cor sem deformar, redimensionar ou deslocar os círculos. |
+| Dados | Fonte primária, período, população e denominador; gráficos proporcionais com escala 0–100% para percentuais; exemplo hipotético rotulado. Capa oficial do livro, autoria/editora quando citado. |
+| Encerramento | Exercício aplicável pelo MEI, síntese e continuidade pedagógica. Sem publicidade GePro. |
+| Distribuição | Um Reel por dia, 06h Acre / 08h Brasília / 11h UTC, sem alterar os outros quatro posts; descrição em formato de miniaula + cinco hashtags. |
+
+**Regressões proibidas:** (1) âncora `lt` ou centralização vertical por palavra; (2) legenda com duas linhas, alta demais, ou cobrindo elementos importantes; (3) faixa vazia exclusiva que recorte avatar ou fotos; (4) círculos, cartões, números e gráficos com tamanhos/posições incoerentes; (5) uso de verde em vez da paleta atual; (6) imagens genéricas que não explicam a fala; (7) reaproveitamento da gravação anterior como se fosse uma nova aula; (8) modificar elementos não solicitados numa revisão; (9) agendar um arquivo não disponível; (10) confundir agendamento com publicação.
+
+**Reutilização técnica de legendas:** o módulo [render_reels_caption.py](../tools/render_reels_caption.py) fornece a composição de uma legenda RGBA e a divisão em linhas únicas (cada uma exibida em um intervalo próprio). Usar como base e validar seus testes antes de renderizar. Para alterações especializadas, preservar as métricas, o som, o conteúdo, o enquadramento, o layout e os demais elementos aprovados. Não usar o script antigo da aula 02 que alinhava palavras pelo topo. O módulo não gera o avatar, nem alinha áudio, nem edita o vídeo sozinho; o SRT real e a revisão visual continuam obrigatórios.
+
+**Registro obrigatório após cada entrega:** anotar aula, data, versão, objetivo, roteiro e descrição, look/voz, resolução/duração, fontes de fotos e estatísticas, sequência visual e animações, métricas de legenda, resultados da revisão, correções realizadas, limitações, arquivo final e estado efetivamente verificado da fila. Usar o histórico deste guia e a seção da aula no documento do minicurso. Registrar também as solicitações de correção rejeitadas, para não repeti-las. Manter o master no HeyGen e o MP4 de publicação no repositório; se necessário gerar cópia otimizada com resolução, duração e áudio preservados. Conferir SHA/bytes, caminho, ID único, horário e descrição antes de confirmar agendamento. Se houver interrupção de transferência, retomar a partir do arquivo final e verificar o repositório antes de qualquer nova gravação ou escrita; não duplicar a agenda.
+
+**Revisão antes de agendar:** medir cada bloco de legenda e comparar integralmente o texto com a fala/roteiro; inspecionar todos os tipos de cena e transição, trechos longos e palavras com letras maiúsculas, acentos e descendentes. Utilizar como referência mínima o controle da aula 04 (16 quadros amostrados e 5 recortes ampliados); ampliar a amostragem conforme a complexidade. A linha-guia de QA deve aparecer apenas no recorte de inspeção, nunca no MP4. Verificar decodificação, duração, áudio, legibilidade em celular e ausência de recortes/overlap. Reportar as limitações reais da inspeção.
 
 ## 1. Direção editorial
 
@@ -49,7 +74,7 @@ Os tempos são referências de planejamento. A edição final segue as falas e o
 ## 3. Legendas
 
 - Legendar toda a fala, sincronizando as entradas e saídas com os tempos reais do áudio (SRT/alinhamento).
-- Usar fonte sem serifa e em negrito, branca com contorno escuro/sombra leve. Referência em 1080 × 1920: aproximadamente 76–90 px, adaptados ao comprimento da frase.
+- Usar fonte sem serifa em negrito, branca com contorno escuro/sombra leve. No padrão vigente em 1080 × 1920, fixar 72 px em toda a edição e subdividir blocos longos, sem reduzir o tamanho por palavra ou cena.
 - Destacar uma palavra ou expressão relevante por trecho em âmbar `#FFB600`: MEI, propósito, custos, demanda, metas, resultados, decisões. Usar vermelho profundo `#790909` somente como fundo de uma chamada pontual com texto claro, conforme contraste e finalidade. Não usar verde como cor editorial de destaque.
 - Usar exclusivamente **uma linha por vez** nas legendas, com frases curtas e divisão natural dos trechos longos; evitar cobrir rosto, microfone, o ponto focal da imagem, créditos, informação principal do gráfico ou áreas de interface das redes sociais. Manter o enquadramento original e a imagem em tela cheia; não criar faixas exclusivas, recortes ou áreas vazias para resolver um problema pontual de legenda sem solicitação.
 - Centralizar horizontalmente cada frase pela caixa efetivamente desenhada de texto e manter o mesmo eixo vertical da caixa de legenda. **Obrigatório: todas as palavras da linha devem compartilhar uma única linha de base tipográfica (baseline)**, com fonte, tamanho, peso e métricas verticais constantes; desenhar cada trecho colorido sobre a mesma coordenada de baseline (no Pillow, `anchor="ls"`), nunca alinhando cada palavra pelo topo (`anchor="lt"`) ou pelo centro de sua caixa individual. Não recortar/recentralizar verticalmente cada palavra ou frase segundo a altura dos glifos; acentos, capitais, ascendentes e descendentes mantêm suas alturas naturais, mas a baseline é invariável. Calcular a baseline fixa dentro do fundo local com as métricas de ascensão/descensão da fonte. Uma única linha, sem quebra. Na aula 02, preservar estilo e fundo local da legenda e posicionar o centro em x=540, y=1480 em 1080 × 1920, 120 px abaixo da revisão 3. Fonte 72 px, faixa máxima de texto 820 px, fundo local de altura fixa 114 px; para novos vídeos, conferir o posicionamento conforme a tomada e a interface da rede social, sem recortar a imagem nem impor uma faixa vazia.
@@ -194,5 +219,7 @@ A importação, o agendamento e a publicação fazem parte de etapas distintas. 
 | Aula 03/20 → aula 04/20 — correção tipográfica solicitada por Marcelo | O posicionamento geral das legendas estava centralizado, mas palavras da mesma linha ainda apresentavam alturas distintas: o código anterior usava a âncora de topo `lt` separadamente em cada palavra. A solução é uma baseline comum fixa (`ls`) para todas as palavras, mantendo o eixo x=540, y=1480 do fundo local, altura 114 px, mesma fonte/tamanho e destaques cromáticos. Validar a baseline das palavras e o centro horizontal de todas as frases; inspecionar especialmente trechos com acentos, maiúsculas e descendentes na imagem renderizada. Aplicar em todos os próximos vídeos; não modificar vídeos já produzidos sem solicitação. |
 
 | Aula 04/20 — validação da linha de base comum | Aplicar `anchor="ls"` a cada palavra, com baseline global y=1505 px (82 px no fundo local de 114 px), eixo de centro x=540/y=1480 e fonte 72 px. Recortar somente horizontalmente; não recalcular altura ou deslocamento vertical a partir da caixa de tinta de palavras isoladas. Acentos, ascendentes e descendentes mantêm suas formas tipográficas naturais, sem alterar a baseline. Verificação numérica de 42 legendas, revisão de 16 quadros e 5 recortes ampliados com linha-guia de QA (ausente no vídeo final). Cores âmbar e vermelho profundo, fotos ilustrativas de manutenção e atendimento profissional, gráfico de etapas com espaçamento consistente. Duração natural 47,64 s. Revisão amostrada de imagem e análise técnica de áudio, sem escuta integral; subdivisão interna dos intervalos SRT aproximada. Manter esse ajuste em todos os próximos Reels. Não modificar vídeos anteriores sem solicitação. |
+
+| Aula 04/20 — persistência do padrão e conclusão do agendamento | Em 20/12/2026, o arquivo final foi transferido ao GitHub como cópia otimizada (10.598.470 bytes, SHA Git ed1ee3912ac92f91729aaa9ece9cfcc8dfd26b9f), mesma resolução, duração e áudio do master. Fila `mini-mei-04`, 23/12/2026 às 06h Acre, verificada; quatro posts preservados. Por solicitação do Marcelo, consolidar o contrato de produção permanente, preservar as correções, disponibilizar parâmetros e componente de legenda reutilizáveis; requerer consulta e validação em cada nova produção. |
 
 Este guia documenta o padrão editorial e a integração com a fila; não contém mídias, credenciais ou identificadores privados.
