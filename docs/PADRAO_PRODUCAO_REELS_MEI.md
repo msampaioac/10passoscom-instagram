@@ -1,6 +1,6 @@
 # Padrão de produção de Reels educativos para MEI
 
-**Versão:** 1.7 · 20/12/2026  
+**Versão:** 1.8 · 20/12/2026  
 **Objetivo:** transformar o aprendizado das edições de vídeos sobre planejamento estratégico, identidade empresarial e dores do microempreendedor individual em um padrão repetível de roteiro, edição, revisão e entrega.
 
 ## 0. Regra permanente: aprendizado cumulativo
@@ -182,5 +182,7 @@ A importação, o agendamento e a publicação fazem parte de etapas distintas. 
 | Aula 01/20 — Identidade empresarial | Abrir com “CNPJ ≠ identidade” em cartão de leitura imediata; contrastar propostas reais com fotos ilustrativas de padarias (Pexels, Tim Douglas #6205541; Joan Jaimes Lara #31459831); colocar rótulos fora dos rostos e das zonas de legenda; fechar com exercício prático (Artem Podrez #6779331). O look de podcast à mesa foi escolhido expressamente, em vez do escritório sugerido. Preservar fala natural mesmo abaixo de 60 s: 48,7 s. Revisão por quadros amostrados e análise técnica de áudio; não houve escuta integral. Para publicar MP4 acima do limite de transferência, manter o original no HeyGen e criar cópia 1080 × 1920 H.264/AAC, 25 fps, otimizando bitrate sem mudar edição, áudio ou duração; comparar resolução, duração e qualidade amostrada antes de incluir na agenda. |
 
 | Aula 02/20 — ajuste de direção de arte (20/12/2026) | Por solicitação do Marcelo, substituir todos os destaques verdes pelos tons de marca confirmados no Manual Técnico E40-R6: âmbar `#FFB600` para conceitos, palavras-chave e números; vermelho profundo `#790909` para ênfases pontuais com texto claro e contraste adequado. Manter o restante do padrão aprovado; não alterar retroativamente a aula 01 já publicada. |
+
+| Aula 02/20 — Propósito empresarial | Aplicação da nova paleta da marca, com âmbar para palavras-chave e vermelho profundo com letras claras para propósito, exercício e ênfase. Capa oficial da [edição comemorativa (Sextante, 2026)](https://sextante.com.br/products/comece-pelo-porque-edicao-comemorativa-revista-e-atualizada), identificada com autor e editora; Círculo Dourado revelado em etapas na ordem real da fala (O quê, Como, Por quê), núcleo em vermelho profundo. Fotos ilustrativas licenciadas Pexels: [Alex Ozerov-Meyer, corte de cabelo](https://www.pexels.com/photo/woman-holding-comb-and-scissors-17784000/) e [RDNE Stock Project, autoestima](https://www.pexels.com/photo/a-woman-looking-at-the-mirror-7755209/). Corrigir sobreposição de legendas com crédito do livro e contorno do diagrama, preservando a zona central de leitura; enquadrar foto para manter o sorriso identificável. Duração natural 42,56 s, 1080 × 1920; revisão por quadros de amostra e análise técnica de áudio, sem escuta integral. |
 
 Este guia documenta o padrão editorial e a integração com a fila; não contém mídias, credenciais ou identificadores privados.

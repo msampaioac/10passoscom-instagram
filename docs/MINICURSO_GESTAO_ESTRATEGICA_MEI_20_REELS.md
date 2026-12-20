@@ -1,10 +1,10 @@
 # Minicurso gratuito de gestão estratégica para o MEI
 
 **Série:** Do MEI à empresa de sucesso  
-**Versão:** 1.4 · 20/12/2026  
+**Versão:** 1.5 · 20/12/2026  
 **Formato:** 20 Reels de aproximadamente 60 segundos, 9:16, 1080 × 1920.  
 **Público:** microempreendedores individuais.  
-**Status:** 01/20 publicado em teste antecipado, em 20/12/2026 às 00:21 no Acre (02:21 Brasília, 05:21 UTC). Confirmado pelo GitHub Actions e `publicados.csv`. Aulas 02–20 aguardam produção e permanecem no horário normal de 06:00 no Acre.
+**Status:** 01/20 publicado em teste antecipado, em 20/12/2026 às 00:21 no Acre (02:21 Brasília, 05:21 UTC). Confirmado pelo GitHub Actions e `publicados.csv`. Aula 02/20 produzida e incluída na agenda de 21/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aulas 03–20 aguardam produção e permanecem no horário normal.
 **Publicação:** uma aula diária às 06:00 no Acre (08:00 Brasília, 11:00 UTC), uma hora antes do primeiro post já existente, em ordem de 01/20 a 20/20.
 
 Objetivo: ensinar identidade empresarial, reconhecer dores e possíveis causas, aplicar planejamento estratégico, organizar resultados, preparar a continuidade e evolução do negócio. Cada aula tem objetivo, texto narrado, orientação visual e descrição para Instagram em formato de miniaula escrita, com dor, motivo, orientação, exercício prático e exatamente cinco hashtags.
@@ -87,6 +87,8 @@ Lembre-se: ser pequeno não significa pensar pequeno.
 ### Reel 02/20 — Por que sua empresa existe?
 
 **Objetivo:** Descobrir o propósito do negócio.
+
+**Produção e agendamento:** edição final de 42,56 s, 1080 × 1920, look de podcast à mesa já escolhido, voz clonada em ritmo natural, destaques âmbar `#FFB600` e vermelho profundo `#790909` conforme E40-R6, capa oficial da edição comemorativa de 2026 (Editora Sextante), Círculo Dourado revelado O quê → Como → Por quê conforme ordem narrada, fotografias ilustrativas de corte e autoestima e exercício prático. [Versão de publicação](../posts/05_reels/minicurso_mei_02.mp4). Horário programado: 21/12/2026, 06h Acre; ID `mini-mei-02`.
 
 **Roteiro narrado**
 
