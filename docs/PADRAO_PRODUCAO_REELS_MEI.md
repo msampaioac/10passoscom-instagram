@@ -1,6 +1,6 @@
 # Padrão de produção de Reels educativos para MEI
 
-**Versão:** 1.5 · 19/12/2026  
+**Versão:** 1.6 · 19/12/2026  
 **Objetivo:** transformar o aprendizado das edições de vídeos sobre planejamento estratégico, identidade empresarial e dores do microempreendedor individual em um padrão repetível de roteiro, edição, revisão e entrega.
 
 ## 0. Regra permanente: aprendizado cumulativo
@@ -178,5 +178,7 @@ A importação, o agendamento e a publicação fazem parte de etapas distintas. 
 | Pandemia — Planejamento estratégico e gestão de riscos | Contextualizar os fechamentos definitivos estimados pelo IBGE na primeira quinzena de junho de 2020: todas as causas de encerramento, não exclusivamente a pandemia nem especificamente MEIs. Mostrar os denominadores separadamente. Distinguir imagem ilustrativa de registro histórico. Explicar gestão de riscos em três passos concretos: queda nas vendas, reserva financeira e canais alternativos de venda. Usar fotos licenciadas ([Pexels](https://www.pexels.com/license/)) e preservar a gravação válida. Edição final: 33 s, Full HD vertical; revisão por quadros e análise técnica de áudio. |
 | Minicurso gratuito de gestão estratégica para o MEI — 20 Reels | Documentar roteiro completo, objetivo, direção visual, referências e descrição pronta para Instagram por aula. Cada vídeo novo tem descrição com exatamente cinco hashtags; nas 20 aulas, usar cabeçalho obrigatório numerado de 01/20 a 20/20. Duração aproximada de 60 s. |
 | Integração com agendador Instagram (19/12/2026) | Um novo Reel diário, a partir de 01/20, uma hora antes do primeiro post: 06h Acre, 08h Brasília, 11h UTC. Preservar os quatro posts e os vídeos anteriores fora da fila; enviar somente o MP4 final e registrar descrição em `agenda.csv`. |
+
+| Aula 01/20 — Identidade empresarial | Abrir com “CNPJ ≠ identidade” em cartão de leitura imediata; contrastar propostas reais com fotos ilustrativas de padarias (Pexels, Tim Douglas #6205541; Joan Jaimes Lara #31459831); colocar rótulos fora dos rostos e das zonas de legenda; fechar com exercício prático (Artem Podrez #6779331). O look de podcast à mesa foi escolhido expressamente, em vez do escritório sugerido. Preservar fala natural mesmo abaixo de 60 s: 48,7 s. Revisão por quadros amostrados e análise técnica de áudio; não houve escuta integral. Para publicar MP4 acima do limite de transferência, manter o original no HeyGen e criar cópia 1080 × 1920 H.264/AAC, 25 fps, otimizando bitrate sem mudar edição, áudio ou duração; comparar resolução, duração e qualidade amostrada antes de incluir na agenda. |
 
 Este guia documenta o padrão editorial e a integração com a fila; não contém mídias, credenciais ou identificadores privados.

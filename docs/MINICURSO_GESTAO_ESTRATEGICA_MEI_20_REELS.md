@@ -1,10 +1,10 @@
 # Minicurso gratuito de gestão estratégica para o MEI
 
 **Série:** Do MEI à empresa de sucesso  
-**Versão:** 1.2 · 19/12/2026  
+**Versão:** 1.3 · 19/12/2026  
 **Formato:** 20 Reels de aproximadamente 60 segundos, 9:16, 1080 × 1920.  
 **Público:** microempreendedores individuais.  
-**Status:** roteiros e descrições documentados; nenhum dos 20 vídeos produzido ou agendado nesta etapa. A inclusão ocorrerá após geração da versão final de cada aula.
+**Status:** 01/20 produzido e incluído na fila de 20/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); aulas 02–20 aguardam produção. A publicação efetiva depende da execução do agendador.
 **Publicação:** uma aula diária às 06:00 no Acre (08:00 Brasília, 11:00 UTC), uma hora antes do primeiro post já existente, em ordem de 01/20 a 20/20.
 
 Objetivo: ensinar identidade empresarial, reconhecer dores e possíveis causas, aplicar planejamento estratégico, organizar resultados, preparar a continuidade e evolução do negócio. Cada aula tem objetivo, texto narrado, orientação visual e descrição para Instagram em formato de miniaula escrita, com dor, motivo, orientação, exercício prático e exatamente cinco hashtags.
@@ -39,6 +39,8 @@ Aplicar a [Skill de produção cumulativa](PADRAO_PRODUCAO_REELS_MEI.md). Usar l
 ### Reel 01/20 — Sua empresa tem identidade ou apenas um CNPJ?
 
 **Objetivo:** Compreender o significado de identidade empresarial.
+
+**Produção e agendamento:** edição final de 48,7 s, 1080 × 1920, look de podcast à mesa selecionado pelo Marcelo, voz clonada em ritmo natural, legendas brancas com destaques verdes, comparação visual entre padarias, exercício em três características. Versão de publicação: [minicurso_mei_01.mp4](../posts/05_reels/minicurso_mei_01.mp4). Horário programado: 20/12/2026, 06h Acre; ID `mini-mei-01`.
 
 **Roteiro narrado**
 
