@@ -1,6 +1,6 @@
 # Padrão de produção de Reels educativos para MEI
 
-**Versão:** 1.6 · 19/12/2026  
+**Versão:** 1.7 · 20/12/2026  
 **Objetivo:** transformar o aprendizado das edições de vídeos sobre planejamento estratégico, identidade empresarial e dores do microempreendedor individual em um padrão repetível de roteiro, edição, revisão e entrega.
 
 ## 0. Regra permanente: aprendizado cumulativo
@@ -43,14 +43,14 @@ Os tempos são referências de planejamento. A edição final segue as falas e o
 - Confirmar separadamente o look e o roteiro antes de iniciar gravação. Não substituir o avatar silenciosamente.
 - Preservar voz autorizada, enquadramento original, fundo e ritmo natural. Alterar roupa ou cenário somente quando solicitado.
 - Usar formato **9:16, 1080 × 1920, MP4 (H.264/AAC)**, adequado a Reels. Preservar a cadência nativa da gravação.
-- Identidade editorial: fundo azul-marinho profundo, tipografia branca de alto contraste, verde-esmeralda para palavras-chave e números, dourado pontual para metas ou comparações quando necessário. Referência de cores: `#102737`, `#F4F7F3`, `#59E2AB`, `#E8C775`.
+- Identidade editorial: manter o fundo azul-marinho profundo (`#102737`) e a tipografia branca de alto contraste (`#F4F7F3`). A partir da aula 02/20, substituir o verde-esmeralda de destaque pela paleta institucional 10Passos.com (Manual Técnico E40-R6 aprovado): **Âmbar `#FFB600`** como destaque principal para palavras-chave, números, conceitos, setas e elementos animados; **Vermelho Profundo `#790909`** como destaque complementar e pontual para dores, ênfases editoriais e chamadas à ação, preferencialmente em caixas preenchidas com texto branco/marfim para preservar o contraste. Não aplicar vermelho escuro como texto isolado sobre fundo escuro; não usar branco sobre âmbar. Manter o ouro institucional (`#DAA520`) pontual quando necessário. Não alterar o avatar, o cenário, o ritmo, o roteiro, a descrição ou os demais elementos aprovados por causa da troca cromática.
 - Evitar poluição visual, interfaces que se assemelhem a slides carregados, textos pequenos e animações meramente decorativas.
 
 ## 3. Legendas
 
 - Legendar toda a fala, sincronizando as entradas e saídas com os tempos reais do áudio (SRT/alinhamento).
 - Usar fonte sem serifa e em negrito, branca com contorno escuro/sombra leve. Referência em 1080 × 1920: aproximadamente 76–90 px, adaptados ao comprimento da frase.
-- Destacar uma palavra ou expressão relevante por trecho em verde-esmeralda: MEI, propósito, custos, demanda, metas, resultados, decisões.
+- Destacar uma palavra ou expressão relevante por trecho em âmbar `#FFB600`: MEI, propósito, custos, demanda, metas, resultados, decisões. Usar vermelho profundo `#790909` somente como fundo de uma chamada pontual com texto claro, conforme contraste e finalidade. Não usar verde como cor editorial de destaque.
 - Preferir blocos curtos, com no máximo duas linhas sempre que possível; não cobrir o rosto, a informação principal do gráfico nem as áreas de interface das redes sociais.
 - Manter a legenda no centro horizontal da área segura; em gravações de estúdio, abaixo do rosto, e em infográficos, abaixo da evidência. Ajustar o posicionamento conforme cada tomada.
 - Conferir ortografia, pontuação, acentuação e representação dos percentuais (25,5%, 23,1%).
@@ -180,5 +180,7 @@ A importação, o agendamento e a publicação fazem parte de etapas distintas. 
 | Integração com agendador Instagram (19/12/2026) | Um novo Reel diário, a partir de 01/20, uma hora antes do primeiro post: 06h Acre, 08h Brasília, 11h UTC. Preservar os quatro posts e os vídeos anteriores fora da fila; enviar somente o MP4 final e registrar descrição em `agenda.csv`. |
 
 | Aula 01/20 — Identidade empresarial | Abrir com “CNPJ ≠ identidade” em cartão de leitura imediata; contrastar propostas reais com fotos ilustrativas de padarias (Pexels, Tim Douglas #6205541; Joan Jaimes Lara #31459831); colocar rótulos fora dos rostos e das zonas de legenda; fechar com exercício prático (Artem Podrez #6779331). O look de podcast à mesa foi escolhido expressamente, em vez do escritório sugerido. Preservar fala natural mesmo abaixo de 60 s: 48,7 s. Revisão por quadros amostrados e análise técnica de áudio; não houve escuta integral. Para publicar MP4 acima do limite de transferência, manter o original no HeyGen e criar cópia 1080 × 1920 H.264/AAC, 25 fps, otimizando bitrate sem mudar edição, áudio ou duração; comparar resolução, duração e qualidade amostrada antes de incluir na agenda. |
+
+| Aula 02/20 — ajuste de direção de arte (20/12/2026) | Por solicitação do Marcelo, substituir todos os destaques verdes pelos tons de marca confirmados no Manual Técnico E40-R6: âmbar `#FFB600` para conceitos, palavras-chave e números; vermelho profundo `#790909` para ênfases pontuais com texto claro e contraste adequado. Manter o restante do padrão aprovado; não alterar retroativamente a aula 01 já publicada. |
 
 Este guia documenta o padrão editorial e a integração com a fila; não contém mídias, credenciais ou identificadores privados.
