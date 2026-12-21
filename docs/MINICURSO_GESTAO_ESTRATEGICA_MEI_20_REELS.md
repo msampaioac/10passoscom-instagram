@@ -1,7 +1,7 @@
 # Minicurso gratuito de gestão estratégica para o MEI
 
 **Série:** Do MEI à empresa de sucesso  
-**Versão:** 2.10 · 20/12/2026  
+**Versão:** 2.11 · 21/12/2026  
 **Formato:** 20 Reels de aproximadamente 60 segundos, 9:16, 1080 × 1920.  
 **Público:** microempreendedores individuais.  
 **Status:** 01/20 publicado em teste antecipado, em 20/12/2026 às 00:21 no Acre (02:21 Brasília, 05:21 UTC). Confirmado pelo GitHub Actions e `publicados.csv`. Aula 02/20 produzida, revisão 4 explicitamente aprovada pelo Marcelo em 20/12/2026, e incluída na agenda de 21/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aula 03/20 produzida e incluída na agenda de 22/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aula 04/20 produzida e incluída na agenda de 23/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aula 05/20 produzida, revisada, explicitamente aprovada por Marcelo e incluída na agenda de 24/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aula 06/20 produzida e revisada com o novo look escolhido explicitamente por Marcelo, aprovada por Marcelo e incluída na agenda de 25/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aula 07/20 produzida e revisada com o look aprovado da aula 06, incluída na agenda de 26/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aula 08/20 produzida e revisada com o look aprovado das aulas 06–07 e incluída na agenda de 27/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aula 09/20 produzida e revisada com Photo Avatar escolhido e roteiro/descrição aprovados por Marcelo, incluída na agenda de 28/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aula 10/20 reformulada para evitar repetição, produzida e revisada com Photo Avatar confirmado e roteiro/descrição aprovados por Marcelo, incluída na agenda de 29/12/2026 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador. Aulas 11–20 com abordagem pedagógica revisada; roteiros e descrições preparados para conferência antes da gravação. Não existe agendamento das aulas 11–20 enquanto não houver mídia final.
@@ -23,6 +23,8 @@ Por orientação de Marcelo, preservar integralmente os oito vídeos já produzi
 **Entrega final:** planejamento estratégico simplificado de uma página, com horizonte inicial de 90 dias: identidade; diagnóstico FOFA e situação financeira; prioridade estratégica; objetivo/meta; três ações 5W2H; indicadores e rotina semanal de revisão; riscos, prevenção e contingência. Sem promessa de crescimento garantido ou mudança obrigatória de porte. O caderno de exercícios complementar é uma sugestão a avaliar, não um material já produzido.
 
 Manter o padrão de edição cumulativo, fontes oficiais para estatísticas, descrição-miniaula com cinco hashtags e nenhuma publicidade GePro. Ajustes pontuais de gancho nas aulas 11, 12, 15 e 20 reforçam a dor antes da solução; aferir duração natural após a gravação. Confirmar look e descrição antes da produção.
+
+**Revisão 2.11 (21/12/2026):** por orientação de Marcelo, preservar integralmente roteiros e descrições 01–11 já validados; revisar apenas 12–20 para integrar entregas anteriores, viabilidade, indicadores, vulnerabilidades, riscos e plano final demonstrado. Aula 11 produzida conforme confirmação do usuário; importação e agendamento não confirmados. Textos 12–20 aguardam validação antes da gravação.
 
 ## Índice
 
@@ -616,21 +618,17 @@ Esta é a base do plano que vamos completar nas próximas aulas. Planejamento n�
 
 Quando todos os problemas parecem urgentes, como saber por onde começar?
 
-Antes de definir como crescer, você precisa conhecer sua realidade.
+Na aula anterior, começamos nosso planejamento. Agora, vamos diagnosticar a empresa com a matriz FOFA, também chamada SWOT.
 
-Uma ferramenta chamada análise SWOT, ou matriz FOFA, pode ajudar.
+Retome as informações sobre concorrência, clientes, vendas e finanças das aulas anteriores.
 
-Imagine nossa pequena confeitaria.
+Na nossa confeitaria, a qualidade dos bolos é uma força; a capacidade limitada de produção, uma fraqueza. A procura por festas personalizadas é uma oportunidade; o aumento do preço dos ingredientes, uma ameaça.
 
-Sua força é a qualidade dos bolos. Sua fraqueza é a capacidade limitada de produção. Sua oportunidade é o aumento da procura por festas personalizadas. E sua ameaça é o crescimento do preço dos ingredientes.
+Forças e fraquezas são internas. Oportunidades e ameaças são externas.
 
-Forças e fraquezas estão relacionadas ao ambiente interno. Oportunidades e ameaças vêm do ambiente externo.
+Divida uma folha em quatro partes e registre fatos do seu negócio. Escolha uma oportunidade para aproveitar e uma fraqueza para corrigir.
 
-Divida uma folha em quatro partes e faça essa mesma análise para o seu negócio.
-
-Depois, escolha uma oportunidade que deseja aproveitar e uma fraqueza que precisa corrigir.
-
-Uma boa estratégia começa com um diagnóstico honesto da realidade.
+Esse diagnóstico será a base da nossa próxima decisão estratégica.
 
 **Direção visual:** Matriz FOFA com quatro quadrantes e distinção interno/externo: qualidade dos bolos, capacidade limitada, procura por festas personalizadas, aumento de preço dos ingredientes. Exemplo ilustrativo.
 
@@ -640,16 +638,16 @@ Vídeo 12/20 - Minicurso gratuito de gestão estratégica para o MEI.
 
 Você realmente conhece sua empresa?
 
-Quando todos os problemas parecem urgentes, fica difícil saber quais resolver primeiro. A análise SWOT, ou FOFA, ajuda a separar forças e fraquezas internas de oportunidades e ameaças externas.
+Quando todos os problemas parecem urgentes, a matriz FOFA ajuda a organizar o diagnóstico. Forças e fraquezas são fatores internos; oportunidades e ameaças são externos.
 
-Na confeitaria fictícia, a qualidade dos bolos é uma força; a capacidade limitada de produção, uma fraqueza; a procura por festas personalizadas, uma oportunidade; e o aumento no preço dos ingredientes, uma ameaça. Não é suficiente preencher os quadrantes: o diagnóstico deve orientar escolhas.
+Na confeitaria fictícia, qualidade dos bolos e capacidade limitada são fatores internos; procura por festas personalizadas e aumento do preço dos ingredientes são externos.
 
 Exercício prático:
-1. Divida uma folha em quatro quadrantes e use fatos concretos.
-2. Registre forças, fraquezas, oportunidades e ameaças.
-3. Escolha uma oportunidade a explorar e uma fraqueza a corrigir.
+1. Recupere as respostas sobre concorrência (aula 07), experiência do cliente (08), entrevistas com cinco clientes (09) e projeção de caixa (10).
+2. Distribua fatos verificáveis nos quatro quadrantes. Diferencie evidências de hipóteses a testar.
+3. Escolha uma oportunidade e uma fraqueza, considerando sua identidade e situação financeira.
 
-Guarde essa matriz: ela vai fundamentar as escolhas estratégicas da próxima aula. Um diagnóstico só tem valor quando orienta ação.
+Registre a matriz no plano iniciado na aula 11. Na próxima aula, ela orientará a escolha da prioridade estratégica.
 
 #MEI #AnaliseSWOT #AnaliseFOFA #PlanejamentoEstrategico #GestaoEmpresarial
 
@@ -667,21 +665,19 @@ Guarde essa matriz: ela vai fundamentar as escolhas estratégicas da próxima au
 
 **Roteiro narrado**
 
-Você já aceitou um serviço que não dominava ou comprou um equipamento simplesmente porque parecia uma boa oportunidade?
+Você já aceitou um serviço simplesmente porque parecia uma boa oportunidade?
 
-Um dos maiores desafios do empreendedor é saber dizer não.
+Na aula anterior, identificamos oportunidades e fraquezas. Agora precisamos escolher onde concentrar nossos recursos.
 
-Imagine que nossa confeitaria receba propostas para vender salgados, oferecer refeições e produzir bolos personalizados.
+Nossa confeitaria deseja ser referência em bolos para festas. Vender refeições, salgados ou bolos personalizados são possibilidades, mas nem todas contribuem igualmente para essa visão.
 
-Será que todas essas oportunidades contribuem para sua visão de futuro?
+Antes de escolher, avalie quatro pontos: alinhamento com sua identidade, demanda dos clientes, capacidade de atendimento e viabilidade financeira.
 
-Antes de decidir, faça três perguntas: essa oportunidade está alinhada à minha identidade? Tenho capacidade para atender com qualidade? Ela pode gerar um resultado financeiro saudável?
+Consulte sua matriz FOFA e a projeção de caixa. Se houver dúvidas, faça um pequeno teste antes de investir.
 
-Se as respostas forem incertas, faça um pequeno teste antes de comprometer seus recursos.
+Escolha uma oportunidade para os próximos noventa dias e registre a fraqueza que precisa corrigir para aproveitá-la.
 
-Utilize também a análise SWOT da aula anterior para avaliar os riscos.
-
-Estratégia não é tentar fazer tudo. É escolher aquilo que realmente contribui para os seus objetivos.
+Estratégia é escolher o que fazer e também o que deixar de fazer.
 
 **Direção visual:** Funil animado: identidade, capacidade e viabilidade financeira; mostrar oportunidades hipotéticas da confeitaria e retomar análise SWOT.
 
@@ -691,16 +687,16 @@ Vídeo 13/20 - Minicurso gratuito de gestão estratégica para o MEI.
 
 Nem toda oportunidade vale a pena
 
-Aceitar todos os serviços ou comprar equipamentos por impulso pode dispersar recursos e comprometer a qualidade. O problema nem sempre é falta de esforço: pode ser falta de prioridade.
+Aceitar todas as oportunidades pode dispersar recursos. A prioridade estratégica precisa conectar identidade, diagnóstico e viabilidade.
 
-Use sua identidade, visão e matriz FOFA para avaliar cada oportunidade. Na confeitaria do exemplo, vender salgados, oferecer refeições e produzir bolos personalizados são alternativas distintas. Qual atende melhor ao público, à capacidade e ao resultado financeiro desejado? Teste em pequena escala quando houver incerteza.
+Na confeitaria, bolos personalizados para festas são uma hipótese alinhada à visão; refeições e salgados não são necessariamente prioridades.
 
 Exercício prático:
-1. Liste três oportunidades ligadas ao diagnóstico da aula anterior.
-2. Compare alinhamento, capacidade e viabilidade financeira.
-3. Selecione uma para testar nos próximos 90 dias.
+1. Compare as oportunidades da FOFA quanto à identidade, demanda observada, capacidade e projeção de caixa.
+2. Escolha uma oportunidade para testar em 90 dias e registre por que as demais ficarão para depois.
+3. Identifique a fraqueza que precisa corrigir e um teste de baixo custo para reduzir a incerteza.
 
-Registre sua oportunidade prioritária. Estratégia significa proteger recursos para aquilo que realmente importa.
+Registre sua prioridade no plano. Na próxima aula, ela se transformará em objetivo e meta.
 
 #MEI #Estrategia #TomadaDeDecisao #Prioridades #PlanejamentoEstrategico
 
@@ -718,21 +714,19 @@ Registre sua oportunidade prioritária. Estratégia significa proteger recursos 
 
 **Roteiro narrado**
 
-Você deseja que sua empresa cresça. Mas como saberá se realmente está crescendo?
+Você deseja crescer, mas como saberá se realmente avançou?
 
-Existe uma diferença entre ter um objetivo e estabelecer uma meta.
+Na aula anterior, nossa confeitaria escolheu priorizar bolos personalizados para festas.
 
-Imagine que nossa confeitaria tenha como objetivo ampliar sua presença no mercado de festas.
+Seu objetivo é fortalecer sua presença nesse mercado. Hoje, vende cinquenta bolos por mês. Uma meta possível é alcançar sessenta vendas mensais em noventa dias: um aumento de vinte por cento.
 
-Atualmente, ela vende cinquenta bolos por mês. Uma possível meta seria alcançar sessenta vendas mensais dentro de noventa dias, desde que exista demanda e capacidade de produção.
+Mas antes de assumir esse compromisso, confirme se há demanda, capacidade de produção e recursos financeiros suficientes, sem comprometer a qualidade.
 
-Isso representa um crescimento de vinte por cento.
+Retome sua visão de futuro e a prioridade escolhida. Defina um objetivo, registre o resultado atual, o resultado desejado e o prazo.
 
-Agora temos um resultado que pode ser medido e um prazo para alcançá-lo.
+Se a meta não for viável, ajuste-a.
 
-Escolha um objetivo para sua empresa e registre três informações: o resultado atual, o resultado desejado e o prazo.
-
-Uma meta bem definida ajuda a transformar sua visão de futuro em um compromisso concreto.
+Agora temos uma direção e um resultado mensurável. Na próxima aula, vamos definir como alcançá-lo.
 
 **Direção visual:** Gráfico proporcional: 50 bolos vendidos/mês → meta de 60/mês em 90 dias (+20%); cenário hipotético, sem garantia; diferenciar objetivo e meta.
 
@@ -742,16 +736,16 @@ Vídeo 14/20 - Minicurso gratuito de gestão estratégica para o MEI.
 
 Transforme seus sonhos em metas
 
-Querer vender mais é uma intenção, mas sem um resultado mensurável e um prazo não será possível avaliar o progresso. Um objetivo indica uma direção; a meta estabelece o resultado a alcançar.
+O objetivo indica a direção; a meta define um resultado mensurável e um prazo.
 
-Exemplo ilustrativo: a confeitaria pretende fortalecer sua presença no mercado de festas e considera passar de 50 para 60 bolos vendidos por mês em 90 dias. O crescimento pretendido é de 20%, desde que demanda, capacidade e saúde financeira sustentem a meta.
+Exemplo hipotético: fortalecer a presença da confeitaria no mercado de festas, passando de 50 para 60 bolos vendidos por mês ao final de 90 dias (+20%). Não é uma previsão nem garantia.
 
 Exercício prático:
-1. Escolha um objetivo estratégico conectado à visão e à prioridade escolhida.
-2. Registre situação atual, resultado desejado e prazo de 90 dias.
-3. Confirme se a meta é compatível com demanda e capacidade.
+1. Transforme a prioridade da aula 13 em um objetivo conectado à visão da aula 04.
+2. Registre valor atual, valor desejado, unidade e prazo de 90 dias.
+3. Confira demanda, capacidade, qualidade e projeção de caixa. Ajuste a meta se necessário.
 
-Registre a meta na sua folha de planejamento. Ela será a referência para o plano de ação e os indicadores das próximas aulas.
+Registre a meta no plano. Ela orientará as ações e os indicadores das próximas aulas.
 
 #MEI #MetasEmpresariais #PlanejamentoEstrategico #Resultados #GestaoEmpresarial
 
@@ -769,21 +763,19 @@ Registre a meta na sua folha de planejamento. Ela será a referência para o pla
 
 **Roteiro narrado**
 
-Você já estabeleceu uma meta e percebeu que ela ficou esquecida na rotina? Na aula anterior, definimos uma meta. Agora precisamos decidir como alcançá-la.
+Você definiu uma meta, mas sabe o que precisa fazer nesta semana?
 
-Uma ferramenta chamada 5W2H pode ajudar a transformar objetivos em ações.
+Nossa confeitaria quer passar de cinquenta para sessenta bolos vendidos por mês. Para organizar a execução, podemos utilizar o 5W2H.
 
-Ela é composta por sete perguntas: o que fazer, por que fazer, onde, quando, por quem, como e quanto custará.
+São sete perguntas: o que fazer, por quê, onde, quando, quem, como e quanto custa.
 
-Imagine que nossa confeitaria queira aumentar suas vendas de cinquenta para sessenta bolos por mês.
+Por exemplo: o empreendedor criará um catálogo de bolos personalizados no WhatsApp, até sexta-feira, usando fotos próprias, para divulgar sua oferta, com orçamento de até cinquenta reais.
 
-Uma ação seria criar um catálogo digital para divulgar seus bolos personalizados pelo WhatsApp, até sexta-feira, utilizando fotos próprias, com um orçamento definido.
+Outras ações podem ser testar a oferta com clientes e organizar a produção para atender novos pedidos.
 
-O próprio empreendedor seria responsável pela execução.
+Retome sua meta e detalhe três ações com as sete perguntas, respeitando seu caixa e sua capacidade.
 
-Retome sua meta e registre três ações, respondendo às sete perguntas para cada uma.
-
-Um planejamento só começa a gerar valor quando se transforma em ação.
+Defina o primeiro prazo. Na próxima aula, vamos acompanhar os resultados.
 
 **Direção visual:** Revelar sete perguntas 5W2H e exemplo do catálogo digital: divulgar bolos personalizados via WhatsApp até sexta-feira, fotos próprias, orçamento definido e responsável empreendedor. Conectar meta 50 → 60 vendas/mês.
 
@@ -793,16 +785,16 @@ Vídeo 15/20 - Minicurso gratuito de gestão estratégica para o MEI.
 
 Como tirar seu planejamento do papel?
 
-Metas esquecidas na rotina são um sinal de que falta organização da execução. O 5W2H transforma objetivos em ações, especificando o que fazer, por quê, onde, quando, por quem, como e quanto custará.
+O 5W2H transforma a meta da aula 14 em ações executáveis.
 
-Na confeitaria fictícia, uma ação para avançar de 50 a 60 vendas mensais é criar um catálogo de bolos personalizados pelo WhatsApp até sexta-feira, com fotos próprias, responsável definido e orçamento compatível. Não basta definir a meta; é preciso organizar o caminho.
+Exemplo ilustrativo: criar um catálogo de bolos personalizados (o quê), divulgar a oferta (por quê), no WhatsApp (onde), até sexta-feira (quando), pelo empreendedor (quem), usando fotos próprias (como), com orçamento hipotético de até R$ 50 (quanto).
 
 Exercício prático:
-1. Retome a meta da aula 14.
-2. Defina três ações, preenchendo as sete perguntas do 5W2H para cada uma.
-3. Estabeleça o primeiro prazo e revise a execução semanalmente.
+1. Defina três ações ligadas à meta: testar a oferta, divulgar o catálogo e organizar a produção são exemplos.
+2. Responda às sete perguntas para cada ação, considerando a projeção de caixa e a fraqueza identificada na FOFA.
+3. Defina prazos e reserve um momento semanal para revisar a execução.
 
-Leve as três ações para seu plano de 90 dias. Planejamento ganha valor quando se transforma em execução.
+Registre as ações no plano. A próxima aula ensinará como avaliar se estão funcionando.
 
 #MEI #5W2H #PlanoDeAcao #PlanejamentoEstrategico #GestaoEmpresarial
 
@@ -820,23 +812,19 @@ Leve as três ações para seu plano de 90 dias. Planejamento ganha valor quando
 
 **Roteiro narrado**
 
-Você consegue dizer se sua empresa está evoluindo ou apenas tem essa impressão?
+Você consegue dizer se suas ações estão funcionando ou apenas tem essa impressão?
 
-Os indicadores de desempenho ajudam a responder essa pergunta.
+Nossa confeitaria estabeleceu a meta de vender sessenta bolos por mês. Imagine que, no último mês do prazo, tenha vendido quarenta e oito.
 
-Nossa confeitaria estabeleceu uma meta de vender sessenta bolos por mês. No último mês do prazo definido, vendeu quarenta e oito.
+Ela alcançou oitenta por cento da meta. Mas o número sozinho não explica o resultado.
 
-Isso significa que alcançou oitenta por cento da meta.
+Precisamos investigar: faltou demanda? A divulgação funcionou? A produção conseguiu atender os pedidos?
 
-Agora, em vez de simplesmente cobrar mais resultados, precisamos entender o que aconteceu.
+Além das vendas, acompanhe a margem de lucro e a proporção de entregas no prazo. Assim, você evita crescer sacrificando resultado financeiro ou qualidade.
 
-Faltaram clientes? Houve problemas na divulgação? A capacidade de produção foi insuficiente?
+Escolha três indicadores ligados à sua meta. Registre os resultados e reserve um momento semanal para revisar as ações.
 
-Escolha indicadores relacionados aos seus objetivos, como faturamento, lucro, vendas ou satisfação dos clientes.
-
-Reserve alguns minutos por semana para acompanhar seus resultados e ajustar suas ações.
-
-Planejamento estratégico não é um documento estático. É um processo contínuo de aprendizagem e melhoria.
+Na próxima aula, vamos investigar os gargalos que podem limitar seu crescimento.
 
 **Direção visual:** Comparar 48 vendas no último mês do prazo com a meta de 60 vendas/mês: 80%, diferença de 12; exemplo fictício, gráfico proporcional. Medir → analisar → corrigir.
 
@@ -846,16 +834,14 @@ Vídeo 16/20 - Minicurso gratuito de gestão estratégica para o MEI.
 
 Sua estratégia está funcionando?
 
-Quando o empreendedor não mede os resultados, pode continuar realizando ações que não funcionam ou descartar iniciativas promissoras cedo demais. Os indicadores mostram a diferença entre o que se planejou e o que aconteceu.
-
-No exemplo ilustrativo, a meta é vender 60 bolos por mês; no último mês do prazo, foram 48, ou 80% da meta. Faltaram 12 vendas. Investigue as possíveis causas: demanda, divulgação, capacidade ou qualidade, e decida o que ajustar.
+Indicadores ajudam a avaliar resultados e decidir correções. No exemplo hipotético, 48 bolos vendidos no último mês do prazo representam 80% da meta mensal de 60; faltaram 12 vendas.
 
 Exercício prático:
-1. Escolha três indicadores ligados aos objetivos.
-2. Registre valores e metas no mesmo período e unidade.
-3. Reserve alguns minutos toda semana para investigar desvios e decidir uma ação corretiva.
+1. Escolha três indicadores ligados à meta. Exemplo: vendas mensais, margem de lucro e percentual de entregas no prazo.
+2. Defina valor inicial, meta, fonte de informação e frequência. Compare períodos e unidades equivalentes; acompanhe semanalmente o acumulado sem confundi-lo com a meta mensal.
+3. Investigue desvios e ajuste as ações do 5W2H.
 
-Registre indicadores, frequência de revisão e ações corretivas. Medir para aprender e decidir melhor é parte da estratégia.
+Registre os indicadores e a revisão semanal no plano. A próxima aula aprofundará a capacidade operacional.
 
 #MEI #IndicadoresDeDesempenho #Metas #Resultados #PlanejamentoEstrategico
 
@@ -875,21 +861,19 @@ Registre indicadores, frequência de revisão e ações corretivas. Medir para a
 
 **Roteiro narrado**
 
-Imagine que amanhã sua quantidade de clientes dobre. Você conseguiria atender todos eles mantendo a qualidade?
+Se seus pedidos aumentassem amanhã, você conseguiria manter a qualidade e cumprir os prazos?
 
-Existe uma diferença entre crescer e escalar um negócio.
+Na nossa confeitaria, a capacidade limitada apareceu como fraqueza na matriz FOFA. Agora vamos investigar esse gargalo.
 
-Crescer significa ampliar os resultados. Escalar significa ampliar esses resultados sem que os recursos e os custos tenham necessariamente que aumentar na mesma proporção.
+Crescer é ampliar resultados. Escalar é ampliá-los sem aumentar recursos e custos na mesma proporção.
 
-Nossa confeitaria pode padronizar receitas, organizar encomendas, controlar ingredientes e melhorar seu processo de produção.
+Mapeie as etapas: receber pedidos, comprar ingredientes, produzir e entregar. Descubra onde acontecem atrasos ou desperdícios.
 
-Dessa maneira, poderá identificar desperdícios e aproveitar melhor sua capacidade.
+Padronizar receitas e organizar encomendas pode liberar capacidade sem comprometer a qualidade.
 
-Faça um exercício: descreva todas as etapas do seu principal serviço e identifique quais atividades podem ser simplificadas, padronizadas ou automatizadas.
+Escolha um gargalo, teste uma melhoria e compare tempo, custo e qualidade antes e depois.
 
-Antes de buscar mais clientes, prepare sua empresa para atendê-los.
-
-Uma empresa organizada tem melhores condições de sustentar seu crescimento.
+Revise seu plano de ação e, se necessário, ajuste a meta. Crescimento sustentável depende de uma operação preparada.
 
 **Direção visual:** Comparação de operação desorganizada e estruturada; etapas da confeitaria, receitas, pedidos, insumos e prazos; capacidade e gargalos.
 
@@ -899,16 +883,14 @@ Vídeo 17/20 - Minicurso gratuito de gestão estratégica para o MEI.
 
 Sua empresa está preparada para crescer?
 
-Mais clientes podem significar mais atrasos, desperdícios e queda na qualidade se a operação não estiver preparada. Crescimento é ampliar resultados; escala é ampliar sua capacidade de entregar valor sem que recursos e custos tenham de subir na mesma proporção.
-
-Na confeitaria fictícia, padronizar receitas, organizar encomendas, controlar ingredientes e prazos pode melhorar a capacidade e reduzir retrabalho. Antes de investir mais em divulgação, conheça a capacidade real e os gargalos da operação.
+A capacidade foi considerada nas aulas 13 e 14. Agora vamos aprofundar o diagnóstico operacional e revisar o plano com evidências.
 
 Exercício prático:
-1. Mapeie as etapas do principal serviço ou produto.
-2. Identifique o maior gargalo, desperdício ou retrabalho.
-3. Padronize uma etapa e compare tempo, capacidade e qualidade.
+1. Retome a fraqueza da FOFA e os indicadores da aula 16. Mapeie as etapas do principal produto ou serviço.
+2. Identifique um gargalo e teste uma melhoria, como padronizar receitas ou organizar pedidos.
+3. Compare tempo, custo, capacidade e qualidade antes e depois. Atualize uma ação do 5W2H e ajuste a meta se necessário.
 
-Inclua a melhoria operacional no plano de ação. Crescimento sustentável exige capacidade, qualidade e resultados saudáveis.
+Escalar não é simplesmente vender mais: é ampliar resultados sem elevar recursos e custos na mesma proporção. Preserve qualidade e saúde financeira.
 
 #MEI #Escalabilidade #CrescimentoEmpresarial #GestaoDeProcessos #Empreendedorismo
 
@@ -926,19 +908,21 @@ Inclua a melhoria operacional no plano de ação. Crescimento sustentável exige
 
 **Roteiro narrado**
 
-Você sabia que, segundo uma pesquisa do Sebrae referente a 2020, aproximadamente três em cada dez MEIs encerravam suas atividades em até cinco anos?
+Você sabia que uma pesquisa do Sebrae referente a 2020 apontou que vinte e nove por cento dos MEIs encerravam suas atividades em até cinco anos?
 
-O levantamento identificou uma taxa de mortalidade de vinte e nove por cento entre os MEIs, vinte e um vírgula seis por cento entre as microempresas e dezessete por cento entre as empresas de pequeno porte.
+Esse dado histórico não significa que mudar de porte garante sobrevivência.
 
-Esses números não significam que crescer garante sobrevivência.
+Mas nos convida a identificar vulnerabilidades antes que elas comprometam o negócio.
 
-Mas nos convidam a refletir sobre a preparação necessária para administrar um negócio.
+Na nossa confeitaria, a capacidade limitada e a falta de controle dos custos podem fragilizar a operação.
 
-Conhecer seu mercado, controlar suas finanças, acompanhar indicadores e identificar riscos são práticas importantes.
+Retome sua matriz FOFA, a projeção de caixa e os indicadores. Identifique a vulnerabilidade que exige mais atenção.
 
-Revise seu planejamento e pergunte: qual situação poderia comprometer a continuidade da minha empresa?
+Por exemplo, se o caixa estiver apertado, acompanhe os recebimentos e pagamentos e estabeleça um alerta para agir antes de faltar dinheiro.
 
-Empreender envolve riscos. Preparar-se para enfrentá-los é uma decisão estratégica.
+Registre uma medida preventiva no seu plano.
+
+Na próxima aula, vamos preparar alternativas para quando um imprevisto acontecer.
 
 **Direção visual:** Barras de mesma escala 0–100%: MEI 29%, microempresa 21,6%, pequeno porte 17%. Estudo histórico de 2020 e janela de cinco anos; sem inferência causal de porte ou planejamento.
 
@@ -951,16 +935,16 @@ Vídeo 18/20 - Minicurso gratuito de gestão estratégica para o MEI.
 
 Por que tantos MEIs encerram suas atividades?
 
-A pesquisa Sobrevivência de Empresas 2020, do Sebrae, apontou encerramentos em até cinco anos de 29% para MEIs, 21,6% para microempresas e 17% para empresas de pequeno porte. São dados históricos, não uma previsão individual nem prova de que mudar de porte ou adotar uma ferramenta garanta sobrevivência.
+A pesquisa Sobrevivência de Empresas 2020, do Sebrae, apontou encerramentos em até cinco anos de 29% para MEIs, 21,6% para microempresas e 17% para empresas de pequeno porte. São dados históricos, não uma previsão individual nem prova de causalidade.
 
-Para enfrentar as dificuldades, revise o diagnóstico, a situação financeira, a demanda, a execução do plano e os indicadores. Identificar vulnerabilidades cedo ajuda a escolher medidas preventivas.
+Uma vulnerabilidade é uma fragilidade do negócio, como capacidade limitada ou controle financeiro insuficiente.
 
 Exercício prático:
-1. Revise finanças, mercado, clientes e capacidade da empresa.
-2. Registre sua principal vulnerabilidade no planejamento.
-3. Escolha uma medida preventiva e um indicador de alerta.
+1. Revise a FOFA, a projeção de caixa, os indicadores e o gargalo operacional.
+2. Identifique a vulnerabilidade prioritária e uma medida preventiva.
+3. Defina um sinal de alerta observável, como projeção de saldo insuficiente para pagar compromissos.
 
-Registre a vulnerabilidade para construir seu plano de gestão de riscos na próxima aula. O propósito é preparar-se, não causar medo.
+Registre a prevenção no plano. Na próxima aula, vamos tratar eventos de risco e alternativas de continuidade.
 
 Fonte: Sebrae — Sobrevivência de Empresas 2020 (divulgada em 16/06/2021): https://agenciasebrae.com.br/economia-e-politica/tres-em-cada-10-mei-fecham-as-portas-em-ate-cinco-anos-de-atividade-no-brasil/
 
@@ -980,19 +964,19 @@ Fonte: Sebrae — Sobrevivência de Empresas 2020 (divulgada em 16/06/2021): htt
 
 **Roteiro narrado**
 
-Se uma crise impedisse sua empresa de funcionar amanhã, você teria um plano para continuar operando?
+Se um fornecedor falhasse amanhã, sua empresa conseguiria continuar atendendo?
 
-Segundo o IBGE, na primeira quinzena de junho de 2020, cerca de quinhentas e vinte e três mil empresas estavam com suas atividades interrompidas, temporária ou definitivamente, em razão da pandemia.
+Na primeira quinzena de junho de 2020, segundo o IBGE, cerca de quinhentas e vinte e três mil empresas estavam com atividades interrompidas por causa da pandemia.
 
-Desse grupo, noventa e nove vírgula dois por cento eram empresas com até quarenta e nove empregados.
+Na aula anterior, identificamos fragilidades internas. Agora vamos preparar respostas para possíveis imprevistos.
 
-Uma importante lição desse período é a necessidade de gerenciar riscos.
+Imagine que nossa confeitaria dependa de um único fornecedor. A falta de ingredientes é um risco.
 
-Identifique situações como perda de clientes, falta de fornecedores, problemas de saúde e dificuldades financeiras.
+Como prevenção, ela pode cadastrar um fornecedor alternativo. Se a falta acontecer, pode acionar esse fornecedor e renegociar prazos com os clientes.
 
-Para cada risco, estabeleça uma ação preventiva e uma alternativa de continuidade.
+Liste três riscos, avalie sua probabilidade e impacto e defina uma prevenção e uma alternativa de continuidade para cada um.
 
-Você não pode impedir todas as crises. Mas pode preparar sua empresa para reagir melhor quando elas acontecerem.
+Você não pode impedir todos os imprevistos, mas pode preparar sua empresa para reagir melhor.
 
 **Direção visual:** Comércios fechados (imagem ilustrativa); 522,7 mil empresas com atividades interrompidas temporária ou definitivamente em razão da pandemia na primeira quinzena de junho de 2020; 99,2% desse grupo tinham até 49 empregados. Não exclusivo de MEIs. Risco → prevenção → contingência.
 
@@ -1006,16 +990,16 @@ Vídeo 19/20 - Minicurso gratuito de gestão estratégica para o MEI.
 
 O que a pandemia ensinou aos empreendedores?
 
-Uma interrupção inesperada pode comprometer vendas, entregas e recebimentos. Segundo a Pesquisa Pulso Empresa do IBGE, na primeira quinzena de junho de 2020, 522,7 mil empresas estavam com atividades interrompidas temporária ou definitivamente por causa da pandemia. Desse grupo, 99,2% tinham até 49 empregados. O levantamento não se restringe a MEIs.
+Segundo a Pesquisa Pulso Empresa do IBGE, na primeira quinzena de junho de 2020, 522,7 mil empresas estavam com atividades interrompidas temporária ou definitivamente por causa da pandemia; 99,2% desse grupo tinham até 49 empregados. O levantamento não se restringe a MEIs.
 
-Gestão de riscos e continuidade ajudam a identificar situações que podem prejudicar o negócio, escolher medidas preventivas e preparar alternativas proporcionais aos recursos.
+A aula 18 tratou fragilidades internas. Agora, identifique eventos que podem comprometer a continuidade e prepare respostas.
 
 Exercício prático:
-1. Liste três riscos capazes de interromper sua atividade.
-2. Defina uma medida preventiva e uma alternativa de continuidade para cada risco.
-3. Avalie fornecedores, alternativas de atendimento e reserva conforme seu caixa.
+1. Liste três riscos, como falta de insumos, doença do empreendedor ou atraso de recebimentos. Classifique probabilidade e impacto como baixos, médios ou altos.
+2. Para cada risco, defina prevenção, sinal de acionamento e alternativa de continuidade compatível com seu caixa.
+3. Exemplo: falta de ingredientes; cadastrar fornecedor alternativo; acioná-lo se o pedido não puder ser atendido e renegociar prazos quando necessário.
 
-Inclua riscos, prevenção e contingência na sua folha de planejamento. Preparação ajuda a reagir melhor, mas não garante que crises sejam evitadas.
+Registre os riscos no plano. Na próxima aula, reuniremos todas as entregas.
 
 Fontes: IBGE — Pesquisa Pulso Empresa, divulgação de 16/07/2020: https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/28294-pesquisa-pulso-empresa-entre-as-empresas-que-estavam-fechadas-na-1-quinzena-de-junho-39-4-encerraram-atividades-por-causa-da-pandemia; IBGE — Apresentação dos resultados, página 9: https://agenciadenoticias.ibge.gov.br/media/com_mediaibge/arquivos/548281f191c80ecbbb69846b0d745eb5.pdf
 
@@ -1035,21 +1019,21 @@ Fontes: IBGE — Pesquisa Pulso Empresa, divulgação de 16/07/2020: https://age
 
 **Roteiro narrado**
 
-Você quer que sua empresa cresça, mas não sabe por onde começar? Ser MEI pode representar o início de uma grande trajetória empresarial.
+Você começou este minicurso refletindo sobre a identidade da sua empresa. Agora, vamos transformar tudo o que aprendemos em um plano.
 
-Em uma pesquisa divulgada pelo Sebrae e pela Fundação Getulio Vargas, em março de 2026, vinte e cinco por cento dos MEIs demonstraram interesse em mudar de porte. Outros vinte vírgula cinco por cento consideravam essa possibilidade.
+Nossa confeitaria quer ser referência em bolos para festas. Identificou sua qualidade e sua capacidade limitada, escolheu priorizar bolos personalizados e definiu uma meta: passar de cinquenta para sessenta vendas mensais em noventa dias.
 
-Ao longo deste minicurso, você aprendeu a construir sua identidade, diagnosticar problemas, definir metas, criar planos de ação, acompanhar indicadores e gerenciar riscos.
+Seu plano reúne três ações: testar a oferta, divulgar um catálogo e organizar a produção.
 
-Agora, reúna todos esses exercícios em seu planejamento estratégico para os próximos noventa dias.
+Ela acompanhará vendas, margem e entregas no prazo, além de preparar alternativas para falta de ingredientes.
 
-Reserve um momento semanal para acompanhar sua evolução.
+Faça o mesmo: reúna sua identidade, diagnóstico, prioridade, meta, ações, indicadores e riscos em uma página.
 
-Quando chegar o momento de mudar de porte, procure orientação contábil para planejar essa transição.
+Reserve um horário semanal para revisar o plano.
 
 Você não precisa ser uma grande empresa hoje. Precisa começar a construir hoje a empresa que deseja ter no futuro.
 
-**Direção visual:** 25% com interesse e 20,5% cogitando mudança de porte (categorias distintas, 45,5% juntos); fonte Sebrae/FGV, março/2026. Retrospectiva e consolidação do plano de 90 dias. Trajetória possível MEI → microempresa → pequeno porte → maior porte; não é obrigação nem garantia.
+**Direção visual:** Mostrar progressivamente os seis campos preenchidos do plano da confeitaria, incluindo referência ao caixa, meta 50 → 60, três ações, indicadores e risco. Encerrar com revisão semanal. Estatística Sebrae/FGV mantida na descrição, não na narração.
 
 **Fontes:**
 - [Sebrae/FGV — Sondagem Econômica do MEI (divulgada em 13/03/2026)](https://agenciasebrae.com.br/dados/crescer-e-desejo-dos-microempreendedores-individuais/)
@@ -1060,16 +1044,19 @@ Vídeo 20/20 - Minicurso gratuito de gestão estratégica para o MEI.
 
 Do MEI à empresa de sucesso
 
-Em pesquisa divulgada em março de 2026 pelo Sebrae e pela FGV, 25% dos MEIs tinham interesse em mudar de porte e outros 20,5% cogitavam essa possibilidade. Crescer é uma possibilidade, não uma obrigação.
+Você chegou à última aula. Agora reúna as entregas em um planejamento estratégico de uma página para os próximos 90 dias.
 
-Ao longo do minicurso, você construiu sua identidade, investigou mercado e finanças, elaborou diagnóstico, selecionou prioridades, definiu metas, ações e indicadores e identificou riscos. Agora é hora de reunir essas decisões em um plano estratégico de uma página para os próximos 90 dias.
+Exemplo ilustrativo da confeitaria:
+• Identidade: produtos artesanais de qualidade para celebrações familiares; visão de ser referência em bolos para festas.
+• Diagnóstico: qualidade, capacidade limitada, demanda por festas personalizadas e aumento do custo dos ingredientes; consultar projeção de caixa.
+• Prioridade e meta: bolos personalizados; de 50 para 60 vendas mensais em 90 dias, condicionadas à viabilidade.
+• Ações: testar oferta, divulgar catálogo e organizar produção; detalhar no 5W2H.
+• Indicadores: vendas, margem e entregas no prazo; revisão semanal.
+• Riscos: falta de ingredientes, entre outros; cadastrar fornecedor alternativo e acioná-lo quando necessário.
 
-Exercício prático:
-1. Reúna identidade, diagnóstico FOFA, prioridades, objetivos, metas, plano de ação, indicadores e riscos em uma página.
-2. Escolha as ações dos próximos 90 dias e reserve um horário semanal de revisão.
-3. Avalie sua capacidade de crescimento e, quando justificar mudança de porte, procure orientação contábil.
+Exercício prático: reproduza esses seis campos em uma folha, usando suas próprias respostas das aulas anteriores. Anexe os detalhes do 5W2H e dos riscos se necessário. Defina o primeiro prazo e revise semanalmente.
 
-O tamanho da empresa deve servir aos seus objetivos. O importante é construir um negócio organizado, saudável e preparado para evoluir. Você já tem as ferramentas para começar.
+Em pesquisa Sebrae/FGV divulgada em março de 2026, 25% dos MEIs tinham interesse em mudar de porte e 20,5% cogitavam essa possibilidade. Crescer não é obrigação nem garantia; procure orientação contábil quando a mudança de porte for pertinente.
 
 Fonte: Sebrae/FGV — Sondagem Econômica do MEI (divulgada em 13/03/2026): https://agenciasebrae.com.br/dados/crescer-e-desejo-dos-microempreendedores-individuais/
 
