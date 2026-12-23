@@ -12,6 +12,10 @@ on:
         description: "Só testar, sem publicar"
         type: boolean
         default: true
+      preparar:
+        description: "Pasta de carrossel para conferir na API, sem publicar"
+        type: string
+        default: ""
 
 permissions:
   contents: write
@@ -34,9 +38,12 @@ jobs:
       - name: Publicar posts devidos
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          PREPARAR: ${{ inputs.preparar }}
           IMG_BASE: https://raw.githubusercontent.com/${{ github.repository }}/${{ github.ref_name }}
         run: |
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.teste }}" = "true" ]; then
+          if [ -n "$PREPARAR" ]; then
+            python publicar.py --preparar "$PREPARAR"
+          elif [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.teste }}" = "true" ]; then
             python publicar.py --dry-run
           else
             python publicar.py
