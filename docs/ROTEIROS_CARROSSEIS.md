@@ -15,7 +15,7 @@ Cada tema entrega uma ferramenta: algo que o MEI preenche, calcula ou decide na 
 | 03 | Passei de R$ 81 mil em 2026. Vou perder o MEI? | Finanças e riscos | Faixa em que está e pontos de atenção para 2027 | Em validação |
 | 04 | Quanto vale a sua hora de trabalho? | Finanças | Cálculo do valor da hora | Proposto |
 | 05 | Faturamento não é lucro: para onde foi o dinheiro? | Finanças | Conta do lucro do mês | Agendado |
-| 06 | Quanto você precisa vender por dia para pagar as contas? | Vendas | Meta diária mínima | Proposto |
+| 06 | Quanto você precisa vender por dia para pagar as contas? | Vendas | Meta diária mínima | Em validação |
 | 07 | Como reajustar o preço sem perder o cliente | Finanças e clientes | Passo a passo e mensagem de aviso | Proposto |
 | 08 | O cliente pediu orçamento e sumiu | Vendas | 3 mensagens prontas de retorno | Agendado |
 | 09 | Como cobrar um cliente atrasado sem perder a amizade | Finanças e clientes | Mensagens de cobrança por etapa | Agendado |
@@ -38,7 +38,7 @@ Propostos em 23/12/2026, sem roteiro nem arte. A crença da 10Passos é que o em
 | 21 | Dá para tirar folga sendo dono do negócio? | Propósito: transformar vidas | Semana planejada com um dia de descanso e aviso aos clientes | Agendado |
 | 22 | 5 números que todo empresário precisa saber | Crença: clareza | Ficha com vendas, custos, lucro, contas a pagar e reserva | Agendado |
 | 23 | Antes de dizer sim, faça estas 4 perguntas | Princípio: autonomia | Roteiro de decisão para desconto, compra e encomenda grande | Proposto |
-| 24 | Vale a pena pegar esse empréstimo? | Missão: autonomia | Conta da parcela contra o que sobra no mês | Proposto |
+| 24 | Vale a pena pegar esse empréstimo? | Missão: autonomia | Conta da parcela contra o que sobra no mês | Em validação |
 | 25 | Seu negócio só funciona na sua cabeça? | Missão: produtividade | Passo a passo de uma tarefa, para outra pessoa conseguir fazer | Proposto |
 | 26 | Vender mais pode quebrar o seu negócio? | Missão: crescimento sustentável | Teste de dinheiro, tempo e capacidade antes de crescer | Proposto |
 | 27 | E se o seu maior cliente sumir amanhã? | Crença: lidar com riscos | Conta de quanto da venda depende de um só cliente ou aplicativo | Agendado |
@@ -52,10 +52,10 @@ Propostos em 23/12/2026, a pedido de Marcelo Sampaio, sem roteiro nem arte. Segu
 | Nº | Tema | Etapa | O que o MEI leva | Situação |
 |---|---|---|---|---|
 | 30 | Planejamento estratégico não é coisa de empresa grande | Começar | Plano de uma página: onde estou, aonde quero ir e o que faço primeiro | Agendado |
-| 31 | Forças, fraquezas, oportunidades e ameaças do seu negócio | Diagnóstico | Análise SWOT com 4 perguntas simples | Proposto |
+| 31 | Forças, fraquezas, oportunidades e ameaças do seu negócio | Diagnóstico | Análise SWOT com 4 perguntas simples | Em validação |
 | 32 | "Quero vender mais" não é meta | Metas | Modelo de meta com número, prazo e motivo | Agendado |
 | 33 | Sua meta do ano cabe nesta semana? | Metas | Conta que divide a meta do ano em mês, semana e dia | Proposto |
-| 34 | Você tem 10 prioridades? Então não tem nenhuma | Prioridades | Filtro para escolher 3 prioridades para 90 dias | Proposto |
+| 34 | Você tem 10 prioridades? Então não tem nenhuma | Prioridades | Filtro para escolher 3 prioridades para 90 dias | Em validação |
 | 35 | Disciplina não é força de vontade, é rotina | Execução | Rotina com dia, hora e tarefa pequena, para marcar o que cumpriu | Agendado |
 | 36 | Por que o plano de janeiro morre em fevereiro? | Execução | Lista de causas comuns e o ajuste para cada uma | Proposto |
 | 37 | Não bateu a meta? Faça isto antes de desistir | Revisão | 4 perguntas para corrigir o plano ou a meta | Proposto |
@@ -67,10 +67,10 @@ Propostos em 23/12/2026 para atender à [grade semanal](CALENDARIO_CARROSSEIS.md
 | Nº | Tema | Assunto | O que o MEI leva | Situação |
 |---|---|---|---|---|
 | 38 | A família ajuda no negócio? Combine estas 4 coisas | Família | Acordo de tarefas, horários, pagamento e decisões | Agendado |
-| 39 | O mês foi difícil. Como falar de dinheiro em casa? | Família | Roteiro de conversa com três números e um combinado | Proposto |
+| 39 | O mês foi difícil. Como falar de dinheiro em casa? | Família | Roteiro de conversa com três números e um combinado | Em validação |
 | 40 | Hábitos Atômicos, de James Clear: a meta aponta, a rotina leva | Livro | Uma rotina pequena ligada à meta | Agendado |
 | 41 | Essencialismo, de Greg McKeown: o que você precisa parar de fazer | Livro | Lista do que cortar esta semana | Agendado |
-| 42 | O Homem Mais Rico da Babilônia, de George S. Clason: guarde antes de gastar | Livro | Regra simples para começar a reserva do negócio | Proposto |
+| 42 | O Homem Mais Rico da Babilônia, de George S. Clason: guarde antes de gastar | Livro | Regra simples para começar a reserva do negócio | Em validação |
 | 43 | Os 7 Hábitos, de Stephen R. Covey: comece pelo fim | Livro | Descrição de como o negócio deve estar em dezembro | Agendado |
 | 44 | 5 tarefas em que a IA pode ajudar o empresário hoje | IA | Cinco pedidos prontos para copiar | Agendado |
 | 45 | Como pedir para a IA e receber uma resposta melhor | IA | Modelo de pedido para preencher | Agendado |
@@ -90,7 +90,7 @@ Propostos em 23/12/2026 para cobrir o período até 05/02/2027 sem repetir tema.
 | 52 | Como Fazer Amigos e Influenciar Pessoas: o cliente quer ser ouvido | Livro, de Dale Carnegie | 3 perguntas para ouvir melhor o cliente | Proposto |
 | 53 | Faltou luz, internet ou fornecedor. E agora? | Continuidade | Alternativa para cada falta que pode parar o negócio | Proposto |
 | 54 | O cliente comprou no Natal. Como fazer ele voltar em janeiro? | Vendas | Mensagem pronta e prazo para o retorno | Agendado |
-| 55 | Curiosidade: por que a IA responde diferente a cada vez? | IA | Como pedir de novo e comparar respostas | Proposto |
+| 55 | Curiosidade: por que a IA responde diferente a cada vez? | IA | Como pedir de novo e comparar respostas | Em validação |
 | 56 | O que a IA não faz pelo empresário | IA | Divisão entre o que delegar e o que decidir | Proposto |
 
 **Em reserva:** 10, O que não pode faltar em um orçamento (parecido com o 08), e 13, Perdão de dívidas do MEI (mais notícia do que gestão).
@@ -912,3 +912,207 @@ Os temas 01, 02 e 03 têm prazo: perdem força depois de janeiro de 2027.
 > Qual vai ser o seu dia de folga?
 >
 > #EmpresaEFamilia #QualidadeDeVida #Planejamento #Empreendedorismo #PequenosNegocios
+
+## 34 · Você tem 10 prioridades? Então não tem nenhuma
+
+**Situação:** arte em validação · **Slides:** 7 · **Data:** 19/01/2027, 17h no Acre
+
+1. Você tem 10 prioridades? · ENTÃO NÃO TEM NENHUMA · Use este filtro e escolha 3 para os próximos 90 dias.
+2. Tudo é urgente, nada termina · Dez assuntos dividem o mesmo dia, o mesmo dinheiro e a mesma pessoa: você. · Prioridade é o que você faz antes do resto. Para existir, outra coisa precisa esperar.
+3. 1. Tire tudo da cabeça · Escreva o que você quer resolver no negócio. Depois, junte o que é parecido. · Vender mais e divulgar · Organizar o dinheiro · Entregar melhor · Cumprir obrigações e prazos · Só de escrever, a lista já diminui.
+4. 2. Passe cada item pelo filtro · Traz dinheiro ou evita perda? · Resolve um problema que se repete? · Depende de mim para andar? · Cabe em 90 dias? · Dê 1 ponto para cada sim. Conta ou obrigação com prazo entra na frente.
+5. Veja um exemplo · Trocar a logomarca: 1 PONTO · Abrir perfil em outra rede: 2 PONTOS · Calcular o preço certo: 4 PONTOS · A de maior nota vai primeiro. As outras ficam anotadas, com data para rever. · Pontos de exemplo.
+6. Suas 3 prioridades até abril · ______ até ______ · ______ até ______ · ______ até ______ · Reserve um horário por semana para cada uma. Ideia nova só entra quando uma delas terminar.
+7. Qual é a sua prioridade número 1? · Escreva nos comentários e salve este post para rever a lista daqui a 90 dias. · Siga @10passoscom para aprender gestão de um jeito simples.
+
+**Descrição:**
+
+> Quando tudo é prioridade, o dia acaba e nada importante termina. Escolher também é decidir o que vai esperar.
+>
+> Faça assim:
+> 1. Escreva tudo o que você quer resolver no negócio.
+> 2. Para cada item, responda: traz dinheiro ou evita perda? Resolve um problema que se repete? Depende de mim? Cabe em 90 dias?
+> 3. Dê 1 ponto para cada sim.
+> 4. Fique com os 3 de maior nota e marque uma data para cada um.
+>
+> Contas e obrigações com prazo entram na frente. As outras ideias ficam em uma lista, com data para rever.
+>
+> Qual é a sua prioridade número 1 até abril?
+>
+> #Prioridades #Planejamento #Organizacao #Empreendedorismo #PequenosNegocios
+
+## 42 · O Homem Mais Rico da Babilônia: guarde antes de gastar
+
+**Situação:** arte em validação · **Slides:** 7 · **Data:** 20/01/2027, 17h no Acre
+
+1. Empresário, antes de gastar, · GUARDE · Uma lição do livro O Homem Mais Rico da Babilônia, de George S. Clason
+2. A lição do livro · Uma parte de tudo o que você ganha deve ficar com você. · Clason sugere guardar pelo menos um décimo, antes de gastar com o resto. · Quem espera sobrar no fim do mês costuma descobrir que não sobrou.
+3. Venda não é o seu ganho · No negócio, 10% das vendas pode ser demais. Veja: · Vendas do mês: R$ 5.800 · 10% das vendas: R$ 580 · O que sobra de verdade: R$ 500 · Exemplo da Marmitaria Sabor Caseiro, empresa fictícia.
+4. Dois potes, duas reservas · Reserva da sua casa: Uma parte da sua retirada. Pelo livro, 10%. De R$ 1.600, seriam R$ 160 · Reserva do negócio: Uma parte do que sobra depois de pagar tudo, inclusive a sua retirada · Misturar os dois potes esvazia os dois.
+5. Para que serve a do negócio · Mês de venda fraca · Equipamento que quebrou · Cliente que atrasou · Compra com bom desconto · Uma primeira meta possível: um mês das contas fixas guardado.
+6. Comece nesta semana · Escolha um valor que caiba: R$ ______ · Escolha o dia: toda ______ · Guarde em um lugar separado · Anote quando usar e reponha depois · Valor pequeno que se repete vale mais do que um valor grande que nunca sai.
+7. Seu negócio já tem uma reserva? · Conte nos comentários e salve este post para guardar o primeiro valor nesta semana. · Siga @10passoscom para aprender gestão de um jeito simples.
+
+**Descrição:**
+
+> Em O Homem Mais Rico da Babilônia, George S. Clason ensina a guardar pelo menos um décimo do que você ganha, antes de gastar.
+>
+> Para o empresário, existe um cuidado: venda não é ganho. Antes de falar em 10%, separe os gastos do negócio e a sua retirada.
+>
+> Como aplicar:
+> 1. Em casa, guarde uma parte da sua retirada.
+> 2. No negócio, guarde uma parte do que sobra depois de pagar tudo.
+> 3. Deixe as duas reservas em lugares separados.
+> 4. Escolha um dia fixo e um valor que caiba.
+> 5. Usou? Anote e reponha.
+>
+> Uma primeira meta possível é juntar um mês das contas fixas do negócio.
+>
+> Seu negócio já tem uma reserva?
+>
+> #ReservaFinanceira #EducacaoFinanceira #Livros #Empreendedorismo #PequenosNegocios
+
+## 31 · Conheça o seu negócio em 4 perguntas (análise SWOT)
+
+**Situação:** arte em validação · **Slides:** 7 · **Data:** 21/01/2027, 17h no Acre
+
+1. Conheça o seu negócio em · 4 PERGUNTAS · Forças, fraquezas, oportunidades e ameaças: a análise SWOT de um jeito simples.
+2. Antes de planejar, olhe em volta · Dentro do negócio: Forças e fraquezas: você pode mudar · Fora do negócio: Oportunidades e ameaças: você pode se preparar · Pegue uma folha e divida em 4 partes.
+3. Dentro: forças e fraquezas · 1. O que faço melhor?: Pergunte aos clientes o que eles elogiam · 2. O que me atrapalha?: Olhe para as reclamações, os atrasos e os gastos · Seja sincero. Esta folha é só sua.
+4. Fora: oportunidades e ameaças · 3. O que pode me ajudar?: Uma obra no bairro, uma data, um parceiro · 4. O que pode me prejudicar?: Um concorrente novo, material mais caro, menos movimento · Escreva fatos que você já percebeu.
+5. Veja um exemplo · Força: Comida elogiada · Fraqueza: Só uma pessoa cozinha · Oportunidade: Empresa nova na mesma rua · Ameaça: Preço da carne subindo · Marmitaria Sabor Caseiro, empresa fictícia.
+6. Agora, transforme em ação · Qual força aproveita qual oportunidade? · Qual fraqueza preciso resolver primeiro? · O que faço se a ameaça acontecer? · No exemplo: oferecer marmita semanal para a empresa nova, com um limite por dia.
+7. Qual é a maior força do seu negócio? · Escreva nos comentários. Salve este post e preencha a sua folha ainda hoje. · Siga @10passoscom para aprender gestão de um jeito simples.
+
+**Descrição:**
+
+> A análise SWOT é uma forma simples de olhar o negócio antes de planejar. São 4 perguntas em uma folha:
+>
+> 1. Forças: o que eu faço melhor?
+> 2. Fraquezas: o que me atrapalha?
+> 3. Oportunidades: o que está acontecendo fora e pode me ajudar?
+> 4. Ameaças: o que está acontecendo fora e pode me prejudicar?
+>
+> Depois, transforme as respostas em ação. Use uma força para aproveitar uma oportunidade, escolha a fraqueza que precisa ser resolvida primeiro e decida o que fazer se a ameaça acontecer.
+>
+> Refaça a folha a cada 3 meses. O mercado muda, e o seu negócio também.
+>
+> Qual é a maior força do seu negócio?
+>
+> #AnaliseSWOT #PlanejamentoEstrategico #Estrategia #Empreendedorismo #PequenosNegocios
+
+## 06 · Quanto você precisa vender por dia para pagar as contas?
+
+**Situação:** arte em validação · **Slides:** 7 · **Data:** 22/01/2027, 17h no Acre
+
+1. Para pagar as contas, · QUANTO POR DIA? · Descubra a venda mínima do seu negócio.
+2. Dia cheio não é dia pago · Vender muito dá a sensação de que está tudo bem. · Mas existe um número que mostra se o dia ajudou a pagar as contas. Ele se chama ponto de equilíbrio. · Abaixo dele, falta. Acima dele, começa o lucro.
+3. 1. Some o que é fixo · É o que você paga mesmo se vender pouco. · Contas do mês: R$ 1.100 · Sua retirada: R$ 1.600 · Total: R$ 2.700 · Seu trabalho entra na conta. Ele não é de graça.
+4. 2. Quanto fica de cada venda · Preço da marmita: R$ 20 · Gasto para fazer e entregar: R$ 9 · Fica para pagar as contas: R$ 11 · É com os R$ 11, e não com os R$ 20, que você paga o que é fixo.
+5. 3. Ache o número do dia · R$ 2.700 ÷ R$ 11: 246 POR MÊS · 246 ÷ 25 dias: 10 POR DIA · 10 x R$ 20: R$ 200 POR DIA · A partir daí, cada venda começa a dar lucro. · Marmitaria Sabor Caseiro, empresa fictícia. Valores arredondados.
+6. Faça a sua conta · Fixo do mês: R$ ______ · Fica de cada venda: R$ ______ · Divida o 1 pelo 2: ______ vendas · Divida pelos dias de trabalho: ______ · Vende coisas diferentes? Comece pela que mais sai e use uma média.
+7. Qual é o seu número do dia? · Faça a conta, escreva o número onde você possa ver e salve este post para refazer quando o preço mudar. · Siga @10passoscom para aprender gestão de um jeito simples.
+
+**Descrição:**
+
+> Você sabe quanto precisa vender por dia só para pagar as contas? Esse número é o ponto de equilíbrio do seu negócio.
+>
+> A conta:
+> 1. Some o que é fixo no mês, inclusive a sua retirada.
+> 2. Veja quanto fica de cada venda, depois do gasto para produzir e entregar.
+> 3. Divida o fixo pelo que fica de cada venda.
+> 4. Divida o resultado pelos dias de trabalho.
+>
+> No exemplo do carrossel: R$ 2.700 de fixo, dividido por R$ 11 que ficam de cada marmita, dá 246 marmitas por mês, cerca de 10 por dia.
+>
+> Refaça a conta sempre que mudar o preço, o material ou uma conta fixa.
+>
+> Qual é o seu número do dia?
+>
+> #PontoDeEquilibrio #Vendas #GestaoFinanceira #Empreendedorismo #PequenosNegocios
+
+## 24 · Vale a pena pegar esse empréstimo?
+
+**Situação:** arte em validação · **Slides:** 7 · **Data:** 23/01/2027, 17h no Acre
+
+1. Vale a pena pegar esse · EMPRÉS- TIMO? · Faça 3 contas antes de assinar.
+2. Primeiro: para que é o dinheiro? · Pode fazer sentido: Comprar algo que aumenta a venda ou reduz o gasto · Sinal de alerta: Cobrir todo mês a falta de caixa · Se falta dinheiro todo mês, o empréstimo adia o problema e aumenta a conta.
+3. 1. A parcela cabe no que sobra? · Sobra por mês: R$ 500 · Parcela: R$ 380 · Folga: R$ 120 · Agora teste um mês fraco. Se a sobra cair para R$ 300, a parcela já não cabe. · Valores de exemplo.
+4. 2. Quanto você paga no total? · Valor recebido: R$ 5.000 · 18 parcelas de R$ 380: R$ 6.840 · Custo do empréstimo: R$ 1.840 · Olhe o Custo Efetivo Total (CET). Ele reúne juros, tarifas, impostos e seguros. Use para comparar propostas.
+5. 3. O dinheiro se paga? · Você quer comprar um freezer com o empréstimo. · Quanto ele traz de lucro a mais por mês? · É maior do que a parcela de R$ 380? · Em quanto tempo começa a trazer? · Se não paga a parcela, quem paga é o resto do negócio.
+6. Antes de assinar · Pedi 3 propostas e comparei o CET · Li multa, seguro e garantia · Tentei negociar prazo com fornecedor · Não paguei nada adiantado · Pediram depósito para liberar o crédito? Desconfie: é um golpe comum.
+7. O empréstimo resolve ou só adia? · Envie este post para quem está pensando em pegar crédito e salve as 3 contas. · Siga @10passoscom para aprender gestão de um jeito simples.
+
+**Descrição:**
+
+> Empréstimo pode ajudar o negócio a crescer ou só empurrar um problema para a frente. A diferença aparece na conta, antes da assinatura.
+>
+> Confira:
+> 1. A parcela cabe no que sobra, até em um mês fraco?
+> 2. Quanto você vai pagar no total? Compare o Custo Efetivo Total (CET) de 3 propostas.
+> 3. O que você vai comprar traz lucro maior do que a parcela?
+>
+> Antes de decidir, tente negociar prazo com fornecedores e adiantar recebimentos. E nunca pague um depósito para liberar crédito: esse é um golpe comum.
+>
+> Este conteúdo é educativo. Leia o contrato com atenção e tire as dúvidas antes de assinar.
+>
+> Para que você usaria um empréstimo hoje?
+>
+> #Emprestimo #Credito #GestaoFinanceira #Empreendedorismo #PequenosNegocios
+
+## 55 · Por que a IA responde diferente a cada vez?
+
+**Situação:** arte em validação · **Slides:** 7 · **Data:** 24/01/2027, 17h no Acre
+
+1. Mesma pergunta, · OUTRA RESPOSTA · Por que a IA muda e como o empresário pode aproveitar isso.
+2. A curiosidade: ela escolhe palavras · A IA de texto escreve aos poucos. A cada passo, calcula quais palavras combinam melhor e escolhe uma. · Como há várias opções boas e um pouco de sorteio, o caminho pode mudar.
+3. O que mais muda a resposta · Uma palavra diferente no pedido · O que você já escreveu na conversa · A versão da ferramenta · As informações que você deu ou esqueceu · Pedido vago deixa mais espaço para ela adivinhar.
+4. Quando isso é bom · Para criar, variedade ajuda. · Copie e use: "Crie 5 frases diferentes para divulgar minha marmita semanal. Público: quem trabalha perto. Tom: simples. Até 15 palavras." · Escolha a melhor e ajuste com o seu jeito.
+5. Quando isso é um aviso · Em prazo, imposto ou lei, só uma resposta pode estar certa. · Pergunte duas vezes, em conversas novas. Se as respostas forem diferentes, pare e confira. · E se forem iguais? Confira também. As duas podem estar erradas.
+6. Para respostas mais parecidas · Dê os dados: preço, público e prazo · Diga o formato: lista, tabela, 3 linhas · Mostre um exemplo do que você gosta · Guarde o pedido que funcionou · Uma lista dos seus melhores pedidos economiza tempo toda semana.
+7. Já recebeu duas respostas diferentes? · Conte nos comentários o que você perguntou e salve este post para o próximo pedido. · Siga @10passoscom para aprender gestão de um jeito simples.
+
+**Descrição:**
+
+> Você fez a mesma pergunta duas vezes e a IA respondeu diferente? Isso é normal. Ela monta o texto escolhendo entre várias palavras possíveis, com um pouco de sorteio.
+>
+> Como aproveitar:
+> 1. Para criar, peça várias opções e escolha a melhor.
+> 2. Para preço, prazo, imposto ou lei, confira sempre em uma fonte oficial.
+> 3. Para respostas mais parecidas, dê dados, formato e um exemplo.
+> 4. Guarde os pedidos que funcionaram.
+>
+> Respostas diferentes sobre o mesmo fato são um aviso para conferir. Respostas iguais também podem estar erradas.
+>
+> O que você perguntou para a IA nesta semana?
+>
+> #InteligenciaArtificial #IAnosNegocios #Produtividade #Empreendedorismo #PequenosNegocios
+
+## 39 · O mês foi difícil. Como falar de dinheiro em casa?
+
+**Situação:** arte em validação · **Slides:** 7 · **Data:** 25/01/2027, 17h no Acre
+
+1. O mês foi difícil. · COMO FALAR EM CASA? · Uma conversa com 3 números e 1 combinado.
+2. Esconder pesa mais · Quem mora com você percebe a preocupação, mesmo sem saber o motivo. · Sem a verdade, a família mantém os gastos e imagina o pior. · Conversar não resolve a conta sozinho, mas permite decidir juntos.
+3. Prepare a conversa · Escolha uma hora calma, sem pressa · Leve os números anotados · Fale do problema, sem procurar culpado · Evite começar na hora de dormir ou no meio de uma discussão.
+4. Mostre 3 números · Quanto entra em casa: R$ 1.200 · Quanto a casa precisa: R$ 1.500 · Quanto falta: R$ 300 · Número claro troca o susto por um problema do tamanho certo. · Valores de exemplo.
+5. Como começar a falar · Uma sugestão: "Este mês o negócio vendeu menos. Vou conseguir trazer R$ 1.200, e faltam R$ 300 para as contas da casa. Quero decidir com você o que a gente ajusta." · Depois, escute. A outra pessoa pode ver uma saída que você não viu.
+6. Saiam com 1 combinado · O que vamos cortar ou adiar: ______ · Até quando: ______ · O que eu vou mudar no negócio: ______ · Dia de conversar de novo: ______ · Mês bom também merece conversa. Assim, dinheiro não vira só má notícia.
+7. Na sua casa, dinheiro é assunto? · Envie este post para quem divide as contas com você e marquem um dia para conversar. · Siga @10passoscom para aprender gestão de um jeito simples.
+
+**Descrição:**
+
+> Quando o mês do negócio é difícil, a casa também sente. Falar cedo, com números claros, ajuda a família a decidir junto.
+>
+> Um roteiro simples:
+> 1. Escolha uma hora calma.
+> 2. Mostre 3 números: quanto entra em casa, quanto a casa precisa e quanto falta.
+> 3. Fale do problema, sem procurar culpado.
+> 4. Escute as sugestões.
+> 5. Saiam com um combinado: o que muda, até quando e o dia de conversar de novo.
+>
+> Faça a conversa nos meses bons também. Assim, falar de dinheiro vira hábito e deixa de ser sinal de problema.
+>
+> Na sua casa, dinheiro é assunto?
+>
+> #EmpresaEFamilia #EducacaoFinanceira #Familia #Empreendedorismo #PequenosNegocios
