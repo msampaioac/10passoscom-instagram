@@ -45,6 +45,21 @@ Propostos em 23/12/2026, sem roteiro nem arte. A crença da 10Passos é que o em
 | 28 | Se você perder o celular hoje, o negócio continua? | Princípio: segurança e privacidade | Lista de cópias, senhas e cuidado com os dados dos clientes | Proposto |
 | 29 | Prometeram dinheiro fácil? Peça as provas | Princípio: responsabilidade com evidências | 5 perguntas antes de pagar por curso, mentoria ou sistema | Proposto |
 
+### Planejamento estratégico, metas e disciplina
+
+Propostos em 23/12/2026, a pedido de Marcelo Sampaio, sem roteiro nem arte. Seguem a ordem do método: saber onde está, decidir aonde ir, definir metas, executar e revisar.
+
+| Nº | Tema | Etapa | O que o MEI leva | Situação |
+|---|---|---|---|---|
+| 30 | Planejamento estratégico não é coisa de empresa grande | Começar | Plano de uma página: onde estou, aonde quero ir e o que faço primeiro | Proposto |
+| 31 | Forças, fraquezas, oportunidades e ameaças do seu negócio | Diagnóstico | Análise SWOT com 4 perguntas simples | Proposto |
+| 32 | "Quero vender mais" não é meta | Metas | Modelo de meta com número, prazo e motivo | Proposto |
+| 33 | Sua meta do ano cabe nesta semana? | Metas | Conta que divide a meta do ano em mês, semana e dia | Proposto |
+| 34 | Você tem 10 prioridades? Então não tem nenhuma | Prioridades | Filtro para escolher 3 prioridades para 90 dias | Proposto |
+| 35 | Disciplina não é força de vontade, é rotina | Execução | Rotina com dia, hora e tarefa pequena, para marcar o que cumpriu | Proposto |
+| 36 | Por que o plano de janeiro morre em fevereiro? | Execução | Lista de causas comuns e o ajuste para cada uma | Proposto |
+| 37 | Não bateu a meta? Faça isto antes de desistir | Revisão | 4 perguntas para corrigir o plano ou a meta | Proposto |
+
 **Em reserva:** 10, O que não pode faltar em um orçamento (parecido com o 08), e 13, Perdão de dívidas do MEI (mais notícia do que gestão).
 
 Os temas 01, 02 e 03 têm prazo: perdem força depois de janeiro de 2027.
