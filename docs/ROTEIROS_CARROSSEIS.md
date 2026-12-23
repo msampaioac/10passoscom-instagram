@@ -14,7 +14,7 @@ Cada tema entrega uma ferramenta: algo que o MEI preenche, calcula ou decide na 
 | 02 | 3 datas que o MEI não pode esquecer em 2027 | Organização | Rotina semanal e mensal de controle | Em validação |
 | 03 | Passei de R$ 81 mil em 2026. Vou perder o MEI? | Finanças e riscos | Faixa em que está e pontos de atenção para 2027 | Em validação |
 | 04 | Quanto vale a sua hora de trabalho? | Finanças | Cálculo do valor da hora | Proposto |
-| 05 | Faturamento não é lucro: para onde foi o dinheiro? | Finanças | Conta do lucro do mês | Em validação |
+| 05 | Faturamento não é lucro: para onde foi o dinheiro? | Finanças | Conta do lucro do mês | Agendado |
 | 06 | Quanto você precisa vender por dia para pagar as contas? | Vendas | Meta diária mínima | Proposto |
 | 07 | Como reajustar o preço sem perder o cliente | Finanças e clientes | Passo a passo e mensagem de aviso | Proposto |
 | 08 | O cliente pediu orçamento e sumiu | Vendas | 3 mensagens prontas de retorno | Proposto |
@@ -32,7 +32,7 @@ Propostos em 23/12/2026, sem roteiro nem arte. A crença da 10Passos é que o em
 
 | Nº | Tema | De onde vem | O que o MEI leva | Situação |
 |---|---|---|---|---|
-| 18 | Seu negócio sustenta a sua família ou a sua família sustenta o negócio? | Crença: famílias | Conta para separar o dinheiro e definir quanto retirar por mês | Em validação |
+| 18 | Seu negócio sustenta a sua família ou a sua família sustenta o negócio? | Crença: famílias | Conta para separar o dinheiro e definir quanto retirar por mês | Agendado |
 | 19 | O que você quer que o seu negócio mude na sua vida? | Propósito: transformar vidas | Uma frase com o seu motivo e uma meta ligada a ele | Proposto |
 | 20 | Quem do seu bairro cresce junto com você? | Crença: comunidades | Lista de fornecedores e parceiros locais para procurar | Proposto |
 | 21 | Dá para tirar folga sendo dono do negócio? | Propósito: transformar vidas | Semana planejada com um dia de descanso e aviso aos clientes | Proposto |
@@ -51,7 +51,7 @@ Propostos em 23/12/2026, a pedido de Marcelo Sampaio, sem roteiro nem arte. Segu
 
 | Nº | Tema | Etapa | O que o MEI leva | Situação |
 |---|---|---|---|---|
-| 30 | Planejamento estratégico não é coisa de empresa grande | Começar | Plano de uma página: onde estou, aonde quero ir e o que faço primeiro | Em validação |
+| 30 | Planejamento estratégico não é coisa de empresa grande | Começar | Plano de uma página: onde estou, aonde quero ir e o que faço primeiro | Agendado |
 | 31 | Forças, fraquezas, oportunidades e ameaças do seu negócio | Diagnóstico | Análise SWOT com 4 perguntas simples | Proposto |
 | 32 | "Quero vender mais" não é meta | Metas | Modelo de meta com número, prazo e motivo | Proposto |
 | 33 | Sua meta do ano cabe nesta semana? | Metas | Conta que divide a meta do ano em mês, semana e dia | Proposto |
@@ -72,7 +72,7 @@ Propostos em 23/12/2026 para atender à [grade semanal](CALENDARIO_CARROSSEIS.md
 | 41 | Essencialismo, de Greg McKeown: o que você precisa parar de fazer | Livro | Lista do que cortar esta semana | Proposto |
 | 42 | O Homem Mais Rico da Babilônia, de George S. Clason: guarde antes de gastar | Livro | Regra simples para começar a reserva do negócio | Proposto |
 | 43 | Os 7 Hábitos, de Stephen R. Covey: comece pelo fim | Livro | Descrição de como o negócio deve estar em dezembro | Proposto |
-| 44 | 5 tarefas em que a IA pode ajudar o empresário hoje | IA | Cinco pedidos prontos para copiar | Em validação |
+| 44 | 5 tarefas em que a IA pode ajudar o empresário hoje | IA | Cinco pedidos prontos para copiar | Agendado |
 | 45 | Como pedir para a IA e receber uma resposta melhor | IA | Modelo de pedido para preencher | Proposto |
 | 46 | O que você nunca deve colocar na IA | IA | Lista de dados que não se compartilha | Proposto |
 | 47 | A IA erra com confiança: 4 conferências antes de usar | IA | Lista de conferência da resposta | Proposto |
@@ -89,7 +89,7 @@ Propostos em 23/12/2026 para cobrir o período até 05/02/2027 sem repetir tema.
 | 51 | A Startup Enxuta: teste pequeno antes de gastar muito | Livro, de Eric Ries | Teste simples de uma ideia, com prazo e limite de gasto | Proposto |
 | 52 | Como Fazer Amigos e Influenciar Pessoas: o cliente quer ser ouvido | Livro, de Dale Carnegie | 3 perguntas para ouvir melhor o cliente | Proposto |
 | 53 | Faltou luz, internet ou fornecedor. E agora? | Continuidade | Alternativa para cada falta que pode parar o negócio | Proposto |
-| 54 | O cliente comprou no Natal. Como fazer ele voltar em janeiro? | Vendas | Mensagem pronta e prazo para o retorno | Em validação |
+| 54 | O cliente comprou no Natal. Como fazer ele voltar em janeiro? | Vendas | Mensagem pronta e prazo para o retorno | Agendado |
 | 55 | Curiosidade: por que a IA responde diferente a cada vez? | IA | Como pedir de novo e comparar respostas | Proposto |
 | 56 | O que a IA não faz pelo empresário | IA | Divisão entre o que delegar e o que decidir | Proposto |
 
@@ -246,7 +246,7 @@ Os temas 01, 02 e 03 têm prazo: perdem força depois de janeiro de 2027.
 
 ## 30 · Planejamento estratégico não é coisa de empresa grande
 
-**Situação:** arte em validação · **Slides:** 7 · **Data:** 24/12/2026, 17h no Acre
+**Situação:** aprovado em 23/12/2026 e agendado · **Slides:** 7 · **Data:** 24/12/2026, 17h no Acre
 
 1. Empresário, o planejamento de 2027 pode começar com · 1 PÁGINA · Planejamento estratégico não é coisa de empresa grande.
 2. Planejar é responder a 3 perguntas · Onde estou hoje? · Aonde quero chegar? · O que faço primeiro? · Sem essas respostas, o dia decide por você. Com elas, você escolhe onde colocar tempo e dinheiro.
@@ -274,7 +274,7 @@ Os temas 01, 02 e 03 têm prazo: perdem força depois de janeiro de 2027.
 
 ## 54 · O cliente comprou no Natal. Como fazer ele voltar em janeiro?
 
-**Situação:** arte em validação · **Slides:** 7 · **Data:** 25/12/2026, 17h no Acre
+**Situação:** aprovado em 23/12/2026 e agendado · **Slides:** 7 · **Data:** 25/12/2026, 17h no Acre
 
 1. O cliente comprou no Natal. · E AGORA? · Como trazer de volta em janeiro
 2. Quem comprou já conhece você · Ele já sabe onde você está, o que você vende e como você atende. · Se o movimento do seu negócio cai em janeiro, comece por quem já confiou em você, antes de sair atrás de gente nova.
@@ -302,7 +302,7 @@ Os temas 01, 02 e 03 têm prazo: perdem força depois de janeiro de 2027.
 
 ## 05 · Faturamento não é lucro: para onde foi o dinheiro?
 
-**Situação:** arte em validação · **Slides:** 7 · **Data:** 26/12/2026, 17h no Acre
+**Situação:** aprovado em 23/12/2026 e agendado · **Slides:** 7 · **Data:** 26/12/2026, 17h no Acre
 
 1. Você vendeu bem. · CADÊ O DINHEIRO? · Faturamento não é lucro. Veja a diferença na prática.
 2. Faturamento é o que entra. Lucro é o que fica · Do dinheiro que entra, saem: · O que você gastou para vender · As contas do negócio · O pagamento pelo seu trabalho · Só o que resta depois disso é lucro.
@@ -332,7 +332,7 @@ Os temas 01, 02 e 03 têm prazo: perdem força depois de janeiro de 2027.
 
 ## 44 · 5 tarefas em que a IA pode ajudar o empresário hoje
 
-**Situação:** arte em validação · **Slides:** 7 · **Data:** 27/12/2026, 17h no Acre
+**Situação:** aprovado em 23/12/2026 e agendado · **Slides:** 7 · **Data:** 27/12/2026, 17h no Acre
 
 1. Empresário, não comece tudo do zero · 5 TAREFAS · em que a IA pode ajudar hoje
 2. Para vender e atender · 1. Divulgar um produto: "Escreva 3 legendas curtas para divulgar [produto] para [público]." · 2. Responder um cliente: "Reescreva esta resposta com educação e clareza: [sua resposta]." · Copie, troque o que está entre colchetes e envie para a IA.
@@ -360,7 +360,7 @@ Os temas 01, 02 e 03 têm prazo: perdem força depois de janeiro de 2027.
 
 ## 18 · Seu negócio sustenta a sua família ou a sua família sustenta o negócio?
 
-**Situação:** arte em validação · **Slides:** 7 · **Data:** 28/12/2026, 17h no Acre
+**Situação:** aprovado em 23/12/2026 e agendado · **Slides:** 7 · **Data:** 28/12/2026, 17h no Acre
 
 1. Seu negócio e sua família: · QUEM SUSTENTA QUEM? · Quando o dinheiro se mistura, fica difícil responder.
 2. 3 sinais de que está tudo misturado · A compra da casa sai do caixa do negócio · O cartão da família paga o fornecedor · Você não sabe quanto retirou este mês · Marcou algum? Isso é comum e dá para arrumar.
