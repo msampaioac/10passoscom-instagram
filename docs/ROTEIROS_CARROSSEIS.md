@@ -68,7 +68,7 @@ Propostos em 23/12/2026 para atender à [grade semanal](CALENDARIO_CARROSSEIS.md
 |---|---|---|---|---|
 | 38 | A família ajuda no negócio? Combine estas 4 coisas | Família | Acordo de tarefas, horários, pagamento e decisões | Proposto |
 | 39 | O mês foi difícil. Como falar de dinheiro em casa? | Família | Roteiro de conversa com três números e um combinado | Proposto |
-| 40 | Hábitos Atômicos, de James Clear: a meta aponta, a rotina leva | Livro | Uma rotina pequena ligada à meta | Em validação |
+| 40 | Hábitos Atômicos, de James Clear: a meta aponta, a rotina leva | Livro | Uma rotina pequena ligada à meta | Agendado |
 | 41 | Essencialismo, de Greg McKeown: o que você precisa parar de fazer | Livro | Lista do que cortar esta semana | Proposto |
 | 42 | O Homem Mais Rico da Babilônia, de George S. Clason: guarde antes de gastar | Livro | Regra simples para começar a reserva do negócio | Proposto |
 | 43 | Os 7 Hábitos, de Stephen R. Covey: comece pelo fim | Livro | Descrição de como o negócio deve estar em dezembro | Proposto |
@@ -214,7 +214,7 @@ Os temas 01, 02 e 03 têm prazo: perdem força depois de janeiro de 2027.
 
 ## 40 · Hábitos Atômicos: sua meta para 2027 precisa de rotina
 
-**Situação:** arte em validação · **Slides:** 7 · **Data:** 23/12/2026, 17h no Acre
+**Situação:** aprovado em 23/12/2026 e agendado · **Slides:** 7 · **Data:** 23/12/2026, 17h no Acre
 
 1. **Capa:** Empresário, sua meta para 2027 precisa de rotina. Uma lição do livro Hábitos Atômicos, de James Clear.
 2. Vender mais é o que todo empresário quer. Quem consegue e quem não consegue costumam ter a mesma meta. Para James Clear, a diferença está no sistema: aquilo que você repete todos os dias. A meta aponta o caminho. A rotina faz você andar.
