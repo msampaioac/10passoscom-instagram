@@ -26,6 +26,25 @@ Cada tema entrega uma ferramenta: algo que o MEI preenche, calcula ou decide na 
 | 16 | Tire uma melhoria do papel em 4 semanas | Projetos | Mini plano com etapa, prazo e responsável | Proposto |
 | 17 | E se você precisar parar por uma semana? | Continuidade | Plano de emergência de uma página | Proposto |
 
+### Temas novos, a partir da crença, do propósito e da missão
+
+Propostos em 23/12/2026, sem roteiro nem arte. A crença da 10Passos é que o empreendedorismo transforma a vida de pessoas, famílias e comunidades. Os temas 01 a 17 tratam principalmente de dinheiro e controle; estes trazem também a vida de quem empreende.
+
+| Nº | Tema | De onde vem | O que o MEI leva | Situação |
+|---|---|---|---|---|
+| 18 | Seu negócio sustenta a sua família ou a sua família sustenta o negócio? | Crença: famílias | Conta para separar o dinheiro e definir quanto retirar por mês | Proposto |
+| 19 | O que você quer que o seu negócio mude na sua vida? | Propósito: transformar vidas | Uma frase com o seu motivo e uma meta ligada a ele | Proposto |
+| 20 | Quem do seu bairro cresce junto com você? | Crença: comunidades | Lista de fornecedores e parceiros locais para procurar | Proposto |
+| 21 | Dá para tirar folga sendo MEI? | Propósito: transformar vidas | Semana planejada com um dia de descanso e aviso aos clientes | Proposto |
+| 22 | 5 números que todo MEI precisa saber | Crença: clareza | Ficha com vendas, custos, lucro, contas a pagar e reserva | Proposto |
+| 23 | Antes de dizer sim, faça estas 4 perguntas | Princípio: autonomia | Roteiro de decisão para desconto, compra e encomenda grande | Proposto |
+| 24 | Vale a pena pegar esse empréstimo? | Missão: autonomia | Conta da parcela contra o que sobra no mês | Proposto |
+| 25 | Seu negócio só funciona na sua cabeça? | Missão: produtividade | Passo a passo de uma tarefa, para outra pessoa conseguir fazer | Proposto |
+| 26 | Vender mais pode quebrar o seu negócio? | Missão: crescimento sustentável | Teste de dinheiro, tempo e capacidade antes de crescer | Proposto |
+| 27 | E se o seu maior cliente sumir amanhã? | Crença: lidar com riscos | Conta de quanto da venda depende de um só cliente ou aplicativo | Proposto |
+| 28 | Se você perder o celular hoje, o negócio continua? | Princípio: segurança e privacidade | Lista de cópias, senhas e cuidado com os dados dos clientes | Proposto |
+| 29 | Prometeram dinheiro fácil? Peça as provas | Princípio: responsabilidade com evidências | 5 perguntas antes de pagar por curso, mentoria ou sistema | Proposto |
+
 **Em reserva:** 10, O que não pode faltar em um orçamento (parecido com o 08), e 13, Perdão de dívidas do MEI (mais notícia do que gestão).
 
 Os temas 01, 02 e 03 têm prazo: perdem força depois de janeiro de 2027.
