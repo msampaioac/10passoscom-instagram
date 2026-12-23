@@ -13,16 +13,16 @@ Cada tema entrega uma ferramenta: algo que o MEI preenche, calcula ou decide na 
 | 01 | O limite do MEI mudou. Quanto o seu negócio ainda pode crescer? | Planejamento | Conta do espaço para crescer e meta de vendas | Agendado |
 | 02 | 3 datas que o MEI não pode esquecer em 2027 | Organização | Rotina semanal e mensal de controle | Agendado |
 | 03 | Passei de R$ 81 mil em 2026. Vou perder o MEI? | Finanças e riscos | Faixa em que está e pontos de atenção para 2027 | Em validação |
-| 04 | Quanto vale a sua hora de trabalho? | Finanças | Cálculo do valor da hora | Proposto |
+| 04 | Quanto vale a sua hora de trabalho? | Finanças | Cálculo do valor da hora | Em validação |
 | 05 | Faturamento não é lucro: para onde foi o dinheiro? | Finanças | Conta do lucro do mês | Agendado |
 | 06 | Quanto você precisa vender por dia para pagar as contas? | Vendas | Meta diária mínima | Agendado |
-| 07 | Como reajustar o preço sem perder o cliente | Finanças e clientes | Passo a passo e mensagem de aviso | Proposto |
+| 07 | Como reajustar o preço sem perder o cliente | Finanças e clientes | Passo a passo e mensagem de aviso | Em validação |
 | 08 | O cliente pediu orçamento e sumiu | Vendas | 3 mensagens prontas de retorno | Agendado |
 | 09 | Como cobrar um cliente atrasado sem perder a amizade | Finanças e clientes | Mensagens de cobrança por etapa | Agendado |
 | 11 | Caderno, planilha ou sistema: qual serve para você hoje? | Processos | Teste rápido de escolha | Proposto |
 | 12 | Golpes contra o MEI: como reconhecer uma cobrança falsa | Riscos | Lista de conferência antes de pagar | Proposto |
 | 14 | Como está a saúde do seu negócio? | Diagnóstico | Autoavaliação com nota e 3 prioridades | Proposto |
-| 15 | Seu produto mais vendido é o que dá mais lucro? | Produtos e serviços | Comparação de lucro por produto | Proposto |
+| 15 | Seu produto mais vendido é o que dá mais lucro? | Produtos e serviços | Comparação de lucro por produto | Em validação |
 | 16 | Tire uma melhoria do papel em 4 semanas | Projetos | Mini plano com etapa, prazo e responsável | Agendado |
 | 17 | E se você precisar parar por uma semana? | Continuidade | Plano de emergência de uma página | Agendado |
 
@@ -39,11 +39,11 @@ Propostos em 23/12/2026, sem roteiro nem arte. A crença da 10Passos é que o em
 | 22 | 5 números que todo empresário precisa saber | Crença: clareza | Ficha com vendas, custos, lucro, contas a pagar e reserva | Agendado |
 | 23 | Antes de dizer sim, faça estas 4 perguntas | Princípio: autonomia | Roteiro de decisão para desconto, compra e encomenda grande | Proposto |
 | 24 | Vale a pena pegar esse empréstimo? | Missão: autonomia | Conta da parcela contra o que sobra no mês | Agendado |
-| 25 | Seu negócio só funciona na sua cabeça? | Missão: produtividade | Passo a passo de uma tarefa, para outra pessoa conseguir fazer | Proposto |
+| 25 | Seu negócio só funciona na sua cabeça? | Missão: produtividade | Passo a passo de uma tarefa, para outra pessoa conseguir fazer | Em validação |
 | 26 | Vender mais pode quebrar o seu negócio? | Missão: crescimento sustentável | Teste de dinheiro, tempo e capacidade antes de crescer | Proposto |
 | 27 | E se o seu maior cliente sumir amanhã? | Crença: lidar com riscos | Conta de quanto da venda depende de um só cliente ou aplicativo | Agendado |
-| 28 | Se você perder o celular hoje, o negócio continua? | Princípio: segurança e privacidade | Lista de cópias, senhas e cuidado com os dados dos clientes | Proposto |
-| 29 | Prometeram dinheiro fácil? Peça as provas | Princípio: responsabilidade com evidências | 5 perguntas antes de pagar por curso, mentoria ou sistema | Proposto |
+| 28 | Se você perder o celular hoje, o negócio continua? | Princípio: segurança e privacidade | Lista de cópias, senhas e cuidado com os dados dos clientes | Em validação |
+| 29 | Prometeram dinheiro fácil? Peça as provas | Princípio: responsabilidade com evidências | 5 perguntas antes de pagar por curso, mentoria ou sistema | Em validação |
 
 ### Planejamento estratégico, metas e disciplina
 
@@ -57,7 +57,7 @@ Propostos em 23/12/2026, a pedido de Marcelo Sampaio, sem roteiro nem arte. Segu
 | 33 | Sua meta do ano cabe nesta semana? | Metas | Conta que divide a meta do ano em mês, semana e dia | Proposto |
 | 34 | Você tem 10 prioridades? Então não tem nenhuma | Prioridades | Filtro para escolher 3 prioridades para 90 dias | Agendado |
 | 35 | Disciplina não é força de vontade, é rotina | Execução | Rotina com dia, hora e tarefa pequena, para marcar o que cumpriu | Agendado |
-| 36 | Por que o plano de janeiro morre em fevereiro? | Execução | Lista de causas comuns e o ajuste para cada uma | Proposto |
+| 36 | Por que o plano de janeiro morre em fevereiro? | Execução | Lista de causas comuns e o ajuste para cada uma | Em validação |
 | 37 | Não bateu a meta? Faça isto antes de desistir | Revisão | 4 perguntas para corrigir o plano ou a meta | Proposto |
 
 ### Família, livros e inteligência artificial
@@ -84,14 +84,14 @@ Propostos em 23/12/2026 para cobrir o período até 05/02/2027 sem repetir tema.
 | Nº | Tema | Assunto | O que o empresário leva | Situação |
 |---|---|---|---|---|
 | 48 | Feche o ano em 30 minutos: o que guardar, cortar e começar | Organização | Lista de fechamento do ano para preencher | Agendado |
-| 49 | Se você faltar, sua família sabe cuidar do negócio? | Família | Ficha com contatos, contas e tarefas essenciais | Proposto |
+| 49 | Se você faltar, sua família sabe cuidar do negócio? | Família | Ficha com contatos, contas e tarefas essenciais | Em validação |
 | 50 | Comece pelo Porquê: por que o cliente deveria escolher você? | Livro, de Simon Sinek | Uma frase que explica por que o negócio existe | Agendado |
-| 51 | A Startup Enxuta: teste pequeno antes de gastar muito | Livro, de Eric Ries | Teste simples de uma ideia, com prazo e limite de gasto | Proposto |
-| 52 | Como Fazer Amigos e Influenciar Pessoas: o cliente quer ser ouvido | Livro, de Dale Carnegie | 3 perguntas para ouvir melhor o cliente | Proposto |
-| 53 | Faltou luz, internet ou fornecedor. E agora? | Continuidade | Alternativa para cada falta que pode parar o negócio | Proposto |
+| 51 | A Startup Enxuta: teste pequeno antes de gastar muito | Livro, de Eric Ries | Teste simples de uma ideia, com prazo e limite de gasto | Em validação |
+| 52 | Como Fazer Amigos e Influenciar Pessoas: o cliente quer ser ouvido | Livro, de Dale Carnegie | 3 perguntas para ouvir melhor o cliente | Em validação |
+| 53 | Faltou luz, internet ou fornecedor. E agora? | Continuidade | Alternativa para cada falta que pode parar o negócio | Em validação |
 | 54 | O cliente comprou no Natal. Como fazer ele voltar em janeiro? | Vendas | Mensagem pronta e prazo para o retorno | Agendado |
 | 55 | Curiosidade: por que a IA responde diferente a cada vez? | IA | Como pedir de novo e comparar respostas | Agendado |
-| 56 | O que a IA não faz pelo empresário | IA | Divisão entre o que delegar e o que decidir | Proposto |
+| 56 | O que a IA não faz pelo empresário | IA | Divisão entre o que delegar e o que decidir | Em validação |
 
 **Em reserva:** 10, O que não pode faltar em um orçamento (parecido com o 08), e 13, Perdão de dívidas do MEI (mais notícia do que gestão).
 
@@ -1116,3 +1116,354 @@ Os temas 01, 02 e 03 têm prazo: perdem força depois de janeiro de 2027.
 > Na sua casa, dinheiro é assunto?
 >
 > #EmpresaEFamilia #EducacaoFinanceira #Familia #Empreendedorismo #PequenosNegocios
+
+## 36 · Por que o plano de janeiro morre em fevereiro?
+
+**Situação:** arte em validação · **Slides:** 7 · **Data:** 26/01/2027, 17h no Acre
+
+1. Por que o plano de janeiro · MORRE EM FEVEREIRO? · 4 causas comuns e o ajuste para cada uma.
+2. O plano não falha sozinho · Em janeiro há ânimo e agenda livre. Em fevereiro voltam os pedidos, as contas e os imprevistos. · Se o plano não tem lugar na semana, a correria ocupa o espaço dele.
+3. Causas 1 e 2 · 1. Era grande demais: Ajuste: fique com uma meta para os próximos 30 dias · 2. Ficou só na cabeça: Ajuste: escreva em uma folha e deixe onde você trabalha · Plano que ninguém vê ninguém cumpre.
+4. Causas 3 e 4 · 3. Não tinha dia marcado: Ajuste: separe 30 minutos fixos por semana · 4. Ninguém conferiu: Ajuste: compare toda sexta o que planejou com o que fez · Conferir cedo permite corrigir quando ainda dá tempo.
+5. Resgate o seu em 15 minutos · Pegue o plano de janeiro · Risque o que não faz mais sentido · Escolha uma meta para continuar · Escreva a próxima tarefa e o dia · Não é recomeçar do zero. É continuar com menos peso.
+6. Fevereiro em uma folha · Minha meta do mês: ______ · Primeira tarefa: ______ · Meu horário fixo: ______ · Vou conferir toda: ______
+7. O seu plano de janeiro ainda está vivo? · Responda sim ou não nos comentários e salve este post para resgatar o seu. · Siga @10passoscom para aprender gestão de um jeito simples.
+
+**Descrição:**
+
+> Janeiro começa com ânimo. Em fevereiro, a correria volta e o plano some. Quase sempre, a causa pode ser corrigida.
+>
+> As 4 causas comuns e os ajustes:
+> 1. Grande demais: fique com uma meta para 30 dias.
+> 2. Só na cabeça: escreva em uma folha.
+> 3. Sem dia marcado: separe 30 minutos fixos por semana.
+> 4. Sem conferência: compare toda sexta o planejado com o feito.
+>
+> Para resgatar o seu, risque o que não faz mais sentido, escolha uma meta e escreva a próxima tarefa com data.
+>
+> O seu plano de janeiro ainda está vivo?
+>
+> #Planejamento #Disciplina #Metas #Empreendedorismo #PequenosNegocios
+
+## 51 · A Startup Enxuta: teste pequeno antes de gastar muito
+
+**Situação:** arte em validação · **Slides:** 7 · **Data:** 27/01/2027, 17h no Acre
+
+1. Antes de gastar muito, · TESTE PEQUENO · Uma lição do livro A Startup Enxuta, de Eric Ries
+2. A ideia do livro · Toda ideia nova começa como um palpite. O cliente é quem confirma. · Construa: A versão mais simples que permite testar · Meça: O que o cliente fez, não só o que ele disse · Aprenda: Continue, mude ou pare
+3. "Eu compraria" não é venda · Amigo elogia para agradar. Seguidor curte sem comprar. · O melhor sinal é alguém pagar, reservar ou voltar. · Por isso, teste com uma oferta de verdade, mesmo que pequena.
+4. Um teste na prática · Ideia: MARMITA FITNESS · Teste: 20 UNIDADES · Prazo: 2 SEMANAS · Limite de gasto: R$ 200 · Vendeu 15 ou mais? Continua. Menos que isso? Pergunte o motivo antes de insistir. · Exemplo fictício.
+5. Decida a regra antes · Depois do teste, a vontade de dar certo atrapalha o julgamento. · Se vender ______, eu continuo · Se vender ______, eu mudo algo · Se vender ______, eu paro · Parar cedo também é economia.
+6. Monte o seu teste · Minha ideia: ______ · Versão mais simples: ______ · Para quem vou oferecer: ______ · Prazo: ______ · Posso gastar até R$ ______
+7. Qual ideia você vai testar primeiro? · Conte nos comentários e salve este post para montar o teste ainda nesta semana. · Siga @10passoscom para aprender gestão de um jeito simples.
+
+**Descrição:**
+
+> Em A Startup Enxuta, Eric Ries propõe testar uma ideia com a versão mais simples possível, medir o que acontece e aprender antes de investir mais.
+>
+> Para usar no seu negócio:
+> 1. Escolha uma ideia.
+> 2. Crie a versão mais simples que já possa ser vendida.
+> 3. Defina prazo e limite de gasto.
+> 4. Decida antes qual resultado faz você continuar, mudar ou parar.
+> 5. Pergunte o motivo a quem comprou e a quem não comprou.
+>
+> Elogio ajuda, mas venda, reserva e volta do cliente mostram mais.
+>
+> Qual ideia você vai testar primeiro?
+>
+> #StartupEnxuta #Inovacao #Livros #Empreendedorismo #PequenosNegocios
+
+## 28 · Se você perder o celular hoje, o negócio continua?
+
+**Situação:** arte em validação · **Slides:** 7 · **Data:** 28/01/2027, 17h no Acre
+
+1. Se você perder o celular hoje, · O NEGÓCIO CONTINUA? · Prepare-se em poucos minutos.
+2. Quanta coisa está só ali? · Contatos dos clientes · Pedidos e conversas · Aplicativo do banco · Fotos dos trabalhos · Senhas salvas · Se tudo está em um aparelho só, ele é um dos maiores riscos do negócio.
+3. 1. Faça cópias · Ative a cópia automática de contatos e fotos · Ative a cópia das conversas do WhatsApp · Anote os pedidos da semana também fora do celular · Depois, teste: abra a cópia em outro aparelho.
+4. 2. Feche as portas · Senha forte na tela de bloqueio · Confirmação em duas etapas no WhatsApp · Senha diferente para banco e e-mail · Nada de senha anotada em conversa ou foto · Isso protege você e os dados dos seus clientes.
+5. 3. Saiba o que fazer na hora · Avise o banco e bloqueie os acessos · Peça à operadora o bloqueio da linha · Bloqueie ou apague o aparelho à distância · Registre a ocorrência, se foi roubo ou furto · Avise os clientes por outro canal
+6. Deixe fora do celular · Telefone do banco: ______ · Telefone da operadora: ______ · Número IMEI do aparelho: ______ · 5 clientes principais: ______ · O governo tem o Celular Seguro, que ajuda a emitir o alerta de bloqueio. Cadastre-se antes de precisar.
+7. Sua última cópia foi quando? · Faça uma hoje e envie este post para quem trabalha com o celular na mão. · Siga @10passoscom para aprender gestão de um jeito simples.
+
+**Descrição:**
+
+> Clientes, pedidos, banco e fotos: em muitos negócios, tudo está em um celular só. Perder o aparelho não pode significar parar.
+>
+> Prepare-se:
+> 1. Ative a cópia automática de contatos, fotos e conversas.
+> 2. Use senha forte e confirmação em duas etapas.
+> 3. Anote fora do celular os telefones do banco e da operadora e o número IMEI.
+> 4. Conheça o Celular Seguro, do governo federal, e faça o cadastro antes de precisar.
+>
+> Se acontecer, avise o banco e a operadora, bloqueie o aparelho à distância e fale com os clientes por outro canal. Em caso de roubo ou furto, registre a ocorrência.
+>
+> Quando foi a sua última cópia?
+>
+> #GestaoDeRiscos #SegurancaDigital #CelularSeguro #Empreendedorismo #PequenosNegocios
+
+## 15 · Seu produto mais vendido é o que dá mais lucro?
+
+**Situação:** arte em validação · **Slides:** 7 · **Data:** 29/01/2027, 17h no Acre
+
+1. Seu produto mais vendido é o que dá · MAIS LUCRO?
+2. Vender muito não é lucrar muito · O produto que mais sai costuma receber toda a atenção. · Mas ele pode deixar pouco em cada venda e ocupar quase todo o seu tempo. · Compare antes de decidir o que divulgar.
+3. 1. Quanto fica no mês? · Bolo de pote: 200 x R$ 3: R$ 600 · Bolo inteiro: 20 x R$ 35: R$ 700 · O bolo de pote vende dez vezes mais. O bolo inteiro deixa mais dinheiro. · Exemplo fictício. É o que fica depois do gasto para produzir e vender.
+4. 2. Quanto tempo ele toma? · Bolo de pote: 30 horas: R$ 20 POR HORA · Bolo inteiro: 20 horas: R$ 35 POR HORA · Divida o que fica no mês pelas horas de trabalho. Seu tempo também é limitado.
+5. 3. O que fazer com isso? · Vende muito e deixa pouco: Reveja preço, gasto e tempo de produção · Vende pouco e deixa muito: Mostre mais e ofereça primeiro · Vende pouco e deixa pouco: Pense em tirar da lista
+6. Compare os seus 3 · Produto: ______ · Fica em cada venda: R$ ______ · Vendas no mês: ______ · Horas no mês: ______ · Antes de cortar, veja se ele traz clientes que compram outros produtos.
+7. Qual produto surpreendeu você? · Faça a conta com 3 produtos, conte nos comentários e salve este post. · Siga @10passoscom para aprender gestão de um jeito simples.
+
+**Descrição:**
+
+> O produto que mais vende nem sempre é o que mais deixa dinheiro. Para saber, compare dois números.
+>
+> A conta:
+> 1. Veja quanto fica em cada venda, depois do gasto para produzir e vender.
+> 2. Multiplique pelas vendas do mês.
+> 3. Divida pelas horas que o produto ocupa.
+>
+> No exemplo, o bolo de pote deixa R$ 600 no mês e R$ 20 por hora. O bolo inteiro vende menos, mas deixa R$ 700 e R$ 35 por hora.
+>
+> Com isso, você decide o que divulgar mais, o que ajustar e o que tirar da lista. Antes de cortar, veja se o produto atrai clientes para os outros.
+>
+> Qual produto surpreendeu você?
+>
+> #Vendas #Lucro #Precificacao #Empreendedorismo #PequenosNegocios
+
+## 29 · Prometeram dinheiro fácil? Cadê as provas?
+
+**Situação:** arte em validação · **Slides:** 7 · **Data:** 30/01/2027, 17h no Acre
+
+1. Prometeram dinheiro fácil? · CADÊ AS PROVAS? · 5 perguntas antes de pagar por curso, mentoria ou sistema.
+2. Desconfie destes sinais · Ganho garantido · "Só hoje" e pressa para pagar · Foto de carro e dinheiro como prova · Resposta vaga sobre o que você vai receber · Ninguém controla o seu mercado, o seu tempo e os seus clientes. Por isso, ninguém garante o seu resultado.
+3. Pergunte sobre a entrega · O que exatamente eu vou receber e em quanto tempo? · O que eu preciso fazer para funcionar? · Para quem isso não serve? · Quem conhece o próprio trabalho responde sem se irritar.
+4. Pergunte sobre a prova · 4. Posso falar com um cliente?: Pergunte a ele o que deu certo e o que não deu · 5. Como funciona o cancelamento?: Peça o contrato e as regras por escrito · Depoimento sem nome e sem contexto não comprova resultado.
+5. Pesquise por conta própria · Veja o CNPJ e quem é o responsável · Procure reclamações com o nome da empresa · Guarde o anúncio e as conversas · Espere um dia antes de pagar · Comprou pela internet? Em regra, a lei dá 7 dias para desistir.
+6. E faça a sua conta · Que problema isso resolve no meu negócio? · Tenho tempo para usar? · Se não der resultado, o valor me faz falta? · Aprender vale muito. Escolher bem também é gestão.
+7. Já caiu em uma promessa dessas? · Conte o que aprendeu, sem citar nomes, e envie este post para outro empresário. · Siga @10passoscom para aprender gestão de um jeito simples.
+
+**Descrição:**
+
+> Antes de pagar por um curso, uma mentoria ou um sistema, faça 5 perguntas:
+>
+> 1. O que eu vou receber e em quanto tempo?
+> 2. O que eu preciso fazer para funcionar?
+> 3. Para quem isso não serve?
+> 4. Posso falar com um cliente?
+> 5. Como funciona o cancelamento?
+>
+> Desconfie de ganho garantido, pressa para pagar e resposta vaga. Pesquise o CNPJ e as reclamações, guarde o anúncio e espere um dia.
+>
+> Nas compras pela internet, o artigo 49 do Código de Defesa do Consumidor prevê, em regra, 7 dias para desistir. Compras feitas para a empresa podem ter discussão sobre essa regra, então leia o contrato.
+>
+> Qual pergunta você faria primeiro?
+>
+> #EducacaoFinanceira #ConsumoConsciente #Golpes #Empreendedorismo #PequenosNegocios
+
+## 56 · O que a IA não faz pelo empresário
+
+**Situação:** arte em validação · **Slides:** 7 · **Data:** 31/01/2027, 17h no Acre
+
+1. O que a IA · NÃO FAZ · pelo empresário. Saiba o que passar para ela e o que fica com você.
+2. Ela ajuda. Você responde. · A IA escreve, resume e organiza com rapidez. · Mas ela não conhece o seu cliente como você, não vê o que ficou de fora e não paga a conta se der errado.
+3. Passe para a IA · Primeira versão de textos e mensagens · Resumo de anotações longas · Ideias de posts e de promoções · Lista de tarefas e roteiro de conversa · São tarefas que você consegue conferir e corrigir.
+4. Fica com você · Decidir preço, compra e dívida · Dar a palavra final ao cliente · Resolver uma reclamação séria · Escolher o rumo do negócio · Aqui entram valores, confiança e consequências.
+5. Use o teste das 3 perguntas · Eu consigo conferir a resposta? · Se der errado, é fácil corrigir? · Dá para fazer sem dados pessoais ou sigilosos? · Três "sim"? Peça ajuda para a IA. Algum "não"? Você faz ou busca um especialista.
+6. Divida o seu trabalho · Vou passar para a IA: ______ · Vou conferir assim: ______ · Só eu decido: ______ · O tempo que sobra pode ir para o que ela não faz: ouvir as pessoas e decidir.
+7. O que você nunca deixaria com a IA? · Responda nos comentários e salve este post para dividir as tarefas da semana. · Siga @10passoscom para aprender gestão de um jeito simples.
+
+**Descrição:**
+
+> A IA pode adiantar textos, resumos e ideias. A decisão e a responsabilidade continuam com o empresário.
+>
+> Antes de passar uma tarefa para ela, faça 3 perguntas:
+> 1. Eu consigo conferir a resposta?
+> 2. Se der errado, é fácil corrigir?
+> 3. Dá para fazer sem dados pessoais ou sigilosos?
+>
+> Com três respostas "sim", vale pedir ajuda. Com algum "não", faça você mesmo ou procure um especialista.
+>
+> Preço, dívida, reclamação séria e rumo do negócio pedem o seu julgamento. Use o tempo que a IA libera para ouvir clientes e decidir melhor.
+>
+> O que você nunca deixaria com a IA?
+>
+> #InteligenciaArtificial #IAnosNegocios #Lideranca #Empreendedorismo #PequenosNegocios
+
+## 49 · Se você faltar, sua família sabe o que fazer?
+
+**Situação:** arte em validação · **Slides:** 7 · **Data:** 01/02/2027, 17h no Acre
+
+1. Se você faltar, sua família · SABE O QUE FAZER? · Uma ficha simples protege o negócio e quem você ama.
+2. Não é pensar no pior · Pode ser uma internação, uma viagem ou um dia sem sinal. · Nessas horas, a família recebe ligações de clientes, cobranças e entregas sem saber por onde começar. · Deixar tudo anotado é um cuidado.
+3. Parte 1: pessoas · Clientes com pedidos em andamento · Fornecedores principais · Contador ou quem ajuda com os impostos · Alguém do ramo que possa orientar · Coloque nome, telefone e o que cada um resolve.
+4. Parte 2: contas e documentos · O que vence e em que dia · Quem está devendo para o negócio · Onde ficam contratos e documentos · Em quais bancos o negócio tem conta · Não escreva senhas na ficha. Pergunte ao banco qual é a forma correta de dar acesso a alguém.
+5. Parte 3: primeiras tarefas · No primeiro dia: Avisar os clientes e conferir as entregas · Na primeira semana: Pagar o que vence e cobrar o que falta receber · O que pode esperar: Novos pedidos, compras e mudanças
+6. Combine em família · Quem vai cuidar da ficha: ______ · Onde ela fica guardada: ______ · Dia de explicar tudo: ______ · Atualizar a cada 3 meses · Peça para a pessoa ler e perguntar. O que ela não entender, reescreva.
+7. Quem precisa conhecer essa ficha? · Envie este post para essa pessoa e preencham a primeira parte juntos ainda hoje. · Siga @10passoscom para aprender gestão de um jeito simples.
+
+**Descrição:**
+
+> Se você precisar se afastar por alguns dias, alguém da família saberia o que fazer no negócio? Uma ficha simples evita correria em um momento difícil.
+>
+> Anote:
+> 1. Pessoas: clientes com pedidos, fornecedores e contador.
+> 2. Contas: o que vence, quem deve e em quais bancos há conta.
+> 3. Documentos: onde estão contratos e registros.
+> 4. Primeiras tarefas: o que fazer no primeiro dia e na primeira semana.
+>
+> Não escreva senhas na ficha. Pergunte ao banco qual é a forma correta de dar acesso a outra pessoa.
+>
+> Explique tudo para quem vai ajudar e atualize a cada 3 meses.
+>
+> Quem precisa conhecer a sua ficha?
+>
+> #EmpresaEFamilia #ContinuidadeDeNegocios #Organizacao #Empreendedorismo #PequenosNegocios
+
+## 25 · Seu negócio só funciona na sua cabeça?
+
+**Situação:** arte em validação · **Slides:** 7 · **Data:** 02/02/2027, 17h no Acre
+
+1. Seu negócio só funciona · NA SUA CABEÇA? · Escreva uma tarefa para outra pessoa conseguir fazer.
+2. Os sinais aparecem cedo · Você explica a mesma coisa toda semana · O resultado muda conforme quem faz · Ninguém resolve sem ligar para você · Quando você esquece, ninguém percebe · O que está só na cabeça não dá para ensinar nem melhorar.
+3. Comece por uma tarefa · Escolha uma que: · Acontece toda semana · Costuma dar erro ou atraso · Outra pessoa poderia fazer · Não tente escrever a empresa inteira. Uma folha por tarefa basta.
+4. Escreva enquanto faz · Quando começa: O que dispara a tarefa · Passo a passo: De 5 a 8 frases curtas, na ordem · Como sei que ficou pronto: O que precisa estar certo no final · Fotos e vídeos curtos também valem.
+5. Exemplo: receber um pedido · Anotar nome, item, quantidade e endereço · Confirmar o horário da entrega · Informar o total e receber o pagamento · Repetir o pedido para o cliente · Colocar na lista do dia · Pronto quando: está na lista e o cliente confirmou.
+6. Faça o teste · Entregue a folha para alguém e observe sem explicar. · Onde a pessoa parou? · O que ela perguntou? · O que ficou diferente do esperado? · Cada dúvida mostra uma frase que falta na folha.
+7. Qual tarefa só você sabe fazer? · Escreva nos comentários e salve este post para passar essa tarefa para o papel. · Siga @10passoscom para aprender gestão de um jeito simples.
+
+**Descrição:**
+
+> Quando o jeito de trabalhar está só na sua cabeça, tudo depende de você. Escrever uma tarefa por vez muda isso.
+>
+> Como fazer:
+> 1. Escolha uma tarefa que acontece toda semana.
+> 2. Escreva quando ela começa.
+> 3. Liste de 5 a 8 passos, com frases curtas.
+> 4. Defina como saber que ficou pronta.
+> 5. Peça para alguém seguir a folha, sem a sua ajuda.
+>
+> Cada dúvida da pessoa mostra o que falta escrever. Corrija e guarde em um lugar que todos encontrem.
+>
+> Você ganha tempo, reduz erros e pode se ausentar com mais tranquilidade.
+>
+> Qual tarefa só você sabe fazer?
+>
+> #Processos #Produtividade #Organizacao #Empreendedorismo #PequenosNegocios
+
+## 52 · Como Fazer Amigos e Influenciar Pessoas: antes de vender, escute
+
+**Situação:** arte em validação · **Slides:** 7 · **Data:** 03/02/2027, 17h no Acre
+
+1. Antes de vender, · ESCUTE · Uma lição do livro Como Fazer Amigos e Influenciar Pessoas, de Dale Carnegie
+2. A lição do livro · Carnegie ensina a ter interesse sincero pelas pessoas, ouvir bem e incentivar que elas falem de si. · No negócio, isso muda a conversa: em vez de empurrar um produto, você descobre o que a pessoa precisa.
+3. 3 perguntas para ouvir melhor · 1. Sobre a necessidade: "O que você precisa resolver?" · 2. Sobre a experiência: "Como você faz hoje? O que incomoda?" · 3. Sobre a escolha: "O que é mais importante para você: prazo, preço ou qualidade?"
+4. Ouvir não é esperar a vez · Não interrompa · Anote as palavras que o cliente usa · Repita o que entendeu · Só depois ofereça · Diga: "então você precisa de ______ até ______, é isso?"
+5. Veja a diferença · Sem ouvir: "Temos marmita de R$ 20. Vai querer?" · Ouvindo: "Você almoça em 20 minutos no trabalho? Posso entregar às 11h50, já pronta para comer." · Exemplo da Marmitaria Sabor Caseiro, empresa fictícia.
+6. Lembre do que ouviu · Nome: ______ · O que importa para a pessoa: ______ · Última compra: ______ · Próximo contato: ______ · Interesse sincero aparece no detalhe que você lembrou. Guarde só o necessário e com cuidado.
+7. Qual pergunta você vai fazer amanhã? · Escolha uma das 3, use com o primeiro cliente do dia e conte aqui o que descobriu. · Siga @10passoscom para aprender gestão de um jeito simples.
+
+**Descrição:**
+
+> Em Como Fazer Amigos e Influenciar Pessoas, Dale Carnegie ensina a ter interesse sincero, ouvir bem e incentivar as pessoas a falar.
+>
+> No atendimento, comece com 3 perguntas:
+> 1. O que você precisa resolver?
+> 2. Como você faz hoje? O que incomoda?
+> 3. O que é mais importante para você: prazo, preço ou qualidade?
+>
+> Escute sem interromper, repita o que entendeu e só depois ofereça. Anote o que for útil para o próximo contato e cuide bem desses dados.
+>
+> Quem se sente ouvido explica melhor o que precisa, e você oferece o que faz sentido.
+>
+> Qual pergunta você vai fazer amanhã?
+>
+> #DaleCarnegie #Atendimento #Relacionamento #Empreendedorismo #PequenosNegocios
+
+## 53 · Faltou luz, internet ou fornecedor. E agora?
+
+**Situação:** arte em validação · **Slides:** 7 · **Data:** 04/02/2027, 17h no Acre
+
+1. Faltou luz, internet ou fornecedor. · E AGORA? · Tenha um plano B para cada falta.
+2. O que pode parar você? · Você não controla a falta. Controla o quanto está preparado. · Sem o que eu não produzo? · Sem o que eu não vendo? · Sem o que eu não recebo? · Comece pela falta que causa mais prejuízo em um dia.
+3. Faltou luz · Celular e carregador portátil com carga · Telefone da distribuidora anotado · Lista do que estraga e em quanto tempo · Um lugar combinado para guardar ou produzir · Alimento que ficou fora da temperatura segura não deve ser vendido.
+4. Faltou internet · Chip de outra operadora com dados · Pedidos do dia anotados em papel · Outra forma de receber, como dinheiro · Contatos dos clientes fora da nuvem · Teste uma vez por mês. Plano B que nunca foi testado pode falhar.
+5. Faltou o fornecedor · Tenha um segundo contato para cada item essencial · Faça uma compra pequena com ele antes · Saiba o que pode substituir · Guarde material para alguns dias, se não estragar · O plano B pode custar mais. Parar costuma custar também.
+6. Preencha o seu plano B · Se faltar ______ · Eu uso ______ · Quem eu aviso: ______ · Aguento assim por ______ dias · Faça uma ficha para cada falta e deixe à vista de quem trabalha com você.
+7. Qual falta mais atrapalha o seu negócio? · Responda nos comentários e salve este post para montar a primeira ficha. · Siga @10passoscom para aprender gestão de um jeito simples.
+
+**Descrição:**
+
+> Falta de luz, de internet ou de fornecedor não avisa. O plano B precisa estar pronto antes.
+>
+> Como montar:
+> 1. Liste o que você precisa para produzir, vender e receber.
+> 2. Escolha a falta que causa mais prejuízo em um dia.
+> 3. Defina o que usar no lugar e quem avisar.
+> 4. Anote por quantos dias consegue trabalhar assim.
+> 5. Teste uma vez por mês.
+>
+> Para fornecedores, tenha um segundo contato e faça uma compra pequena antes de precisar. Se trabalha com alimentos, não venda o que ficou fora da temperatura segura.
+>
+> Qual falta mais atrapalha o seu negócio?
+>
+> #ContinuidadeDeNegocios #GestaoDeRiscos #PlanoB #Empreendedorismo #PequenosNegocios
+
+## 07 · Como aumentar o preço sem perder o cliente
+
+**Situação:** arte em validação · **Slides:** 7 · **Data:** 05/02/2027, 17h no Acre
+
+1. Como aumentar o preço sem · PERDER O CLIENTE · Faça a conta, avise antes e fale com clareza.
+2. Segurar o preço também custa · Quando o material sobe e o seu preço fica parado, a diferença sai do seu lucro. · Preço: R$ 20 · Gasto subiu de R$ 9 para: R$ 11 · O que fica caiu de R$ 11 para: R$ 9 · Valores de exemplo.
+3. 1. Calcule o novo preço · Gasto de hoje: R$ 11 · O que precisa ficar: R$ 11 · Novo preço: R$ 22 · Compare com o mercado, mas parta do seu número. O preço do vizinho não paga as suas contas.
+4. 2. E se alguém sair? · 100 vendas a R$ 20: FICAM R$ 900 · 82 vendas a R$ 22: FICAM R$ 902 · Neste exemplo, dá para perder até 18 vendas em cada 100 e ficar com o mesmo valor.
+5. 3. Avise antes · Mensagem pronta: "Oi, [nome]! A partir de [data], o preço de [produto] passa de R$ [atual] para R$ [novo], por causa do aumento do material. Pedidos feitos até lá mantêm o valor atual. Obrigado por comprar comigo!" · Seja curto. Não peça desculpa por cobrar o preço certo.
+6. 4. Se acharem caro · Escute sem se defender · Lembre o que está incluído · Ofereça uma opção menor, não só desconto · Respeite o que já foi combinado · Depois, marque na agenda: rever os preços a cada 3 meses.
+7. Quando foi o seu último reajuste? · Conte nos comentários e salve este post para usar a mensagem no próximo. · Siga @10passoscom para aprender gestão de um jeito simples.
+
+**Descrição:**
+
+> Reajustar o preço dá medo, mas segurar demais tira o lucro de cada venda. Com conta e aviso, a conversa fica mais fácil.
+>
+> Passo a passo:
+> 1. Atualize o gasto para produzir e vender.
+> 2. Some o que precisa ficar para as contas, a sua retirada e o lucro.
+> 3. Calcule quantas vendas você pode perder sem piorar o resultado.
+> 4. Avise com antecedência, dizendo a data e o novo valor.
+> 5. Respeite o que já foi combinado.
+>
+> Se alguém achar caro, escute e ofereça uma opção menor antes de dar desconto. E reveja os preços a cada 3 meses, para evitar aumentos grandes de uma vez.
+>
+> Quando foi o seu último reajuste?
+>
+> #Precificacao #Vendas #Lucro #Empreendedorismo #PequenosNegocios
+
+## 04 · Empresário, quanto vale a sua hora?
+
+**Situação:** arte em validação · **Slides:** 7 · **Data:** reserva para 09/01/2027, 17h no Acre
+
+1. Empresário, quanto vale · A SUA HORA? · Descubra o mínimo antes de dar o próximo preço.
+2. Nem toda hora é paga · Você trabalha 8 horas, mas não vende as 8. · Responder mensagens · Comprar material · Ir até o cliente · Organizar as contas · Esse tempo também é trabalho. As horas vendidas precisam pagar por ele.
+3. 1. Some o que o mês precisa · Contas do negócio: R$ 1.100 · Sua retirada: R$ 1.600 · Total: R$ 2.700 · Material de cada serviço entra depois, à parte. · Valores de exemplo.
+4. 2. Conte as horas vendidas · 25 dias x 8 horas: 200 HORAS · Sem cliente pagando: 80 HORAS · Horas vendidas: 120 HORAS · Não sabe o seu número? Anote por uma semana o que você fez em cada hora.
+5. 3. Divida · R$ 2.700 ÷ 200 horas: R$ 13,50 · R$ 2.700 ÷ 120 horas: R$ 22,50 · Quem usa a primeira conta acha que está cobrando certo e perde R$ 9 em cada hora vendida.
+6. 4. Monte o preço · 3 horas x R$ 22,50: R$ 67,50 · Material: R$ 30,00 · Mínimo para não perder: R$ 97,50 · Aqui ainda não tem lucro nem reserva. Some os dois antes de passar o preço ao cliente.
+7. Sua hora está no preço certo? · Faça a conta com os seus números e salve este post para o próximo orçamento. · Siga @10passoscom para aprender gestão de um jeito simples.
+
+**Descrição:**
+
+> Quem vende serviço também precisa cobrar pelo tempo que o cliente não vê: mensagens, compras, deslocamento e organização.
+>
+> A conta:
+> 1. Some as contas do negócio e a sua retirada.
+> 2. Conte só as horas vendidas no mês.
+> 3. Divida o total por essas horas.
+> 4. No orçamento, some as horas, o material, o lucro e a reserva.
+>
+> No exemplo, R$ 2.700 divididos por 120 horas vendidas dão R$ 22,50 por hora. Esse é o mínimo, ainda sem lucro.
+>
+> Não sabe quantas horas vende? Anote por uma semana o que você fez em cada hora.
+>
+> Sua hora está no preço certo?
+>
+> #Precificacao #GestaoFinanceira #PrestadorDeServico #Empreendedorismo #PequenosNegocios
