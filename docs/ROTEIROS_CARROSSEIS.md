@@ -1,7 +1,7 @@
 # Carrosséis: temas e roteiros
 
 **Atualizado em:** 23/12/2026
-**Situação:** carrosséis de 23/12/2026 a 18/01/2027 aprovados e agendados, menos o de 09/01. A coluna Situação mostra cada tema.
+**Situação:** carrosséis de 23/12/2026 a 25/01/2027 aprovados e agendados, menos o de 09/01. A coluna Situação mostra cada tema.
 **Regras:** [Padrão de produção dos carrosséis](PADRAO_CARROSSEIS.md) · **Datas:** [Calendário dos carrosséis](CALENDARIO_CARROSSEIS.md)
 
 ## Temas
@@ -15,7 +15,7 @@ Cada tema entrega uma ferramenta: algo que o MEI preenche, calcula ou decide na 
 | 03 | Passei de R$ 81 mil em 2026. Vou perder o MEI? | Finanças e riscos | Faixa em que está e pontos de atenção para 2027 | Em validação |
 | 04 | Quanto vale a sua hora de trabalho? | Finanças | Cálculo do valor da hora | Proposto |
 | 05 | Faturamento não é lucro: para onde foi o dinheiro? | Finanças | Conta do lucro do mês | Agendado |
-| 06 | Quanto você precisa vender por dia para pagar as contas? | Vendas | Meta diária mínima | Em validação |
+| 06 | Quanto você precisa vender por dia para pagar as contas? | Vendas | Meta diária mínima | Agendado |
 | 07 | Como reajustar o preço sem perder o cliente | Finanças e clientes | Passo a passo e mensagem de aviso | Proposto |
 | 08 | O cliente pediu orçamento e sumiu | Vendas | 3 mensagens prontas de retorno | Agendado |
 | 09 | Como cobrar um cliente atrasado sem perder a amizade | Finanças e clientes | Mensagens de cobrança por etapa | Agendado |
@@ -38,7 +38,7 @@ Propostos em 23/12/2026, sem roteiro nem arte. A crença da 10Passos é que o em
 | 21 | Dá para tirar folga sendo dono do negócio? | Propósito: transformar vidas | Semana planejada com um dia de descanso e aviso aos clientes | Agendado |
 | 22 | 5 números que todo empresário precisa saber | Crença: clareza | Ficha com vendas, custos, lucro, contas a pagar e reserva | Agendado |
 | 23 | Antes de dizer sim, faça estas 4 perguntas | Princípio: autonomia | Roteiro de decisão para desconto, compra e encomenda grande | Proposto |
-| 24 | Vale a pena pegar esse empréstimo? | Missão: autonomia | Conta da parcela contra o que sobra no mês | Em validação |
+| 24 | Vale a pena pegar esse empréstimo? | Missão: autonomia | Conta da parcela contra o que sobra no mês | Agendado |
 | 25 | Seu negócio só funciona na sua cabeça? | Missão: produtividade | Passo a passo de uma tarefa, para outra pessoa conseguir fazer | Proposto |
 | 26 | Vender mais pode quebrar o seu negócio? | Missão: crescimento sustentável | Teste de dinheiro, tempo e capacidade antes de crescer | Proposto |
 | 27 | E se o seu maior cliente sumir amanhã? | Crença: lidar com riscos | Conta de quanto da venda depende de um só cliente ou aplicativo | Agendado |
@@ -52,10 +52,10 @@ Propostos em 23/12/2026, a pedido de Marcelo Sampaio, sem roteiro nem arte. Segu
 | Nº | Tema | Etapa | O que o MEI leva | Situação |
 |---|---|---|---|---|
 | 30 | Planejamento estratégico não é coisa de empresa grande | Começar | Plano de uma página: onde estou, aonde quero ir e o que faço primeiro | Agendado |
-| 31 | Forças, fraquezas, oportunidades e ameaças do seu negócio | Diagnóstico | Análise SWOT com 4 perguntas simples | Em validação |
+| 31 | Forças, fraquezas, oportunidades e ameaças do seu negócio | Diagnóstico | Análise SWOT com 4 perguntas simples | Agendado |
 | 32 | "Quero vender mais" não é meta | Metas | Modelo de meta com número, prazo e motivo | Agendado |
 | 33 | Sua meta do ano cabe nesta semana? | Metas | Conta que divide a meta do ano em mês, semana e dia | Proposto |
-| 34 | Você tem 10 prioridades? Então não tem nenhuma | Prioridades | Filtro para escolher 3 prioridades para 90 dias | Em validação |
+| 34 | Você tem 10 prioridades? Então não tem nenhuma | Prioridades | Filtro para escolher 3 prioridades para 90 dias | Agendado |
 | 35 | Disciplina não é força de vontade, é rotina | Execução | Rotina com dia, hora e tarefa pequena, para marcar o que cumpriu | Agendado |
 | 36 | Por que o plano de janeiro morre em fevereiro? | Execução | Lista de causas comuns e o ajuste para cada uma | Proposto |
 | 37 | Não bateu a meta? Faça isto antes de desistir | Revisão | 4 perguntas para corrigir o plano ou a meta | Proposto |
@@ -67,10 +67,10 @@ Propostos em 23/12/2026 para atender à [grade semanal](CALENDARIO_CARROSSEIS.md
 | Nº | Tema | Assunto | O que o MEI leva | Situação |
 |---|---|---|---|---|
 | 38 | A família ajuda no negócio? Combine estas 4 coisas | Família | Acordo de tarefas, horários, pagamento e decisões | Agendado |
-| 39 | O mês foi difícil. Como falar de dinheiro em casa? | Família | Roteiro de conversa com três números e um combinado | Em validação |
+| 39 | O mês foi difícil. Como falar de dinheiro em casa? | Família | Roteiro de conversa com três números e um combinado | Agendado |
 | 40 | Hábitos Atômicos, de James Clear: a meta aponta, a rotina leva | Livro | Uma rotina pequena ligada à meta | Agendado |
 | 41 | Essencialismo, de Greg McKeown: o que você precisa parar de fazer | Livro | Lista do que cortar esta semana | Agendado |
-| 42 | O Homem Mais Rico da Babilônia, de George S. Clason: guarde antes de gastar | Livro | Regra simples para começar a reserva do negócio | Em validação |
+| 42 | O Homem Mais Rico da Babilônia, de George S. Clason: guarde antes de gastar | Livro | Regra simples para começar a reserva do negócio | Agendado |
 | 43 | Os 7 Hábitos, de Stephen R. Covey: comece pelo fim | Livro | Descrição de como o negócio deve estar em dezembro | Agendado |
 | 44 | 5 tarefas em que a IA pode ajudar o empresário hoje | IA | Cinco pedidos prontos para copiar | Agendado |
 | 45 | Como pedir para a IA e receber uma resposta melhor | IA | Modelo de pedido para preencher | Agendado |
@@ -90,7 +90,7 @@ Propostos em 23/12/2026 para cobrir o período até 05/02/2027 sem repetir tema.
 | 52 | Como Fazer Amigos e Influenciar Pessoas: o cliente quer ser ouvido | Livro, de Dale Carnegie | 3 perguntas para ouvir melhor o cliente | Proposto |
 | 53 | Faltou luz, internet ou fornecedor. E agora? | Continuidade | Alternativa para cada falta que pode parar o negócio | Proposto |
 | 54 | O cliente comprou no Natal. Como fazer ele voltar em janeiro? | Vendas | Mensagem pronta e prazo para o retorno | Agendado |
-| 55 | Curiosidade: por que a IA responde diferente a cada vez? | IA | Como pedir de novo e comparar respostas | Em validação |
+| 55 | Curiosidade: por que a IA responde diferente a cada vez? | IA | Como pedir de novo e comparar respostas | Agendado |
 | 56 | O que a IA não faz pelo empresário | IA | Divisão entre o que delegar e o que decidir | Proposto |
 
 **Em reserva:** 10, O que não pode faltar em um orçamento (parecido com o 08), e 13, Perdão de dívidas do MEI (mais notícia do que gestão).
@@ -915,7 +915,7 @@ Os temas 01, 02 e 03 têm prazo: perdem força depois de janeiro de 2027.
 
 ## 34 · Você tem 10 prioridades? Então não tem nenhuma
 
-**Situação:** arte em validação · **Slides:** 7 · **Data:** 19/01/2027, 17h no Acre
+**Situação:** aprovado em 23/12/2026 e agendado · **Slides:** 7 · **Data:** 19/01/2027, 17h no Acre
 
 1. Você tem 10 prioridades? · ENTÃO NÃO TEM NENHUMA · Use este filtro e escolha 3 para os próximos 90 dias.
 2. Tudo é urgente, nada termina · Dez assuntos dividem o mesmo dia, o mesmo dinheiro e a mesma pessoa: você. · Prioridade é o que você faz antes do resto. Para existir, outra coisa precisa esperar.
@@ -943,7 +943,7 @@ Os temas 01, 02 e 03 têm prazo: perdem força depois de janeiro de 2027.
 
 ## 42 · O Homem Mais Rico da Babilônia: guarde antes de gastar
 
-**Situação:** arte em validação · **Slides:** 7 · **Data:** 20/01/2027, 17h no Acre
+**Situação:** aprovado em 23/12/2026 e agendado · **Slides:** 7 · **Data:** 20/01/2027, 17h no Acre
 
 1. Empresário, antes de gastar, · GUARDE · Uma lição do livro O Homem Mais Rico da Babilônia, de George S. Clason
 2. A lição do livro · Uma parte de tudo o que você ganha deve ficar com você. · Clason sugere guardar pelo menos um décimo, antes de gastar com o resto. · Quem espera sobrar no fim do mês costuma descobrir que não sobrou.
@@ -974,7 +974,7 @@ Os temas 01, 02 e 03 têm prazo: perdem força depois de janeiro de 2027.
 
 ## 31 · Conheça o seu negócio em 4 perguntas (análise SWOT)
 
-**Situação:** arte em validação · **Slides:** 7 · **Data:** 21/01/2027, 17h no Acre
+**Situação:** aprovado em 23/12/2026 e agendado · **Slides:** 7 · **Data:** 21/01/2027, 17h no Acre
 
 1. Conheça o seu negócio em · 4 PERGUNTAS · Forças, fraquezas, oportunidades e ameaças: a análise SWOT de um jeito simples.
 2. Antes de planejar, olhe em volta · Dentro do negócio: Forças e fraquezas: você pode mudar · Fora do negócio: Oportunidades e ameaças: você pode se preparar · Pegue uma folha e divida em 4 partes.
@@ -1003,7 +1003,7 @@ Os temas 01, 02 e 03 têm prazo: perdem força depois de janeiro de 2027.
 
 ## 06 · Quanto você precisa vender por dia para pagar as contas?
 
-**Situação:** arte em validação · **Slides:** 7 · **Data:** 22/01/2027, 17h no Acre
+**Situação:** aprovado em 23/12/2026 e agendado · **Slides:** 7 · **Data:** 22/01/2027, 17h no Acre
 
 1. Para pagar as contas, · QUANTO POR DIA? · Descubra a venda mínima do seu negócio.
 2. Dia cheio não é dia pago · Vender muito dá a sensação de que está tudo bem. · Mas existe um número que mostra se o dia ajudou a pagar as contas. Ele se chama ponto de equilíbrio. · Abaixo dele, falta. Acima dele, começa o lucro.
@@ -1033,7 +1033,7 @@ Os temas 01, 02 e 03 têm prazo: perdem força depois de janeiro de 2027.
 
 ## 24 · Vale a pena pegar esse empréstimo?
 
-**Situação:** arte em validação · **Slides:** 7 · **Data:** 23/01/2027, 17h no Acre
+**Situação:** aprovado em 23/12/2026 e agendado · **Slides:** 7 · **Data:** 23/01/2027, 17h no Acre
 
 1. Vale a pena pegar esse · EMPRÉS- TIMO? · Faça 3 contas antes de assinar.
 2. Primeiro: para que é o dinheiro? · Pode fazer sentido: Comprar algo que aumenta a venda ou reduz o gasto · Sinal de alerta: Cobrir todo mês a falta de caixa · Se falta dinheiro todo mês, o empréstimo adia o problema e aumenta a conta.
@@ -1062,7 +1062,7 @@ Os temas 01, 02 e 03 têm prazo: perdem força depois de janeiro de 2027.
 
 ## 55 · Por que a IA responde diferente a cada vez?
 
-**Situação:** arte em validação · **Slides:** 7 · **Data:** 24/01/2027, 17h no Acre
+**Situação:** aprovado em 23/12/2026 e agendado · **Slides:** 7 · **Data:** 24/01/2027, 17h no Acre
 
 1. Mesma pergunta, · OUTRA RESPOSTA · Por que a IA muda e como o empresário pode aproveitar isso.
 2. A curiosidade: ela escolhe palavras · A IA de texto escreve aos poucos. A cada passo, calcula quais palavras combinam melhor e escolhe uma. · Como há várias opções boas e um pouco de sorteio, o caminho pode mudar.
@@ -1090,7 +1090,7 @@ Os temas 01, 02 e 03 têm prazo: perdem força depois de janeiro de 2027.
 
 ## 39 · O mês foi difícil. Como falar de dinheiro em casa?
 
-**Situação:** arte em validação · **Slides:** 7 · **Data:** 25/01/2027, 17h no Acre
+**Situação:** aprovado em 23/12/2026 e agendado · **Slides:** 7 · **Data:** 25/01/2027, 17h no Acre
 
 1. O mês foi difícil. · COMO FALAR EM CASA? · Uma conversa com 3 números e 1 combinado.
 2. Esconder pesa mais · Quem mora com você percebe a preocupação, mesmo sem saber o motivo. · Sem a verdade, a família mantém os gastos e imagina o pior. · Conversar não resolve a conta sozinho, mas permite decidir juntos.
