@@ -1,7 +1,7 @@
 # Carrosséis: temas e roteiros
 
 **Atualizado em:** 23/12/2026
-**Situação:** artes dos temas 01, 02 e 03 em validação por Marcelo Sampaio. Demais temas propostos.
+**Situação:** carrosséis de 23/12/2026 a 04/01/2027 aprovados e agendados. A coluna Situação mostra cada tema.
 **Regras:** [Padrão de produção dos carrosséis](PADRAO_CARROSSEIS.md) · **Datas:** [Calendário dos carrosséis](CALENDARIO_CARROSSEIS.md)
 
 ## Temas
@@ -10,7 +10,7 @@ Cada tema entrega uma ferramenta: algo que o MEI preenche, calcula ou decide na 
 
 | Nº | Tema | Área de gestão | O que o MEI leva | Situação |
 |---|---|---|---|---|
-| 01 | O limite do MEI mudou. Quanto o seu negócio ainda pode crescer? | Planejamento | Conta do espaço para crescer e meta de vendas | Em validação |
+| 01 | O limite do MEI mudou. Quanto o seu negócio ainda pode crescer? | Planejamento | Conta do espaço para crescer e meta de vendas | Agendado |
 | 02 | 3 datas que o MEI não pode esquecer em 2027 | Organização | Rotina semanal e mensal de controle | Em validação |
 | 03 | Passei de R$ 81 mil em 2026. Vou perder o MEI? | Finanças e riscos | Faixa em que está e pontos de atenção para 2027 | Em validação |
 | 04 | Quanto vale a sua hora de trabalho? | Finanças | Cálculo do valor da hora | Proposto |
@@ -33,15 +33,15 @@ Propostos em 23/12/2026, sem roteiro nem arte. A crença da 10Passos é que o em
 | Nº | Tema | De onde vem | O que o MEI leva | Situação |
 |---|---|---|---|---|
 | 18 | Seu negócio sustenta a sua família ou a sua família sustenta o negócio? | Crença: famílias | Conta para separar o dinheiro e definir quanto retirar por mês | Agendado |
-| 19 | O que você quer que o seu negócio mude na sua vida? | Propósito: transformar vidas | Uma frase com o seu motivo e uma meta ligada a ele | Em validação |
+| 19 | O que você quer que o seu negócio mude na sua vida? | Propósito: transformar vidas | Uma frase com o seu motivo e uma meta ligada a ele | Agendado |
 | 20 | Quem do seu bairro cresce junto com você? | Crença: comunidades | Lista de fornecedores e parceiros locais para procurar | Proposto |
 | 21 | Dá para tirar folga sendo dono do negócio? | Propósito: transformar vidas | Semana planejada com um dia de descanso e aviso aos clientes | Proposto |
-| 22 | 5 números que todo empresário precisa saber | Crença: clareza | Ficha com vendas, custos, lucro, contas a pagar e reserva | Em validação |
+| 22 | 5 números que todo empresário precisa saber | Crença: clareza | Ficha com vendas, custos, lucro, contas a pagar e reserva | Agendado |
 | 23 | Antes de dizer sim, faça estas 4 perguntas | Princípio: autonomia | Roteiro de decisão para desconto, compra e encomenda grande | Proposto |
 | 24 | Vale a pena pegar esse empréstimo? | Missão: autonomia | Conta da parcela contra o que sobra no mês | Proposto |
 | 25 | Seu negócio só funciona na sua cabeça? | Missão: produtividade | Passo a passo de uma tarefa, para outra pessoa conseguir fazer | Proposto |
 | 26 | Vender mais pode quebrar o seu negócio? | Missão: crescimento sustentável | Teste de dinheiro, tempo e capacidade antes de crescer | Proposto |
-| 27 | E se o seu maior cliente sumir amanhã? | Crença: lidar com riscos | Conta de quanto da venda depende de um só cliente ou aplicativo | Em validação |
+| 27 | E se o seu maior cliente sumir amanhã? | Crença: lidar com riscos | Conta de quanto da venda depende de um só cliente ou aplicativo | Agendado |
 | 28 | Se você perder o celular hoje, o negócio continua? | Princípio: segurança e privacidade | Lista de cópias, senhas e cuidado com os dados dos clientes | Proposto |
 | 29 | Prometeram dinheiro fácil? Peça as provas | Princípio: responsabilidade com evidências | 5 perguntas antes de pagar por curso, mentoria ou sistema | Proposto |
 
@@ -71,9 +71,9 @@ Propostos em 23/12/2026 para atender à [grade semanal](CALENDARIO_CARROSSEIS.md
 | 40 | Hábitos Atômicos, de James Clear: a meta aponta, a rotina leva | Livro | Uma rotina pequena ligada à meta | Agendado |
 | 41 | Essencialismo, de Greg McKeown: o que você precisa parar de fazer | Livro | Lista do que cortar esta semana | Proposto |
 | 42 | O Homem Mais Rico da Babilônia, de George S. Clason: guarde antes de gastar | Livro | Regra simples para começar a reserva do negócio | Proposto |
-| 43 | Os 7 Hábitos, de Stephen R. Covey: comece pelo fim | Livro | Descrição de como o negócio deve estar em dezembro | Em validação |
+| 43 | Os 7 Hábitos, de Stephen R. Covey: comece pelo fim | Livro | Descrição de como o negócio deve estar em dezembro | Agendado |
 | 44 | 5 tarefas em que a IA pode ajudar o empresário hoje | IA | Cinco pedidos prontos para copiar | Agendado |
-| 45 | Como pedir para a IA e receber uma resposta melhor | IA | Modelo de pedido para preencher | Em validação |
+| 45 | Como pedir para a IA e receber uma resposta melhor | IA | Modelo de pedido para preencher | Agendado |
 | 46 | O que você nunca deve colocar na IA | IA | Lista de dados que não se compartilha | Proposto |
 | 47 | A IA erra com confiança: 4 conferências antes de usar | IA | Lista de conferência da resposta | Proposto |
 
@@ -83,7 +83,7 @@ Propostos em 23/12/2026 para cobrir o período até 05/02/2027 sem repetir tema.
 
 | Nº | Tema | Assunto | O que o empresário leva | Situação |
 |---|---|---|---|---|
-| 48 | Feche o ano em 30 minutos: o que guardar, cortar e começar | Organização | Lista de fechamento do ano para preencher | Em validação |
+| 48 | Feche o ano em 30 minutos: o que guardar, cortar e começar | Organização | Lista de fechamento do ano para preencher | Agendado |
 | 49 | Se você faltar, sua família sabe cuidar do negócio? | Família | Ficha com contatos, contas e tarefas essenciais | Proposto |
 | 50 | Comece pelo Porquê: por que o cliente deveria escolher você? | Livro, de Simon Sinek | Uma frase que explica por que o negócio existe | Proposto |
 | 51 | A Startup Enxuta: teste pequeno antes de gastar muito | Livro, de Eric Ries | Teste simples de uma ideia, com prazo e limite de gasto | Proposto |
@@ -99,7 +99,7 @@ Os temas 01, 02 e 03 têm prazo: perdem força depois de janeiro de 2027.
 
 ## 01 · O limite do MEI mudou. Quanto o seu negócio ainda pode crescer?
 
-**Situação:** arte em validação · **Slides:** 7
+**Situação:** aprovado em 23/12/2026 e agendado · **Slides:** 7
 
 1. **Capa:** O limite do MEI mudou para 110 mil. Quanto o seu negócio ainda pode crescer?
 2. Quanto o MEI pode faturar por ano: R$ 81 mil em 2026, **R$ 110 mil** em 2027 e **R$ 140 mil** em 2028. Regra geral: o MEI caminhoneiro tem limite próprio.
@@ -389,7 +389,7 @@ Os temas 01, 02 e 03 têm prazo: perdem força depois de janeiro de 2027.
 
 ## 48 · Feche o ano em 30 minutos: o que guardar, cortar e começar
 
-**Situação:** arte em validação · **Slides:** 7 · **Data:** 29/12/2026, 17h no Acre
+**Situação:** aprovado em 23/12/2026 e agendado · **Slides:** 7 · **Data:** 29/12/2026, 17h no Acre
 
 1. Empresário, feche o ano em · 30 MINUTOS · Decida o que guardar, o que cortar e o que começar em 2027.
 2. Pegue uma folha e faça 3 listas · Guardar: O que deu certo e merece continuar · Cortar: O que tomou tempo ou dinheiro sem dar retorno · Começar: Uma mudança para fazer em janeiro · São 10 minutos para cada lista.
@@ -416,7 +416,7 @@ Os temas 01, 02 e 03 têm prazo: perdem força depois de janeiro de 2027.
 
 ## 43 · Os 7 Hábitos: comece pelo fim
 
-**Situação:** arte em validação · **Slides:** 7 · **Data:** 30/12/2026, 17h no Acre
+**Situação:** aprovado em 23/12/2026 e agendado · **Slides:** 7 · **Data:** 30/12/2026, 17h no Acre
 
 1. Antes de correr em 2027, · COMECE PELO FIM · Uma lição do livro Os 7 Hábitos das Pessoas Altamente Eficazes, de Stephen R. Covey
 2. Primeiro na cabeça, depois na prática · O segundo hábito do livro é começar com o fim em mente. · É como construir uma casa: a planta vem antes do tijolo. · No negócio, é saber aonde você quer chegar antes de encher a agenda.
@@ -444,7 +444,7 @@ Os temas 01, 02 e 03 têm prazo: perdem força depois de janeiro de 2027.
 
 ## 27 · E se o seu maior cliente sumir amanhã?
 
-**Situação:** arte em validação · **Slides:** 7 · **Data:** 31/12/2026, 17h no Acre
+**Situação:** aprovado em 23/12/2026 e agendado · **Slides:** 7 · **Data:** 31/12/2026, 17h no Acre
 
 1. E se o seu maior cliente · SUMIR AMANHÃ? · Descubra o tamanho desse risco em uma conta simples.
 2. Quando tudo vem de um lugar só · Um cliente grande é ótimo. O risco é o negócio depender dele para pagar as contas. · Vale também para: · Um só aplicativo de entrega · Uma só rede social · Um só fornecedor
@@ -475,7 +475,7 @@ Os temas 01, 02 e 03 têm prazo: perdem força depois de janeiro de 2027.
 
 ## 22 · 5 números que todo empresário precisa saber
 
-**Situação:** arte em validação · **Slides:** 7 · **Data:** 02/01/2027, 17h no Acre
+**Situação:** aprovado em 23/12/2026 e agendado · **Slides:** 7 · **Data:** 02/01/2027, 17h no Acre
 
 1. Empresário, você sabe estes · 5 NÚMEROS · do seu negócio sem procurar?
 2. O que entra e sai · 1. Quanto você vendeu: Todas as vendas do mês, à vista e a prazo · 2. Quanto gastou para vender: Mercadoria, ingrediente, embalagem e taxa · 3. Quanto custa manter o negócio: Aluguel, luz, internet, impostos e a sua retirada
@@ -505,7 +505,7 @@ Os temas 01, 02 e 03 têm prazo: perdem força depois de janeiro de 2027.
 
 ## 45 · Como pedir para a IA e receber uma resposta melhor
 
-**Situação:** arte em validação · **Slides:** 7 · **Data:** 03/01/2027, 17h no Acre
+**Situação:** aprovado em 23/12/2026 e agendado · **Slides:** 7 · **Data:** 03/01/2027, 17h no Acre
 
 1. A resposta da IA veio ruim? · MUDE O PEDIDO · Um modelo simples para o empresário usar todos os dias.
 2. Compare os pedidos · Pedido fraco: "Faça um post para a minha loja." · Pedido melhor: "Faça um post curto para o Instagram sobre bolo de pote, para mães que compram no fim de semana. Termine com um convite para pedir por mensagem." · A IA não conhece o seu negócio. Conte para ela.
@@ -535,7 +535,7 @@ Os temas 01, 02 e 03 têm prazo: perdem força depois de janeiro de 2027.
 
 ## 19 · O que você quer que o seu negócio mude na sua vida em 2027?
 
-**Situação:** arte em validação · **Slides:** 7 · **Data:** 04/01/2027, 17h no Acre
+**Situação:** aprovado em 23/12/2026 e agendado · **Slides:** 7 · **Data:** 04/01/2027, 17h no Acre
 
 1. O que você quer que o seu negócio · MUDE NA SUA VIDA? · Pense nisso antes de definir as metas de 2027.
 2. Vender mais. Para quê? · Meta de venda diz quanto. Ela não diz por que vale o esforço. · Quando o motivo está claro, fica mais fácil escolher o que fazer, o que recusar e quando descansar.
