@@ -1,7 +1,7 @@
 # Carrosséis: temas e roteiros
 
 **Atualizado em:** 23/12/2026
-**Situação:** carrosséis de 23/12/2026 a 04/01/2027 aprovados e agendados. A coluna Situação mostra cada tema.
+**Situação:** carrosséis de 23/12/2026 a 11/01/2027 aprovados e agendados, menos o de 09/01. A coluna Situação mostra cada tema.
 **Regras:** [Padrão de produção dos carrosséis](PADRAO_CARROSSEIS.md) · **Datas:** [Calendário dos carrosséis](CALENDARIO_CARROSSEIS.md)
 
 ## Temas
@@ -11,7 +11,7 @@ Cada tema entrega uma ferramenta: algo que o MEI preenche, calcula ou decide na 
 | Nº | Tema | Área de gestão | O que o MEI leva | Situação |
 |---|---|---|---|---|
 | 01 | O limite do MEI mudou. Quanto o seu negócio ainda pode crescer? | Planejamento | Conta do espaço para crescer e meta de vendas | Agendado |
-| 02 | 3 datas que o MEI não pode esquecer em 2027 | Organização | Rotina semanal e mensal de controle | Em validação |
+| 02 | 3 datas que o MEI não pode esquecer em 2027 | Organização | Rotina semanal e mensal de controle | Agendado |
 | 03 | Passei de R$ 81 mil em 2026. Vou perder o MEI? | Finanças e riscos | Faixa em que está e pontos de atenção para 2027 | Em validação |
 | 04 | Quanto vale a sua hora de trabalho? | Finanças | Cálculo do valor da hora | Proposto |
 | 05 | Faturamento não é lucro: para onde foi o dinheiro? | Finanças | Conta do lucro do mês | Agendado |
@@ -24,7 +24,7 @@ Cada tema entrega uma ferramenta: algo que o MEI preenche, calcula ou decide na 
 | 14 | Como está a saúde do seu negócio? | Diagnóstico | Autoavaliação com nota e 3 prioridades | Proposto |
 | 15 | Seu produto mais vendido é o que dá mais lucro? | Produtos e serviços | Comparação de lucro por produto | Proposto |
 | 16 | Tire uma melhoria do papel em 4 semanas | Projetos | Mini plano com etapa, prazo e responsável | Proposto |
-| 17 | E se você precisar parar por uma semana? | Continuidade | Plano de emergência de uma página | Em validação |
+| 17 | E se você precisar parar por uma semana? | Continuidade | Plano de emergência de uma página | Agendado |
 
 ### Temas novos, a partir da crença, do propósito e da missão
 
@@ -53,7 +53,7 @@ Propostos em 23/12/2026, a pedido de Marcelo Sampaio, sem roteiro nem arte. Segu
 |---|---|---|---|---|
 | 30 | Planejamento estratégico não é coisa de empresa grande | Começar | Plano de uma página: onde estou, aonde quero ir e o que faço primeiro | Agendado |
 | 31 | Forças, fraquezas, oportunidades e ameaças do seu negócio | Diagnóstico | Análise SWOT com 4 perguntas simples | Proposto |
-| 32 | "Quero vender mais" não é meta | Metas | Modelo de meta com número, prazo e motivo | Em validação |
+| 32 | "Quero vender mais" não é meta | Metas | Modelo de meta com número, prazo e motivo | Agendado |
 | 33 | Sua meta do ano cabe nesta semana? | Metas | Conta que divide a meta do ano em mês, semana e dia | Proposto |
 | 34 | Você tem 10 prioridades? Então não tem nenhuma | Prioridades | Filtro para escolher 3 prioridades para 90 dias | Proposto |
 | 35 | Disciplina não é força de vontade, é rotina | Execução | Rotina com dia, hora e tarefa pequena, para marcar o que cumpriu | Proposto |
@@ -66,15 +66,15 @@ Propostos em 23/12/2026 para atender à [grade semanal](CALENDARIO_CARROSSEIS.md
 
 | Nº | Tema | Assunto | O que o MEI leva | Situação |
 |---|---|---|---|---|
-| 38 | A família ajuda no negócio? Combine estas 4 coisas | Família | Acordo de tarefas, horários, pagamento e decisões | Em validação |
+| 38 | A família ajuda no negócio? Combine estas 4 coisas | Família | Acordo de tarefas, horários, pagamento e decisões | Agendado |
 | 39 | O mês foi difícil. Como falar de dinheiro em casa? | Família | Roteiro de conversa com três números e um combinado | Proposto |
 | 40 | Hábitos Atômicos, de James Clear: a meta aponta, a rotina leva | Livro | Uma rotina pequena ligada à meta | Agendado |
-| 41 | Essencialismo, de Greg McKeown: o que você precisa parar de fazer | Livro | Lista do que cortar esta semana | Em validação |
+| 41 | Essencialismo, de Greg McKeown: o que você precisa parar de fazer | Livro | Lista do que cortar esta semana | Agendado |
 | 42 | O Homem Mais Rico da Babilônia, de George S. Clason: guarde antes de gastar | Livro | Regra simples para começar a reserva do negócio | Proposto |
 | 43 | Os 7 Hábitos, de Stephen R. Covey: comece pelo fim | Livro | Descrição de como o negócio deve estar em dezembro | Agendado |
 | 44 | 5 tarefas em que a IA pode ajudar o empresário hoje | IA | Cinco pedidos prontos para copiar | Agendado |
 | 45 | Como pedir para a IA e receber uma resposta melhor | IA | Modelo de pedido para preencher | Agendado |
-| 46 | O que você nunca deve colocar na IA | IA | Lista de dados que não se compartilha | Em validação |
+| 46 | O que você nunca deve colocar na IA | IA | Lista de dados que não se compartilha | Agendado |
 | 47 | A IA erra com confiança: 4 conferências antes de usar | IA | Lista de conferência da resposta | Proposto |
 
 ### Complemento do calendário
@@ -140,7 +140,7 @@ Os temas 01, 02 e 03 têm prazo: perdem força depois de janeiro de 2027.
 
 ## 02 · Calendário do MEI 2027
 
-**Situação:** arte em validação · **Slides:** 6
+**Situação:** aprovado em 23/12/2026 e agendado · **Slides:** 6
 
 1. **Capa:** 3 datas que o MEI não pode esquecer em 2027: 20/01, 29/01 e 31/05.
 2. **20 de janeiro:** pagar o DAS de dezembro. DAS é a guia mensal do MEI. Você paga mesmo se não vendeu nada no mês. Depois, ela se repete todo dia 20.
@@ -563,7 +563,7 @@ Os temas 01, 02 e 03 têm prazo: perdem força depois de janeiro de 2027.
 
 ## 41 · Essencialismo: o que você precisa parar de fazer
 
-**Situação:** arte em validação · **Slides:** 7 · **Data:** 06/01/2027, 17h no Acre
+**Situação:** aprovado em 23/12/2026 e agendado · **Slides:** 7 · **Data:** 06/01/2027, 17h no Acre
 
 1. Empresário, o que você precisa · PARAR DE FAZER? · Uma lição do livro Essencialismo, de Greg McKeown
 2. Fazer menos, porém melhor · O livro defende que poucas coisas são essenciais e que a maioria pode esperar ou sair. · Quem tenta fazer tudo acaba avançando pouco em tudo. · No negócio, isso aparece no fim do dia: cansaço grande, resultado pequeno.
@@ -591,7 +591,7 @@ Os temas 01, 02 e 03 têm prazo: perdem força depois de janeiro de 2027.
 
 ## 17 · E se você precisar parar por uma semana?
 
-**Situação:** arte em validação · **Slides:** 7 · **Data:** 07/01/2027, 17h no Acre
+**Situação:** aprovado em 23/12/2026 e agendado · **Slides:** 7 · **Data:** 07/01/2027, 17h no Acre
 
 1. E se você precisar · PARAR POR 1 SEMANA? · Doença, viagem ou família: monte um plano antes de precisar.
 2. Se tudo depende de você, o negócio para junto · Continuidade é manter o essencial funcionando quando algo sai do normal. · Não precisa de um documento longo. Uma página já ajuda.
@@ -619,7 +619,7 @@ Os temas 01, 02 e 03 têm prazo: perdem força depois de janeiro de 2027.
 
 ## 32 · "Quero vender mais" não é meta
 
-**Situação:** arte em validação · **Slides:** 7 · **Data:** 08/01/2027, 17h no Acre
+**Situação:** aprovado em 23/12/2026 e agendado · **Slides:** 7 · **Data:** 08/01/2027, 17h no Acre
 
 1. "Quero vender mais" · NÃO É META · É um desejo. Veja como transformar em meta.
 2. Meta responde a 4 perguntas · Quanto? · Até quando? · Como vou chegar lá? · Quando vou conferir? · Se faltar uma resposta, fica difícil saber se você está perto ou longe.
@@ -649,7 +649,7 @@ Os temas 01, 02 e 03 têm prazo: perdem força depois de janeiro de 2027.
 
 ## 46 · O que nunca colocar na IA
 
-**Situação:** arte em validação · **Slides:** 7 · **Data:** 10/01/2027, 17h no Acre
+**Situação:** aprovado em 23/12/2026 e agendado · **Slides:** 7 · **Data:** 10/01/2027, 17h no Acre
 
 1. Empresário, antes de colar na IA, · PARE E OLHE · Algumas informações não devem sair do seu negócio.
 2. O que você não deve colar · Senhas e códigos de acesso · Dados de cartão e de conta · CPF, endereço e telefone de clientes · Dados de saúde ou documentos de pessoas · Contratos e informações sigilosas
@@ -679,7 +679,7 @@ Os temas 01, 02 e 03 têm prazo: perdem força depois de janeiro de 2027.
 
 ## 38 · A família ajuda no negócio? Combine 4 coisas
 
-**Situação:** arte em validação · **Slides:** 7 · **Data:** 11/01/2027, 17h no Acre
+**Situação:** aprovado em 23/12/2026 e agendado · **Slides:** 7 · **Data:** 11/01/2027, 17h no Acre
 
 1. A família ajuda no negócio? · COMBINE 4 COISAS · Acordo claro protege a empresa e a convivência.
 2. "Depois a gente vê" vira problema · Quando nada é combinado, cada um imagina uma coisa. · Um acha que está ajudando · O outro acha que é obrigação · E ninguém fala de dinheiro · Uma conversa curta evita uma mágoa longa.

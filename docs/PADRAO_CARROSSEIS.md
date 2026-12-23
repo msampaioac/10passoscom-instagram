@@ -3,7 +3,7 @@
 **Versão:** 1.2 · 23/12/2026
 **Perfil:** @10passoscom
 **Público:** microempreendedores individuais (MEI).
-**Situação:** carrosséis de 23/12/2026 a 04/01/2027 aprovados e agendados; 02 e 03 em validação.
+**Situação:** carrosséis de 23/12/2026 a 11/01/2027 aprovados e agendados, menos o de 09/01; 03 aguarda a conferência de um contador.
 
 ## 1. O que todo carrossel precisa ter
 
