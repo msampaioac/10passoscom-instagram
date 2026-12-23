@@ -29,9 +29,9 @@ Os temas 01, 02 e 03 têm prazo: perdem força depois de janeiro de 2027.
 **Situação:** arte em validação · **Slides:** 7
 
 1. **Capa:** O limite do MEI mudou para 110 mil. Você já sabe o que fazer em janeiro?
-2. Quanto o MEI pode faturar por ano: R$ 81 mil em 2026, **R$ 110 mil** em 2027 e **R$ 140 mil** em 2028.
+2. Quanto o MEI pode faturar por ano: R$ 81 mil em 2026, **R$ 110 mil** em 2027 e **R$ 140 mil** em 2028. Regra geral: o MEI caminhoneiro tem limite próprio.
 3. Em 2027, isso dá em média **R$ 9.166 por mês**. Um mês pode passar desse valor. O que conta é a soma do ano. Para quem abriu no meio do ano, o limite é proporcional.
-4. Agora o MEI pode ter **até dois empregados**. Antes era só um. Cada empregado recebe pelo menos o salário mínimo ou o piso da categoria.
+4. Em 2027, o MEI pode ter **até dois empregados**. Até 2026, era só um. Cada empregado recebe um salário mínimo ou o piso da categoria.
 5. Cuidado: o limite conta **tudo o que entra**, não o lucro. Exemplo: vendeu R$ 100, gastou R$ 60, sobraram R$ 40. Contam R$ 100.
 6. O que fazer em janeiro:
    - Some tudo o que você faturou em 2026.
@@ -56,6 +56,7 @@ Os temas 01, 02 e 03 têm prazo: perdem força depois de janeiro de 2027.
 
 **Fontes, consultadas em 23/12/2026:**
 
+- [Lei Complementar nº 238/2026, Planalto](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp238.htm) (limites, empregados e datas de início)
 - [Senado Notícias, 21/10/2026](https://www12.senado.leg.br/noticias/materias/2026/10/21/nova-lei-amplia-limite-de-faturamento-do-mei-e-preve-perdao-de-dividas)
 - [Ministério do Empreendedorismo: Teto do MEI](https://www.gov.br/memp/pt-br/prospera-mei/teto-do-mei)
 - [Ministério do Empreendedorismo: prazos de janeiro, 17/12/2026](https://www.gov.br/memp/pt-br/assuntos/noticias/meis-e-pequenos-negocios-devem-ficar-atentos-aos-prazos-de-janeiro)
@@ -77,7 +78,7 @@ Os temas 01, 02 e 03 têm prazo: perdem força depois de janeiro de 2027.
 >
 > Anote as três datas:
 > 📅 20/01: DAS de dezembro.
-> 📅 4 a 29/01: pedido para entrar ou voltar ao MEI, só para quem está fora dele.
+> 📅 4 a 29/01: pedido para entrar ou voltar ao MEI, só para quem está fora dele. As pendências também precisam ser resolvidas até 29/01.
 > 📅 31/05: declaração anual (DASN-Simei), com o faturamento de 2026.
 >
 > Exercício prático:
@@ -128,6 +129,6 @@ Os temas 01, 02 e 03 têm prazo: perdem força depois de janeiro de 2027.
 >
 > #MEI #LimiteMEI #SimplesNacional #GestaoFinanceira #Microempresa
 
-**Fontes, consultadas em 23/12/2026:** as mesmas do tema 02. O efeito retroativo e o imposto sobre o excesso vêm do Perguntas e Respostas da Receita, que é anterior à Lei Complementar nº 238/2026.
+**Fontes, consultadas em 23/12/2026:** as mesmas do tema 02. O efeito retroativo e o imposto sobre o excesso vêm do Perguntas e Respostas e do [Manual do Desenquadramento](https://www8.receita.fazenda.gov.br/SimplesNacional/Arquivos/manual/MANUAL_DESENQUADRAMENTO_SIMEI.pdf) da Receita, ambos de abril de 2025, anteriores à Lei Complementar nº 238/2026.
 
 **Conferir antes de publicar:** pedir a um contador que valide as três faixas, porque a orientação da Receita consultada é de abril de 2025.
