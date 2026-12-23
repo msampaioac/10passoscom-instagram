@@ -1,9 +1,9 @@
 # Padrão de produção dos carrosséis
 
-**Versão:** 1.0 · 23/12/2026
+**Versão:** 1.1 · 23/12/2026
 **Perfil:** @10passoscom
 **Público:** microempreendedores individuais (MEI).
-**Situação:** etapa de temas e roteiros. Nenhuma arte produzida e nenhum carrossel agendado.
+**Situação:** carrosséis 01, 02 e 03 em validação. Nenhum carrossel agendado.
 
 ## 1. O que todo carrossel precisa ter
 
@@ -14,7 +14,23 @@ Definido por Marcelo Sampaio em 23/12/2026:
 - **Descrição instrutiva e educativa** no post.
 - **5 hashtags**.
 
-## 2. Estrutura dos slides (proposta)
+## 2. Missão e propósito
+
+Pedido de Marcelo Sampaio em 23/12/2026: os carrosséis devem atender à missão e ao propósito da 10Passos.com e entregar valor real para o MEI.
+
+- **Propósito:** transformar vidas e negócios por meio do fortalecimento da gestão empresarial.
+- **Missão:** fortalecer a capacidade de gestão dos empreendedores por meio de conhecimento, orientação e tecnologia acessível, promovendo autonomia, produtividade e crescimento sustentável.
+
+Um tema só segue para roteiro se responder "sim" às quatro perguntas:
+
+1. **Resolve** uma dificuldade real de quem administra o negócio sozinho?
+2. **Ensina** a planejar, acompanhar, proteger ou executar, em vez de só informar?
+3. **Entrega** uma ferramenta que o MEI usa na hora: conta, lista, rotina, mensagem ou plano?
+4. **Dá autonomia**, deixando a decisão com o empreendedor, sem prometer resultado?
+
+Notícia ou regra nova só vira carrossel quando leva a uma decisão de gestão. Para os exemplos, usar de preferência a Marmitaria Sabor Caseiro, empresa fictícia do segmento de alimentação, sempre identificada como fictícia.
+
+## 3. Estrutura dos slides (proposta)
 
 | Slide | Função |
 |---|---|
@@ -26,7 +42,7 @@ Definido por Marcelo Sampaio em 23/12/2026:
 
 Com 5 ou 6 slides, reduzir a explicação e manter a capa, a parte prática e a chamada final.
 
-## 3. Texto
+## 4. Texto
 
 - Uma ideia por slide, em frases curtas e palavras do dia a dia.
 - Explicar siglas e termos técnicos na primeira vez que aparecem.
@@ -34,7 +50,7 @@ Com 5 ou 6 slides, reduzir a explicação e manter a capa, a parte prática e a 
 - Não prometer resultado, não inventar dado ou depoimento e não criar falsa urgência.
 - Antes de escrever, comparar com a agenda e com o [minicurso](MINICURSO_GESTAO_ESTRATEGICA_MEI_20_REELS.md) para não repetir conteúdo.
 
-## 4. Descrição do post
+## 5. Descrição do post
 
 1. Abertura com o tema e por que ele importa.
 2. Explicação curta, que complementa os slides em vez de repeti-los.
@@ -42,13 +58,13 @@ Com 5 ou 6 slides, reduzir a explicação e manter a capa, a parte prática e a 
 4. Pergunta para os comentários.
 5. Exatamente 5 hashtags.
 
-## 5. Fontes
+## 6. Fontes
 
 - Regra, prazo, valor ou estatística só entra com fonte oficial (governo, Senado, Câmara, Receita Federal, IBGE, Sebrae).
 - Registrar o link e a data da consulta no roteiro.
 - Conferir de novo antes de publicar, porque regras e prazos do MEI mudam.
 
-## 6. Visual (proposta)
+## 7. Visual (proposta)
 
 - Artes feitas no Canva, conforme pedido de Marcelo Sampaio.
 - 1080 × 1350 px, o mesmo formato das séries de frases e citações.
@@ -56,7 +72,7 @@ Com 5 ou 6 slides, reduzir a explicação e manter a capa, a parte prática e a 
 - Âmbar como texto só no fundo preto. Vermelho como texto só no fundo branco. No preto, vermelho apenas como faixa com texto branco.
 - `@10passoscom` no topo, como nas outras séries.
 
-## 7. Etapas
+## 8. Etapas
 
 1. Tema aprovado.
 2. Roteiro e descrição aprovados.
@@ -66,6 +82,6 @@ Com 5 ou 6 slides, reduzir a explicação e manter a capa, a parte prática e a 
 
 Não pular etapas.
 
-## 8. Publicação: o que falta
+## 9. Publicação: o que falta
 
 O `publicar.py` atual publica imagem única e vídeo. **Ele ainda não publica carrossel.** Antes de agendar o primeiro, é preciso adaptar e testar o script e, se o horário for novo, ajustar também o `relogio.yml`. Até lá, não incluir carrossel em `agenda.csv`.

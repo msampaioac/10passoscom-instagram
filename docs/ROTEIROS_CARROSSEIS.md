@@ -6,53 +6,63 @@
 
 ## Temas
 
-| Nº | Tema | Grupo | Situação |
-|---|---|---|---|
-| 01 | O que muda para o MEI em 2027 | MEI em 2027 | Em validação |
-| 02 | Calendário do MEI: 20/01, 29/01 e 31/05 | MEI em 2027 | Em validação |
-| 03 | Passei de R$ 81 mil em 2026. E agora? | MEI em 2027 | Em validação |
-| 04 | Quanto vale a sua hora de trabalho? | Dinheiro e preço | Proposto |
-| 05 | Faturamento não é lucro: para onde foi o dinheiro? | Dinheiro e preço | Proposto |
-| 06 | Quanto você precisa vender por dia para pagar as contas? | Dinheiro e preço | Proposto |
-| 07 | Como reajustar o preço sem perder o cliente | Dinheiro e preço | Proposto |
-| 08 | O cliente pediu orçamento e sumiu: o que escrever para ele | Clientes e vendas | Proposto |
-| 09 | Como cobrar um cliente atrasado sem perder a amizade | Clientes e vendas | Proposto |
-| 10 | O que não pode faltar em um orçamento | Clientes e vendas | Proposto |
-| 11 | Caderno, planilha ou sistema: qual serve para você hoje? | Organização e proteção | Proposto |
-| 12 | Golpes contra o MEI: como reconhecer uma cobrança falsa | Organização e proteção | Proposto |
-| 13 | Perdão de dívidas do MEI: quem tem direito e quais são as condições | MEI em 2027 | Proposto |
+Cada tema entrega uma ferramenta: algo que o MEI preenche, calcula ou decide na hora. Critérios no [padrão de produção](PADRAO_CARROSSEIS.md#2-missão-e-propósito).
+
+| Nº | Tema | Área de gestão | O que o MEI leva | Situação |
+|---|---|---|---|---|
+| 01 | O limite do MEI mudou. Quanto o seu negócio ainda pode crescer? | Planejamento | Conta do espaço para crescer e meta de vendas | Em validação |
+| 02 | 3 datas que o MEI não pode esquecer em 2027 | Organização | Rotina semanal e mensal de controle | Em validação |
+| 03 | Passei de R$ 81 mil em 2026. Vou perder o MEI? | Finanças e riscos | Faixa em que está e pontos de atenção para 2027 | Em validação |
+| 04 | Quanto vale a sua hora de trabalho? | Finanças | Cálculo do valor da hora | Proposto |
+| 05 | Faturamento não é lucro: para onde foi o dinheiro? | Finanças | Conta do lucro do mês | Proposto |
+| 06 | Quanto você precisa vender por dia para pagar as contas? | Vendas | Meta diária mínima | Proposto |
+| 07 | Como reajustar o preço sem perder o cliente | Finanças e clientes | Passo a passo e mensagem de aviso | Proposto |
+| 08 | O cliente pediu orçamento e sumiu | Vendas | 3 mensagens prontas de retorno | Proposto |
+| 09 | Como cobrar um cliente atrasado sem perder a amizade | Finanças e clientes | Mensagens de cobrança por etapa | Proposto |
+| 11 | Caderno, planilha ou sistema: qual serve para você hoje? | Processos | Teste rápido de escolha | Proposto |
+| 12 | Golpes contra o MEI: como reconhecer uma cobrança falsa | Riscos | Lista de conferência antes de pagar | Proposto |
+| 14 | Como está a saúde do seu negócio? | Diagnóstico | Autoavaliação com nota e 3 prioridades | Proposto |
+| 15 | Seu produto mais vendido é o que dá mais lucro? | Produtos e serviços | Comparação de lucro por produto | Proposto |
+| 16 | Tire uma melhoria do papel em 4 semanas | Projetos | Mini plano com etapa, prazo e responsável | Proposto |
+| 17 | E se você precisar parar por uma semana? | Continuidade | Plano de emergência de uma página | Proposto |
+
+**Em reserva:** 10, O que não pode faltar em um orçamento (parecido com o 08), e 13, Perdão de dívidas do MEI (mais notícia do que gestão).
 
 Os temas 01, 02 e 03 têm prazo: perdem força depois de janeiro de 2027.
 
-## 01 · O que muda para o MEI em 2027
+## 01 · O limite do MEI mudou. Quanto o seu negócio ainda pode crescer?
 
 **Situação:** arte em validação · **Slides:** 7
 
-1. **Capa:** O limite do MEI mudou para 110 mil. Você já sabe o que fazer em janeiro?
+1. **Capa:** O limite do MEI mudou para 110 mil. Quanto o seu negócio ainda pode crescer?
 2. Quanto o MEI pode faturar por ano: R$ 81 mil em 2026, **R$ 110 mil** em 2027 e **R$ 140 mil** em 2028. Regra geral: o MEI caminhoneiro tem limite próprio.
 3. Em 2027, isso dá em média **R$ 9.166 por mês**. Um mês pode passar desse valor. O que conta é a soma do ano. Para quem abriu no meio do ano, o limite é proporcional.
-4. Em 2027, o MEI pode ter **até dois empregados**. Até 2026, era só um. Cada empregado recebe um salário mínimo ou o piso da categoria.
-5. Cuidado: o limite conta **tudo o que entra**, não o lucro. Exemplo: vendeu R$ 100, gastou R$ 60, sobraram R$ 40. Contam R$ 100.
-6. O que fazer em janeiro:
-   - Some tudo o que você faturou em 2026.
-   - Pague até 20/01 o DAS de dezembro, a guia mensal do MEI.
-   - Faturou entre R$ 97,2 mil e R$ 110 mil em 2026? Peça a volta ao MEI de 4 a 29/01.
-7. Salve para conferir em janeiro. E envie para um amigo que também é MEI. Siga @10passoscom.
+4. Cuidado: o limite conta **tudo o que entra**, não o lucro. Exemplo: vendeu R$ 100, gastou R$ 60, sobraram R$ 40. Contam R$ 100.
+5. Exemplo: a Marmitaria Sabor Caseiro (empresa fictícia) vendeu em média R$ 5.800 por mês em 2026, R$ 69.600 no ano. Limite de R$ 110.000 menos R$ 69.600: **R$ 40.400 de espaço para crescer**, cerca de R$ 3.366 a mais por mês.
+6. Agora faça a sua conta:
+   1. Quanto você vendeu em 2026?
+   2. Quanto falta para chegar a R$ 110 mil?
+   3. Quanto você quer vender por mês em 2027?
+   4. Você consegue atender esses pedidos e ainda ter lucro?
+
+   Essas respostas são a sua primeira meta do ano.
+7. Qual é a sua meta para 2027? Escreva nos comentários e salve este post para refazer a conta todo mês. Siga @10passoscom.
 
 **Descrição:**
 
-> O limite de faturamento do MEI sobe para R$ 110 mil em 2027, conforme a Lei Complementar nº 238/2026. Mais espaço para crescer também pede mais controle.
+> O limite de faturamento do MEI sobe para R$ 110 mil em 2027, conforme a Lei Complementar nº 238/2026. A lei também permite ter até dois empregados. Mas limite não é meta: quem decide quanto crescer é você.
 >
-> Faça este exercício hoje:
+> Faça a sua conta:
 > 1. Some as vendas de cada mês de 2026, sem descontar as despesas.
-> 2. Divida o total por 12 para achar sua média mensal.
-> 3. Compare com R$ 9.166, a média do novo limite.
+> 2. Subtraia o total de R$ 110 mil. Esse é o seu espaço para crescer.
+> 3. Escolha uma meta de vendas por mês que você consiga atender com qualidade.
+> 4. Confira se vender mais também deixa mais lucro. Se cada venda dá pouco retorno, comece pelos custos e pelo preço.
 >
-> Se a sua média está perto desse valor, acompanhe a soma todo mês e converse com um contador antes de chegar ao teto.
+> Depois, compare a meta com as vendas todo fim de mês. É assim que a meta vira gestão.
 >
-> Quanto falta para você chegar ao novo limite? Conte nos comentários.
+> Qual é a sua meta para 2027? Conte nos comentários.
 >
-> #MEI #MEI2027 #Empreendedorismo #GestaoFinanceira #PequenosNegocios
+> #MEI #MEI2027 #PlanejamentoEstrategico #Empreendedorismo #PequenosNegocios
 
 **Fontes, consultadas em 23/12/2026:**
 
@@ -69,8 +79,8 @@ Os temas 01, 02 e 03 têm prazo: perdem força depois de janeiro de 2027.
 2. **20 de janeiro:** pagar o DAS de dezembro. DAS é a guia mensal do MEI. Você paga mesmo se não vendeu nada no mês. Depois, ela se repete todo dia 20.
 3. **4 a 29 de janeiro:** pedir para entrar ou voltar ao MEI. É para quem tem empresa fora do MEI e cumpre as regras. O pedido é feito no Portal do Simples Nacional. Já é MEI e continua dentro das regras? Não precisa pedir.
 4. **31 de maio:** entregar a declaração anual. Nela você informa quanto faturou em 2026 e se teve empregado. Entregar atrasado gera multa.
-5. Crie agora 3 lembretes no celular: todo dia 15, separar o dinheiro do DAS; 4 de janeiro, ver se preciso pedir a opção pelo MEI; 3 de maio, somar as vendas de 2026 e fazer a declaração.
-6. Salve este calendário. Qual dessas datas você já esqueceu alguma vez? Conte nos comentários. Siga @10passoscom.
+5. Troque o susto por uma rotina: toda sexta, 10 minutos para anotar o que vendeu e o que gastou; todo dia 15, separar o dinheiro do DAS; no último dia do mês, somar as vendas e ver quanto sobrou. Em maio, a declaração já estará quase pronta.
+6. Salve este calendário. E crie agora o primeiro lembrete no celular: sexta-feira, 10 minutos para o seu negócio. Siga @10passoscom.
 
 **Descrição:**
 
@@ -81,10 +91,12 @@ Os temas 01, 02 e 03 têm prazo: perdem força depois de janeiro de 2027.
 > 📅 4 a 29/01: pedido para entrar ou voltar ao MEI, só para quem está fora dele. As pendências também precisam ser resolvidas até 29/01.
 > 📅 31/05: declaração anual (DASN-Simei), com o faturamento de 2026.
 >
-> Exercício prático:
-> 1. Abra o calendário do celular.
-> 2. Crie um lembrete todo dia 15, para separar o valor do DAS antes do vencimento.
-> 3. Escolha um dia fixo por mês para anotar quanto você vendeu. Em maio, a declaração já estará quase pronta.
+> Mas o que evita o susto é a rotina, não a data. Comece assim:
+> 1. Toda sexta, anote o que vendeu e o que gastou na semana.
+> 2. Todo dia 15, separe o valor do DAS.
+> 3. No último dia do mês, some as vendas e veja quanto sobrou.
+>
+> Com isso, a declaração de maio fica quase pronta e você sabe todo mês como está o seu negócio.
 >
 > Qual dessas datas você costuma esquecer? Conte nos comentários.
 >
@@ -105,11 +117,7 @@ Os temas 01, 02 e 03 têm prazo: perdem força depois de janeiro de 2027.
 3. **Até R$ 97,2 mil:** você continua MEI em 2027. É automático, se você cumpre as outras regras do MEI. Pode haver imposto a pagar sobre a parte que passou de R$ 81 mil.
 4. **De R$ 97,2 mil a R$ 110 mil:** você sai do MEI, mas pode pedir para voltar. A saída vale desde janeiro de 2026, e os impostos do ano são refeitos. O pedido de volta vai de 4 a 29 de janeiro, no Portal do Simples Nacional.
 5. **Acima de R$ 110 mil:** em 2027, você segue como microempresa. Mudam os impostos e as obrigações. Procure um contador ainda em janeiro.
-6. Passou de R$ 97,2 mil? Faça nesta ordem:
-   - Some as vendas de 2026, mês a mês.
-   - Fale com um contador sobre os impostos do ano.
-   - Comunique a saída do MEI no Portal do Simples Nacional.
-   - Até R$ 110 mil, peça a volta até 29/01.
+6. Para não ser pego de surpresa em 2027: some as vendas todo mês. Chegou a R$ 55 mil, metade do limite, antes de julho? Reveja o plano do ano. Aos R$ 88 mil, 80% do limite, fale com um contador. São pontos de atenção sugeridos pela 10Passos, não regra da lei.
 7. Conhece alguém que passou do limite? Envie este post. O prazo para pedir a volta termina em 29 de janeiro. Siga @10passoscom.
 
 **Descrição:**
@@ -122,6 +130,10 @@ Os temas 01, 02 e 03 têm prazo: perdem força depois de janeiro de 2027.
 > 3. Compare o total com as faixas do carrossel.
 >
 > Exemplo: quem vendeu R$ 90 mil passou R$ 9 mil do limite. Esse MEI continua no regime em 2027, se cumprir as outras regras, mas pode ter imposto a pagar sobre a diferença.
+>
+> Passou de R$ 97,2 mil? Fale com um contador sobre os impostos de 2026 e o aviso de saída do MEI. Se vendeu até R$ 110 mil, o pedido de volta vai de 4 a 29 de janeiro.
+>
+> Em 2027, some as vendas todo mês. Quem acompanha decide antes, com calma.
 >
 > Este conteúdo é informativo. Cada caso tem detalhes, então confirme a sua situação com um contador ou no Portal do Simples Nacional.
 >
