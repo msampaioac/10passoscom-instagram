@@ -33,15 +33,15 @@ Propostos em 23/12/2026, sem roteiro nem arte. A crença da 10Passos é que o em
 | Nº | Tema | De onde vem | O que o MEI leva | Situação |
 |---|---|---|---|---|
 | 18 | Seu negócio sustenta a sua família ou a sua família sustenta o negócio? | Crença: famílias | Conta para separar o dinheiro e definir quanto retirar por mês | Agendado |
-| 19 | O que você quer que o seu negócio mude na sua vida? | Propósito: transformar vidas | Uma frase com o seu motivo e uma meta ligada a ele | Proposto |
+| 19 | O que você quer que o seu negócio mude na sua vida? | Propósito: transformar vidas | Uma frase com o seu motivo e uma meta ligada a ele | Em validação |
 | 20 | Quem do seu bairro cresce junto com você? | Crença: comunidades | Lista de fornecedores e parceiros locais para procurar | Proposto |
 | 21 | Dá para tirar folga sendo dono do negócio? | Propósito: transformar vidas | Semana planejada com um dia de descanso e aviso aos clientes | Proposto |
-| 22 | 5 números que todo empresário precisa saber | Crença: clareza | Ficha com vendas, custos, lucro, contas a pagar e reserva | Proposto |
+| 22 | 5 números que todo empresário precisa saber | Crença: clareza | Ficha com vendas, custos, lucro, contas a pagar e reserva | Em validação |
 | 23 | Antes de dizer sim, faça estas 4 perguntas | Princípio: autonomia | Roteiro de decisão para desconto, compra e encomenda grande | Proposto |
 | 24 | Vale a pena pegar esse empréstimo? | Missão: autonomia | Conta da parcela contra o que sobra no mês | Proposto |
 | 25 | Seu negócio só funciona na sua cabeça? | Missão: produtividade | Passo a passo de uma tarefa, para outra pessoa conseguir fazer | Proposto |
 | 26 | Vender mais pode quebrar o seu negócio? | Missão: crescimento sustentável | Teste de dinheiro, tempo e capacidade antes de crescer | Proposto |
-| 27 | E se o seu maior cliente sumir amanhã? | Crença: lidar com riscos | Conta de quanto da venda depende de um só cliente ou aplicativo | Proposto |
+| 27 | E se o seu maior cliente sumir amanhã? | Crença: lidar com riscos | Conta de quanto da venda depende de um só cliente ou aplicativo | Em validação |
 | 28 | Se você perder o celular hoje, o negócio continua? | Princípio: segurança e privacidade | Lista de cópias, senhas e cuidado com os dados dos clientes | Proposto |
 | 29 | Prometeram dinheiro fácil? Peça as provas | Princípio: responsabilidade com evidências | 5 perguntas antes de pagar por curso, mentoria ou sistema | Proposto |
 
@@ -71,9 +71,9 @@ Propostos em 23/12/2026 para atender à [grade semanal](CALENDARIO_CARROSSEIS.md
 | 40 | Hábitos Atômicos, de James Clear: a meta aponta, a rotina leva | Livro | Uma rotina pequena ligada à meta | Agendado |
 | 41 | Essencialismo, de Greg McKeown: o que você precisa parar de fazer | Livro | Lista do que cortar esta semana | Proposto |
 | 42 | O Homem Mais Rico da Babilônia, de George S. Clason: guarde antes de gastar | Livro | Regra simples para começar a reserva do negócio | Proposto |
-| 43 | Os 7 Hábitos, de Stephen R. Covey: comece pelo fim | Livro | Descrição de como o negócio deve estar em dezembro | Proposto |
+| 43 | Os 7 Hábitos, de Stephen R. Covey: comece pelo fim | Livro | Descrição de como o negócio deve estar em dezembro | Em validação |
 | 44 | 5 tarefas em que a IA pode ajudar o empresário hoje | IA | Cinco pedidos prontos para copiar | Agendado |
-| 45 | Como pedir para a IA e receber uma resposta melhor | IA | Modelo de pedido para preencher | Proposto |
+| 45 | Como pedir para a IA e receber uma resposta melhor | IA | Modelo de pedido para preencher | Em validação |
 | 46 | O que você nunca deve colocar na IA | IA | Lista de dados que não se compartilha | Proposto |
 | 47 | A IA erra com confiança: 4 conferências antes de usar | IA | Lista de conferência da resposta | Proposto |
 
@@ -83,7 +83,7 @@ Propostos em 23/12/2026 para cobrir o período até 05/02/2027 sem repetir tema.
 
 | Nº | Tema | Assunto | O que o empresário leva | Situação |
 |---|---|---|---|---|
-| 48 | Feche o ano em 30 minutos: o que guardar, cortar e começar | Organização | Lista de fechamento do ano para preencher | Proposto |
+| 48 | Feche o ano em 30 minutos: o que guardar, cortar e começar | Organização | Lista de fechamento do ano para preencher | Em validação |
 | 49 | Se você faltar, sua família sabe cuidar do negócio? | Família | Ficha com contatos, contas e tarefas essenciais | Proposto |
 | 50 | Comece pelo Porquê: por que o cliente deveria escolher você? | Livro, de Simon Sinek | Uma frase que explica por que o negócio existe | Proposto |
 | 51 | A Startup Enxuta: teste pequeno antes de gastar muito | Livro, de Eric Ries | Teste simples de uma ideia, com prazo e limite de gasto | Proposto |
@@ -386,3 +386,177 @@ Os temas 01, 02 e 03 têm prazo: perdem força depois de janeiro de 2027.
 > Converse sobre isso com a sua família. Quem participa do combinado ajuda a cumprir.
 >
 > #Empreendedorismo #EmpresaEFamilia #GestaoFinanceira #EducacaoFinanceira #PequenosNegocios
+
+## 48 · Feche o ano em 30 minutos: o que guardar, cortar e começar
+
+**Situação:** arte em validação · **Slides:** 7 · **Data:** 29/12/2026, 17h no Acre
+
+1. Empresário, feche o ano em · 30 MINUTOS · Decida o que guardar, o que cortar e o que começar em 2027.
+2. Pegue uma folha e faça 3 listas · Guardar: O que deu certo e merece continuar · Cortar: O que tomou tempo ou dinheiro sem dar retorno · Começar: Uma mudança para fazer em janeiro · São 10 minutos para cada lista.
+3. 1. O que guardar? · Qual produto ou serviço deu mais lucro? · Quais clientes voltaram a comprar? · Que rotina facilitou o seu trabalho? · O que funcionou não pode depender da sorte. Escreva para repetir.
+4. 2. O que cortar? · Produto que ficou parado · Gasto que não faz falta · Tarefa que não ajuda a vender, atender ou organizar · Cada corte abre espaço para o que dá resultado.
+5. 3. O que começar? · Escolha uma coisa só e responda: · O que vou fazer? · Em que dia começo? · Como vou saber que deu certo? · Exemplo: anotar todas as vendas, a partir de 2 de janeiro, e fechar o mês sem nenhum dia em branco.
+6. Aproveite e junte os papéis · Total de vendas de cada mês · Notas de compra e de venda · Comprovantes de impostos pagos · O que falta pagar e receber · Se você é MEI, isso adianta a declaração anual, que vai até 31 de maio.
+7. O que você não leva para 2027? · Escreva nos comentários e salve este post para fazer as suas 3 listas ainda esta semana. · Siga @10passoscom para aprender gestão de um jeito simples.
+
+**Descrição:**
+
+> Fechar o ano não é só somar vendas. É decidir o que continua, o que sai e o que começa.
+>
+> Pegue uma folha e faça três listas:
+> 1. Guardar: o produto que deu lucro, o cliente que voltou, a rotina que funcionou.
+> 2. Cortar: o que tomou tempo ou dinheiro sem dar retorno.
+> 3. Começar: uma mudança só, com dia marcado e um jeito de saber se deu certo.
+>
+> Aproveite para juntar as vendas de cada mês, as notas, os comprovantes de impostos e o que falta pagar e receber. Se você é MEI, essas informações ajudam na declaração anual, que pode ser entregue até 31 de maio de 2027.
+>
+> O que você não leva para 2027?
+>
+> #Organizacao #GestaoEmpresarial #Empreendedorismo #PlanejamentoEstrategico #PequenosNegocios
+
+## 43 · Os 7 Hábitos: comece pelo fim
+
+**Situação:** arte em validação · **Slides:** 7 · **Data:** 30/12/2026, 17h no Acre
+
+1. Antes de correr em 2027, · COMECE PELO FIM · Uma lição do livro Os 7 Hábitos das Pessoas Altamente Eficazes, de Stephen R. Covey
+2. Primeiro na cabeça, depois na prática · O segundo hábito do livro é começar com o fim em mente. · É como construir uma casa: a planta vem antes do tijolo. · No negócio, é saber aonde você quer chegar antes de encher a agenda.
+3. Imagine o último dia de 2027 · Quanto o seu negócio vende e quanto sobra? · Quantos dias por semana você trabalha? · O que melhorou para a sua família? · Escreva as respostas como se já tivesse acontecido.
+4. Agora volte até hoje · Dezembro: Folgar um dia por semana · Junho: Ter alguém treinado para esse dia · Março: Deixar as receitas e tarefas escritas · Esta semana: Escrever a primeira receita · Exemplo da Marmitaria Sabor Caseiro, empresa fictícia.
+5. Use o fim para decidir hoje · Apareceu uma compra, uma parceria ou um serviço novo? Pergunte: · Isso me aproxima ou me afasta de onde quero chegar? · Se afasta, você já tem um bom motivo para dizer não.
+6. Complete a sua frase · Em dezembro de 2027: meu negócio ______________ · Eu: ______________ · Minha família: ______________ · Depois escreva o primeiro passo e marque o dia.
+7. Aonde você quer chegar? · Escreva nos comentários como você quer terminar 2027. Salve este post para reler no fim de cada mês. · Siga @10passoscom para aprender gestão de um jeito simples.
+
+**Descrição:**
+
+> No livro Os 7 Hábitos das Pessoas Altamente Eficazes, Stephen R. Covey ensina a começar com o fim em mente. Para o empresário, isso significa saber aonde quer chegar antes de encher a agenda.
+>
+> Como aplicar:
+> 1. Imagine o último dia de 2027: vendas, lucro, rotina e família.
+> 2. Escreva onde precisa estar em junho e em março para chegar lá.
+> 3. Defina o primeiro passo desta semana.
+> 4. Antes de aceitar uma oportunidade, pergunte se ela aproxima você desse lugar.
+>
+> Releia no fim de cada mês. Se a realidade mudou, ajuste o caminho.
+>
+> Como você quer terminar 2027?
+>
+> #OsSeteHabitos #PlanejamentoEstrategico #Empreendedorismo #Metas2027 #PequenosNegocios
+
+## 27 · E se o seu maior cliente sumir amanhã?
+
+**Situação:** arte em validação · **Slides:** 7 · **Data:** 31/12/2026, 17h no Acre
+
+1. E se o seu maior cliente · SUMIR AMANHÃ? · Descubra o tamanho desse risco em uma conta simples.
+2. Quando tudo vem de um lugar só · Um cliente grande é ótimo. O risco é o negócio depender dele para pagar as contas. · Vale também para: · Um só aplicativo de entrega · Uma só rede social · Um só fornecedor
+3. Faça a conta · Divida quanto o maior cliente comprou pelo total de vendas do mês. · Vendas do mês: R$ 5.800 · Maior cliente: R$ 2.900 · Depende dele: 50% · Marmitaria Sabor Caseiro, empresa fictícia. Valores de exemplo.
+4. Leia o resultado · Até 20%: Acompanhe todo mês · De 20% a 40%: Comece a buscar outros clientes · Acima de 40%: Trate como prioridade agora · Faixas sugeridas por nós para ajudar na decisão. Não são regra oficial.
+5. Diminua o risco em janeiro · Chame 3 clientes que sumiram · Abra mais um jeito de vender · Combine um prazo de aviso com o maior cliente · Separe uma reserva, mesmo pequena · Não é para perder o cliente grande. É para não depender só dele.
+6. Deixe o plano escrito · Se ele parar, deixo de vender R$ ______ · Consigo pagar as contas por ______ semanas · Primeiro vou procurar ______ · O gasto que corto primeiro é ______ · Pensar nisso com calma é melhor do que decidir no susto.
+7. Quanto da sua venda depende de um só cliente? · Faça a conta, salve este post e comece 2027 com mais segurança. · Siga @10passoscom para aprender gestão de um jeito simples.
+
+**Descrição:**
+
+> Ter um cliente grande é bom. Depender só dele para pagar as contas é um risco.
+>
+> Descubra o tamanho do seu:
+> 1. Some as vendas do mês.
+> 2. Veja quanto o maior cliente comprou.
+> 3. Divida o valor dele pelo total e multiplique por 100.
+>
+> Exemplo: R$ 2.900 de R$ 5.800 são 50%. Se esse cliente parar, metade da venda vai junto.
+>
+> Para diminuir a dependência, retome clientes antigos, abra mais um jeito de vender, combine um prazo de aviso e comece uma reserva. Faça a mesma conta para aplicativos e fornecedores.
+>
+> As faixas do carrossel são sugestões nossas para ajudar você a decidir.
+>
+> Qual foi o seu resultado?
+>
+> #GestaoDeRiscos #Empreendedorismo #GestaoEmpresarial #Clientes #PequenosNegocios
+
+## 22 · 5 números que todo empresário precisa saber
+
+**Situação:** arte em validação · **Slides:** 7 · **Data:** 02/01/2027, 17h no Acre
+
+1. Empresário, você sabe estes · 5 NÚMEROS · do seu negócio sem procurar?
+2. O que entra e sai · 1. Quanto você vendeu: Todas as vendas do mês, à vista e a prazo · 2. Quanto gastou para vender: Mercadoria, ingrediente, embalagem e taxa · 3. Quanto custa manter o negócio: Aluguel, luz, internet, impostos e a sua retirada
+3. O que fica · 4. Seu lucro: Vendas, menos o gasto para vender, menos o custo de manter o negócio · 5. Sua reserva: Dinheiro guardado para o negócio funcionar em um mês ruim · Os três primeiros explicam por que o lucro subiu ou caiu.
+4. Veja um exemplo · 1. Vendas: R$ 5.800 · 2. Gasto para vender: R$ 2.600 · 3. Manter o negócio: R$ 2.700 · 4. Lucro: R$ 500 · 5. Reserva: R$ 1.350. Cobre meio mês do custo de manter o negócio. · Marmitaria Sabor Caseiro, empresa fictícia. Valores de exemplo.
+5. Quando olhar · Toda semana: Vendas e contas que vão vencer · Todo fim de mês: Gastos e lucro · A cada 3 meses: Reserva e retirada: dá para melhorar? · Número anotado e não olhado não ajuda a decidir.
+6. Preencha com dezembro · Vendi R$ ______ · Gastei para vender R$ ______ · Manter o negócio custou R$ ______ · Meu lucro foi R$ ______ · Tenho de reserva R$ ______ · Não sabe algum? Comece a anotar por ele.
+7. Qual dos 5 números você não sabe hoje? · Escreva nos comentários e salve este post para preencher no fim de cada mês. · Siga @10passoscom para aprender gestão de um jeito simples.
+
+**Descrição:**
+
+> Você não precisa de dezenas de relatórios para começar a entender o seu negócio. Comece por cinco números:
+>
+> 1. Quanto vendeu.
+> 2. Quanto gastou para vender.
+> 3. Quanto custa manter o negócio, com a sua retirada.
+> 4. Quanto sobrou de lucro.
+> 5. Quanto tem de reserva.
+>
+> Preencha com os dados de dezembro. Depois compare com janeiro: se o lucro caiu, os três primeiros números mostram onde procurar o motivo.
+>
+> Falta alguma informação? Isso também é uma resposta. Comece a anotar por ela.
+>
+> Qual dos 5 números você não sabe hoje?
+>
+> #GestaoFinanceira #Indicadores #Empreendedorismo #Lucro #PequenosNegocios
+
+## 45 · Como pedir para a IA e receber uma resposta melhor
+
+**Situação:** arte em validação · **Slides:** 7 · **Data:** 03/01/2027, 17h no Acre
+
+1. A resposta da IA veio ruim? · MUDE O PEDIDO · Um modelo simples para o empresário usar todos os dias.
+2. Compare os pedidos · Pedido fraco: "Faça um post para a minha loja." · Pedido melhor: "Faça um post curto para o Instagram sobre bolo de pote, para mães que compram no fim de semana. Termine com um convite para pedir por mensagem." · A IA não conhece o seu negócio. Conte para ela.
+3. Um bom pedido tem 4 partes · Quem é você e o que vende · O que você precisa · Para quem é · Como a resposta deve ser · Faltou uma parte? A IA preenche do jeito dela, e nem sempre acerta.
+4. Modelo para copiar · Troque o que está entre colchetes: "Tenho [tipo de negócio] em [cidade]. Preciso de [o que você quer] para [quem vai ler]. Use palavras simples, no máximo [tamanho], e termine com [o que a pessoa deve fazer]." · Guarde este modelo nas notas do celular.
+5. Não gostou? Continue a conversa · Ficou longo: "Deixe pela metade do tamanho." · Ficou difícil: "Use palavras mais simples." · Ficou sem graça: "Me dê outras 3 opções diferentes." · Ficou fora do assunto: "O que falta eu contar para você acertar?"
+6. Antes de usar o texto · Leia em voz alta: parece você falando? · Confira preços, prazos e promessas · Não informe dados dos seus clientes · Deu certo? Salve o pedido. Da próxima vez, é só trocar o produto.
+7. O que você vai pedir primeiro? · Escreva nos comentários e salve este post para copiar o modelo. · Siga @10passoscom para aprender gestão de um jeito simples.
+
+**Descrição:**
+
+> A IA não conhece o seu negócio, os seus clientes nem o seu jeito de falar. Quanto melhor você explica, mais útil a resposta tende a ser.
+>
+> Monte o pedido em 4 partes:
+> 1. Quem é você e o que vende.
+> 2. O que você precisa.
+> 3. Para quem é.
+> 4. Como a resposta deve ser: tamanho, tom e o que a pessoa deve fazer no final.
+>
+> Não gostou? Peça para encurtar, simplificar ou trazer outras opções.
+>
+> Antes de usar, confira preços, prazos e promessas. Não informe dados dos seus clientes. Quando um pedido funcionar, guarde para usar de novo.
+>
+> O que você vai pedir primeiro?
+>
+> #InteligenciaArtificial #Empreendedorismo #Produtividade #MarketingDigital #PequenosNegocios
+
+## 19 · O que você quer que o seu negócio mude na sua vida em 2027?
+
+**Situação:** arte em validação · **Slides:** 7 · **Data:** 04/01/2027, 17h no Acre
+
+1. O que você quer que o seu negócio · MUDE NA SUA VIDA? · Pense nisso antes de definir as metas de 2027.
+2. Vender mais. Para quê? · Meta de venda diz quanto. Ela não diz por que vale o esforço. · Quando o motivo está claro, fica mais fácil escolher o que fazer, o que recusar e quando descansar.
+3. O que pesa mais para você? · Ter mais tempo com a família · Pagar as contas com tranquilidade · Realizar um sonho antigo · Gerar trabalho no seu bairro · Marque um. Pode ser outro. O importante é que seja seu.
+4. Transforme o motivo em meta · Motivo: Jantar com os filhos · Meta: Fechar às 18h, três dias por semana, até março · O que muda no negócio: Adiantar o preparo dos pedidos pela manhã · Assim, o negócio trabalha a favor da sua vida.
+5. Escreva a sua frase · Em 2027, meu negócio vai me ajudar a: ______________________ · Para isso, eu vou: ______________________ · Até o dia: ______________________
+6. Conte em casa · Leia a frase para a sua família · Pergunte o que ela espera do negócio · Combine como cada um pode apoiar · Releiam juntos todo mês · Quem conhece o motivo entende melhor o esforço.
+7. Por que você abriu o seu negócio? · Conte nos comentários. A sua história pode dar força a outro empresário. · Siga @10passoscom para aprender gestão de um jeito simples.
+
+**Descrição:**
+
+> Meta de venda diz quanto você quer alcançar. O motivo diz por que o esforço vale a pena.
+>
+> Antes de definir as metas de 2027:
+> 1. Escolha o que você mais quer que o negócio traga para a sua vida.
+> 2. Transforme isso em uma meta com data.
+> 3. Veja o que precisa mudar na rotina do negócio.
+> 4. Converse com a sua família e combine como cada um pode apoiar.
+>
+> Exemplo: quem quer jantar com os filhos pode ter como meta fechar às 18h três dias por semana e, para isso, adiantar o preparo pela manhã.
+>
+> Por que você abriu o seu negócio? Conte nos comentários.
+>
+> #Empreendedorismo #EmpresaEFamilia #Proposito #Metas2027 #PequenosNegocios
