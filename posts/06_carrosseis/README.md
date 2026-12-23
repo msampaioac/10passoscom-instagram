@@ -8,7 +8,7 @@ Uma pasta por carrossel, com o número do tema e um nome curto:
 
 ```
 posts/06_carrosseis/
-  01_o-que-muda-para-o-mei-em-2027/
+  01_limite-do-mei-2027/
     slide_01.jpg   capa
     slide_02.jpg
     ...

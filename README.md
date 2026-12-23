@@ -9,10 +9,10 @@ Ordem do dia: Reel do minicurso (quando houver arquivo final agendado), Dica de 
 - `agenda.csv`: data, hora, arquivo e legenda de cada post.
 - `publicar.py`: publica o que estiver na hora (no máximo 2 por execução) e anota em `publicados.csv`, para nunca repetir.
 - `.github/workflows/publicar.yml`: o GitHub verifica a agenda a cada 10 minutos.
-- `.github/workflows/relogio.yml`: acionamento auxiliar às 11:05, 12:05, 15:05, 18:05 e 21:05 UTC.
+- `.github/workflows/relogio.yml`: acionamento auxiliar às 11:05, 12:05, 15:05, 18:05, 21:05 e 22:05 UTC.
 - `.github/workflows/importar-reels.yml`: rotina existente de importação de MP4 do Drive. Após importar, cadastrar o vídeo e sua legenda em `agenda.csv`.
 - [Minicurso: roteiros e descrições](docs/MINICURSO_GESTAO_ESTRATEGICA_MEI_20_REELS.md) e [Skill de produção e integração com a agenda](docs/PADRAO_PRODUCAO_REELS_MEI.md).
-- Carrosséis (todo dia às 17h no Acre, até 05/02/2027; cada um entra na agenda depois de aprovado): [pasta das artes](posts/06_carrosseis/README.md), [padrão de produção](docs/PADRAO_CARROSSEIS.md), [calendário](docs/CALENDARIO_CARROSSEIS.md) e [temas e roteiros](docs/ROTEIROS_CARROSSEIS.md).
+- Carrosséis (todo dia às 17h no Acre, até 05/02/2027; cada um entra na agenda depois de aprovado): [pasta das artes](posts/06_carrosseis/README.md), [padrão de produção](docs/PADRAO_CARROSSEIS.md), [calendário](docs/CALENDARIO_CARROSSEIS.md) e [temas e roteiros](docs/ROTEIROS_CARROSSEIS.md). Ferramentas para gerar e agendar: `tools/carrosseis/`.
 
 Para mudar uma legenda, uma data ou tirar um post, é só editar a linha dele no `agenda.csv`.
 
