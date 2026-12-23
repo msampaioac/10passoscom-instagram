@@ -1,7 +1,7 @@
 # Carrosséis: temas e roteiros
 
 **Atualizado em:** 23/12/2026
-**Situação:** os 45 carrosséis de 23/12/2026 a 05/02/2027 aprovados e agendados. Em 09/01 está o tema 04; o 03 entra no lugar se um contador conferir até 08/01. A coluna Situação mostra cada tema.
+**Situação:** os 45 carrosséis de 23/12/2026 a 05/02/2027 aprovados e agendados. O 03 foi retirado da série e substituído pelo 04 em 09/01. A coluna Situação mostra cada tema.
 **Regras:** [Padrão de produção dos carrosséis](PADRAO_CARROSSEIS.md) · **Datas:** [Calendário dos carrosséis](CALENDARIO_CARROSSEIS.md)
 
 ## Temas
@@ -12,7 +12,7 @@ Cada tema entrega uma ferramenta: algo que o MEI preenche, calcula ou decide na 
 |---|---|---|---|---|
 | 01 | O limite do MEI mudou. Quanto o seu negócio ainda pode crescer? | Planejamento | Conta do espaço para crescer e meta de vendas | Agendado |
 | 02 | 3 datas que o MEI não pode esquecer em 2027 | Organização | Rotina semanal e mensal de controle | Agendado |
-| 03 | Passei de R$ 81 mil em 2026. Vou perder o MEI? | Finanças e riscos | Faixa em que está e pontos de atenção para 2027 | Em validação |
+| 03 | Passei de R$ 81 mil em 2026. Vou perder o MEI? | Finanças e riscos | Faixa em que está e pontos de atenção para 2027 | Retirado |
 | 04 | Quanto vale a sua hora de trabalho? | Finanças | Cálculo do valor da hora | Agendado |
 | 05 | Faturamento não é lucro: para onde foi o dinheiro? | Finanças | Conta do lucro do mês | Agendado |
 | 06 | Quanto você precisa vender por dia para pagar as contas? | Vendas | Meta diária mínima | Agendado |
@@ -177,7 +177,7 @@ Os temas 01, 02 e 03 têm prazo: perdem força depois de janeiro de 2027.
 
 ## 03 · Passei de R$ 81 mil em 2026. E agora?
 
-**Situação:** arte em validação · **Slides:** 7
+**Situação:** retirado da série em 23/12/2026, a pedido de Marcelo Sampaio; substituído pelo 04 · **Slides:** 7
 
 1. **Capa:** Passei de 81 mil em 2026. Vou perder o MEI? Depende de quanto passou. Descubra a sua faixa.
 2. Primeiro, some tudo o que entrou em 2026: Pix e transferências de clientes, cartão, dinheiro, vendas com e sem nota fiscal. Não desconte as despesas. As faixas a seguir valem para quem foi MEI o ano inteiro.
@@ -1440,7 +1440,7 @@ Os temas 01, 02 e 03 têm prazo: perdem força depois de janeiro de 2027.
 
 ## 04 · Empresário, quanto vale a sua hora?
 
-**Situação:** aprovado em 23/12/2026 e agendado · **Slides:** 7 · **Data:** reserva para 09/01/2027, 17h no Acre
+**Situação:** aprovado em 23/12/2026 e agendado · **Slides:** 7 · **Data:** 09/01/2027, 17h no Acre
 
 1. Empresário, quanto vale · A SUA HORA? · Descubra o mínimo antes de dar o próximo preço.
 2. Nem toda hora é paga · Você trabalha 8 horas, mas não vende as 8. · Responder mensagens · Comprar material · Ir até o cliente · Organizar as contas · Esse tempo também é trabalho. As horas vendidas precisam pagar por ele.

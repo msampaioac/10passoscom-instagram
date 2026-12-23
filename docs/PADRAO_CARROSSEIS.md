@@ -3,7 +3,7 @@
 **Versão:** 1.2 · 23/12/2026
 **Perfil:** @10passoscom
 **Público:** microempreendedores individuais (MEI).
-**Situação:** os 45 carrosséis de 23/12/2026 a 05/02/2027 aprovados e agendados. Em 09/01 está o tema 04; o 03 entra no lugar se um contador conferir até 08/01.
+**Situação:** os 45 carrosséis de 23/12/2026 a 05/02/2027 aprovados e agendados. O 03 foi retirado da série e substituído pelo 04 em 09/01.
 
 ## 1. O que todo carrossel precisa ter
 
