@@ -41,7 +41,7 @@ São 45 carrosséis, um por dia, sem repetir tema. Horário: **17h no Acre** (19
 | 06/01 | Quarta | Lição de um livro | 41 · Essencialismo: o que você precisa parar de fazer |
 | 07/01 | Quinta | Eixo: Continuidade | 17 · E se você precisar parar por uma semana? |
 | 08/01 | Sexta | Vendas | 32 · "Quero vender mais" não é meta |
-| 09/01 | Sábado | Dinheiro e outros | 03 · Passei de R$ 81 mil em 2026. Vou perder o MEI? |
+| 09/01 | Sábado | Dinheiro e outros | 03 · Passei de R$ 81 mil em 2026. Vou perder o MEI? (sai o 04 · Quanto vale a sua hora de trabalho?, se o contador não conferir o 03 até 08/01) |
 | 10/01 | Domingo | Empresário na era da IA | 46 · O que você nunca deve colocar na IA |
 | 11/01 | Segunda | Empresário e família | 38 · A família ajuda no negócio? Combine estas 4 coisas |
 | 12/01 | Terça | Organização e disciplina | 35 · Disciplina não é força de vontade, é rotina |

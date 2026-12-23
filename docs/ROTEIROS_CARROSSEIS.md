@@ -1,7 +1,7 @@
 # Carrosséis: temas e roteiros
 
 **Atualizado em:** 23/12/2026
-**Situação:** carrosséis de 23/12/2026 a 25/01/2027 aprovados e agendados, menos o de 09/01. A coluna Situação mostra cada tema.
+**Situação:** os 45 carrosséis de 23/12/2026 a 05/02/2027 aprovados e agendados. Em 09/01 está o tema 04; o 03 entra no lugar se um contador conferir até 08/01. A coluna Situação mostra cada tema.
 **Regras:** [Padrão de produção dos carrosséis](PADRAO_CARROSSEIS.md) · **Datas:** [Calendário dos carrosséis](CALENDARIO_CARROSSEIS.md)
 
 ## Temas
@@ -13,16 +13,16 @@ Cada tema entrega uma ferramenta: algo que o MEI preenche, calcula ou decide na 
 | 01 | O limite do MEI mudou. Quanto o seu negócio ainda pode crescer? | Planejamento | Conta do espaço para crescer e meta de vendas | Agendado |
 | 02 | 3 datas que o MEI não pode esquecer em 2027 | Organização | Rotina semanal e mensal de controle | Agendado |
 | 03 | Passei de R$ 81 mil em 2026. Vou perder o MEI? | Finanças e riscos | Faixa em que está e pontos de atenção para 2027 | Em validação |
-| 04 | Quanto vale a sua hora de trabalho? | Finanças | Cálculo do valor da hora | Em validação |
+| 04 | Quanto vale a sua hora de trabalho? | Finanças | Cálculo do valor da hora | Agendado |
 | 05 | Faturamento não é lucro: para onde foi o dinheiro? | Finanças | Conta do lucro do mês | Agendado |
 | 06 | Quanto você precisa vender por dia para pagar as contas? | Vendas | Meta diária mínima | Agendado |
-| 07 | Como reajustar o preço sem perder o cliente | Finanças e clientes | Passo a passo e mensagem de aviso | Em validação |
+| 07 | Como reajustar o preço sem perder o cliente | Finanças e clientes | Passo a passo e mensagem de aviso | Agendado |
 | 08 | O cliente pediu orçamento e sumiu | Vendas | 3 mensagens prontas de retorno | Agendado |
 | 09 | Como cobrar um cliente atrasado sem perder a amizade | Finanças e clientes | Mensagens de cobrança por etapa | Agendado |
 | 11 | Caderno, planilha ou sistema: qual serve para você hoje? | Processos | Teste rápido de escolha | Proposto |
 | 12 | Golpes contra o MEI: como reconhecer uma cobrança falsa | Riscos | Lista de conferência antes de pagar | Proposto |
 | 14 | Como está a saúde do seu negócio? | Diagnóstico | Autoavaliação com nota e 3 prioridades | Proposto |
-| 15 | Seu produto mais vendido é o que dá mais lucro? | Produtos e serviços | Comparação de lucro por produto | Em validação |
+| 15 | Seu produto mais vendido é o que dá mais lucro? | Produtos e serviços | Comparação de lucro por produto | Agendado |
 | 16 | Tire uma melhoria do papel em 4 semanas | Projetos | Mini plano com etapa, prazo e responsável | Agendado |
 | 17 | E se você precisar parar por uma semana? | Continuidade | Plano de emergência de uma página | Agendado |
 
@@ -39,11 +39,11 @@ Propostos em 23/12/2026, sem roteiro nem arte. A crença da 10Passos é que o em
 | 22 | 5 números que todo empresário precisa saber | Crença: clareza | Ficha com vendas, custos, lucro, contas a pagar e reserva | Agendado |
 | 23 | Antes de dizer sim, faça estas 4 perguntas | Princípio: autonomia | Roteiro de decisão para desconto, compra e encomenda grande | Proposto |
 | 24 | Vale a pena pegar esse empréstimo? | Missão: autonomia | Conta da parcela contra o que sobra no mês | Agendado |
-| 25 | Seu negócio só funciona na sua cabeça? | Missão: produtividade | Passo a passo de uma tarefa, para outra pessoa conseguir fazer | Em validação |
+| 25 | Seu negócio só funciona na sua cabeça? | Missão: produtividade | Passo a passo de uma tarefa, para outra pessoa conseguir fazer | Agendado |
 | 26 | Vender mais pode quebrar o seu negócio? | Missão: crescimento sustentável | Teste de dinheiro, tempo e capacidade antes de crescer | Proposto |
 | 27 | E se o seu maior cliente sumir amanhã? | Crença: lidar com riscos | Conta de quanto da venda depende de um só cliente ou aplicativo | Agendado |
-| 28 | Se você perder o celular hoje, o negócio continua? | Princípio: segurança e privacidade | Lista de cópias, senhas e cuidado com os dados dos clientes | Em validação |
-| 29 | Prometeram dinheiro fácil? Peça as provas | Princípio: responsabilidade com evidências | 5 perguntas antes de pagar por curso, mentoria ou sistema | Em validação |
+| 28 | Se você perder o celular hoje, o negócio continua? | Princípio: segurança e privacidade | Lista de cópias, senhas e cuidado com os dados dos clientes | Agendado |
+| 29 | Prometeram dinheiro fácil? Peça as provas | Princípio: responsabilidade com evidências | 5 perguntas antes de pagar por curso, mentoria ou sistema | Agendado |
 
 ### Planejamento estratégico, metas e disciplina
 
@@ -57,7 +57,7 @@ Propostos em 23/12/2026, a pedido de Marcelo Sampaio, sem roteiro nem arte. Segu
 | 33 | Sua meta do ano cabe nesta semana? | Metas | Conta que divide a meta do ano em mês, semana e dia | Proposto |
 | 34 | Você tem 10 prioridades? Então não tem nenhuma | Prioridades | Filtro para escolher 3 prioridades para 90 dias | Agendado |
 | 35 | Disciplina não é força de vontade, é rotina | Execução | Rotina com dia, hora e tarefa pequena, para marcar o que cumpriu | Agendado |
-| 36 | Por que o plano de janeiro morre em fevereiro? | Execução | Lista de causas comuns e o ajuste para cada uma | Em validação |
+| 36 | Por que o plano de janeiro morre em fevereiro? | Execução | Lista de causas comuns e o ajuste para cada uma | Agendado |
 | 37 | Não bateu a meta? Faça isto antes de desistir | Revisão | 4 perguntas para corrigir o plano ou a meta | Proposto |
 
 ### Família, livros e inteligência artificial
@@ -84,14 +84,14 @@ Propostos em 23/12/2026 para cobrir o período até 05/02/2027 sem repetir tema.
 | Nº | Tema | Assunto | O que o empresário leva | Situação |
 |---|---|---|---|---|
 | 48 | Feche o ano em 30 minutos: o que guardar, cortar e começar | Organização | Lista de fechamento do ano para preencher | Agendado |
-| 49 | Se você faltar, sua família sabe cuidar do negócio? | Família | Ficha com contatos, contas e tarefas essenciais | Em validação |
+| 49 | Se você faltar, sua família sabe cuidar do negócio? | Família | Ficha com contatos, contas e tarefas essenciais | Agendado |
 | 50 | Comece pelo Porquê: por que o cliente deveria escolher você? | Livro, de Simon Sinek | Uma frase que explica por que o negócio existe | Agendado |
-| 51 | A Startup Enxuta: teste pequeno antes de gastar muito | Livro, de Eric Ries | Teste simples de uma ideia, com prazo e limite de gasto | Em validação |
-| 52 | Como Fazer Amigos e Influenciar Pessoas: o cliente quer ser ouvido | Livro, de Dale Carnegie | 3 perguntas para ouvir melhor o cliente | Em validação |
-| 53 | Faltou luz, internet ou fornecedor. E agora? | Continuidade | Alternativa para cada falta que pode parar o negócio | Em validação |
+| 51 | A Startup Enxuta: teste pequeno antes de gastar muito | Livro, de Eric Ries | Teste simples de uma ideia, com prazo e limite de gasto | Agendado |
+| 52 | Como Fazer Amigos e Influenciar Pessoas: o cliente quer ser ouvido | Livro, de Dale Carnegie | 3 perguntas para ouvir melhor o cliente | Agendado |
+| 53 | Faltou luz, internet ou fornecedor. E agora? | Continuidade | Alternativa para cada falta que pode parar o negócio | Agendado |
 | 54 | O cliente comprou no Natal. Como fazer ele voltar em janeiro? | Vendas | Mensagem pronta e prazo para o retorno | Agendado |
 | 55 | Curiosidade: por que a IA responde diferente a cada vez? | IA | Como pedir de novo e comparar respostas | Agendado |
-| 56 | O que a IA não faz pelo empresário | IA | Divisão entre o que delegar e o que decidir | Em validação |
+| 56 | O que a IA não faz pelo empresário | IA | Divisão entre o que delegar e o que decidir | Agendado |
 
 **Em reserva:** 10, O que não pode faltar em um orçamento (parecido com o 08), e 13, Perdão de dívidas do MEI (mais notícia do que gestão).
 
@@ -1119,7 +1119,7 @@ Os temas 01, 02 e 03 têm prazo: perdem força depois de janeiro de 2027.
 
 ## 36 · Por que o plano de janeiro morre em fevereiro?
 
-**Situação:** arte em validação · **Slides:** 7 · **Data:** 26/01/2027, 17h no Acre
+**Situação:** aprovado em 23/12/2026 e agendado · **Slides:** 7 · **Data:** 26/01/2027, 17h no Acre
 
 1. Por que o plano de janeiro · MORRE EM FEVEREIRO? · 4 causas comuns e o ajuste para cada uma.
 2. O plano não falha sozinho · Em janeiro há ânimo e agenda livre. Em fevereiro voltam os pedidos, as contas e os imprevistos. · Se o plano não tem lugar na semana, a correria ocupa o espaço dele.
@@ -1147,7 +1147,7 @@ Os temas 01, 02 e 03 têm prazo: perdem força depois de janeiro de 2027.
 
 ## 51 · A Startup Enxuta: teste pequeno antes de gastar muito
 
-**Situação:** arte em validação · **Slides:** 7 · **Data:** 27/01/2027, 17h no Acre
+**Situação:** aprovado em 23/12/2026 e agendado · **Slides:** 7 · **Data:** 27/01/2027, 17h no Acre
 
 1. Antes de gastar muito, · TESTE PEQUENO · Uma lição do livro A Startup Enxuta, de Eric Ries
 2. A ideia do livro · Toda ideia nova começa como um palpite. O cliente é quem confirma. · Construa: A versão mais simples que permite testar · Meça: O que o cliente fez, não só o que ele disse · Aprenda: Continue, mude ou pare
@@ -1176,7 +1176,7 @@ Os temas 01, 02 e 03 têm prazo: perdem força depois de janeiro de 2027.
 
 ## 28 · Se você perder o celular hoje, o negócio continua?
 
-**Situação:** arte em validação · **Slides:** 7 · **Data:** 28/01/2027, 17h no Acre
+**Situação:** aprovado em 23/12/2026 e agendado · **Slides:** 7 · **Data:** 28/01/2027, 17h no Acre
 
 1. Se você perder o celular hoje, · O NEGÓCIO CONTINUA? · Prepare-se em poucos minutos.
 2. Quanta coisa está só ali? · Contatos dos clientes · Pedidos e conversas · Aplicativo do banco · Fotos dos trabalhos · Senhas salvas · Se tudo está em um aparelho só, ele é um dos maiores riscos do negócio.
@@ -1204,7 +1204,7 @@ Os temas 01, 02 e 03 têm prazo: perdem força depois de janeiro de 2027.
 
 ## 15 · Seu produto mais vendido é o que dá mais lucro?
 
-**Situação:** arte em validação · **Slides:** 7 · **Data:** 29/01/2027, 17h no Acre
+**Situação:** aprovado em 23/12/2026 e agendado · **Slides:** 7 · **Data:** 29/01/2027, 17h no Acre
 
 1. Seu produto mais vendido é o que dá · MAIS LUCRO?
 2. Vender muito não é lucrar muito · O produto que mais sai costuma receber toda a atenção. · Mas ele pode deixar pouco em cada venda e ocupar quase todo o seu tempo. · Compare antes de decidir o que divulgar.
@@ -1233,7 +1233,7 @@ Os temas 01, 02 e 03 têm prazo: perdem força depois de janeiro de 2027.
 
 ## 29 · Prometeram dinheiro fácil? Cadê as provas?
 
-**Situação:** arte em validação · **Slides:** 7 · **Data:** 30/01/2027, 17h no Acre
+**Situação:** aprovado em 23/12/2026 e agendado · **Slides:** 7 · **Data:** 30/01/2027, 17h no Acre
 
 1. Prometeram dinheiro fácil? · CADÊ AS PROVAS? · 5 perguntas antes de pagar por curso, mentoria ou sistema.
 2. Desconfie destes sinais · Ganho garantido · "Só hoje" e pressa para pagar · Foto de carro e dinheiro como prova · Resposta vaga sobre o que você vai receber · Ninguém controla o seu mercado, o seu tempo e os seus clientes. Por isso, ninguém garante o seu resultado.
@@ -1263,7 +1263,7 @@ Os temas 01, 02 e 03 têm prazo: perdem força depois de janeiro de 2027.
 
 ## 56 · O que a IA não faz pelo empresário
 
-**Situação:** arte em validação · **Slides:** 7 · **Data:** 31/01/2027, 17h no Acre
+**Situação:** aprovado em 23/12/2026 e agendado · **Slides:** 7 · **Data:** 31/01/2027, 17h no Acre
 
 1. O que a IA · NÃO FAZ · pelo empresário. Saiba o que passar para ela e o que fica com você.
 2. Ela ajuda. Você responde. · A IA escreve, resume e organiza com rapidez. · Mas ela não conhece o seu cliente como você, não vê o que ficou de fora e não paga a conta se der errado.
@@ -1292,7 +1292,7 @@ Os temas 01, 02 e 03 têm prazo: perdem força depois de janeiro de 2027.
 
 ## 49 · Se você faltar, sua família sabe o que fazer?
 
-**Situação:** arte em validação · **Slides:** 7 · **Data:** 01/02/2027, 17h no Acre
+**Situação:** aprovado em 23/12/2026 e agendado · **Slides:** 7 · **Data:** 01/02/2027, 17h no Acre
 
 1. Se você faltar, sua família · SABE O QUE FAZER? · Uma ficha simples protege o negócio e quem você ama.
 2. Não é pensar no pior · Pode ser uma internação, uma viagem ou um dia sem sinal. · Nessas horas, a família recebe ligações de clientes, cobranças e entregas sem saber por onde começar. · Deixar tudo anotado é um cuidado.
@@ -1322,7 +1322,7 @@ Os temas 01, 02 e 03 têm prazo: perdem força depois de janeiro de 2027.
 
 ## 25 · Seu negócio só funciona na sua cabeça?
 
-**Situação:** arte em validação · **Slides:** 7 · **Data:** 02/02/2027, 17h no Acre
+**Situação:** aprovado em 23/12/2026 e agendado · **Slides:** 7 · **Data:** 02/02/2027, 17h no Acre
 
 1. Seu negócio só funciona · NA SUA CABEÇA? · Escreva uma tarefa para outra pessoa conseguir fazer.
 2. Os sinais aparecem cedo · Você explica a mesma coisa toda semana · O resultado muda conforme quem faz · Ninguém resolve sem ligar para você · Quando você esquece, ninguém percebe · O que está só na cabeça não dá para ensinar nem melhorar.
@@ -1353,7 +1353,7 @@ Os temas 01, 02 e 03 têm prazo: perdem força depois de janeiro de 2027.
 
 ## 52 · Como Fazer Amigos e Influenciar Pessoas: antes de vender, escute
 
-**Situação:** arte em validação · **Slides:** 7 · **Data:** 03/02/2027, 17h no Acre
+**Situação:** aprovado em 23/12/2026 e agendado · **Slides:** 7 · **Data:** 03/02/2027, 17h no Acre
 
 1. Antes de vender, · ESCUTE · Uma lição do livro Como Fazer Amigos e Influenciar Pessoas, de Dale Carnegie
 2. A lição do livro · Carnegie ensina a ter interesse sincero pelas pessoas, ouvir bem e incentivar que elas falem de si. · No negócio, isso muda a conversa: em vez de empurrar um produto, você descobre o que a pessoa precisa.
@@ -1382,7 +1382,7 @@ Os temas 01, 02 e 03 têm prazo: perdem força depois de janeiro de 2027.
 
 ## 53 · Faltou luz, internet ou fornecedor. E agora?
 
-**Situação:** arte em validação · **Slides:** 7 · **Data:** 04/02/2027, 17h no Acre
+**Situação:** aprovado em 23/12/2026 e agendado · **Slides:** 7 · **Data:** 04/02/2027, 17h no Acre
 
 1. Faltou luz, internet ou fornecedor. · E AGORA? · Tenha um plano B para cada falta.
 2. O que pode parar você? · Você não controla a falta. Controla o quanto está preparado. · Sem o que eu não produzo? · Sem o que eu não vendo? · Sem o que eu não recebo? · Comece pela falta que causa mais prejuízo em um dia.
@@ -1411,7 +1411,7 @@ Os temas 01, 02 e 03 têm prazo: perdem força depois de janeiro de 2027.
 
 ## 07 · Como aumentar o preço sem perder o cliente
 
-**Situação:** arte em validação · **Slides:** 7 · **Data:** 05/02/2027, 17h no Acre
+**Situação:** aprovado em 23/12/2026 e agendado · **Slides:** 7 · **Data:** 05/02/2027, 17h no Acre
 
 1. Como aumentar o preço sem · PERDER O CLIENTE · Faça a conta, avise antes e fale com clareza.
 2. Segurar o preço também custa · Quando o material sobe e o seu preço fica parado, a diferença sai do seu lucro. · Preço: R$ 20 · Gasto subiu de R$ 9 para: R$ 11 · O que fica caiu de R$ 11 para: R$ 9 · Valores de exemplo.
@@ -1440,7 +1440,7 @@ Os temas 01, 02 e 03 têm prazo: perdem força depois de janeiro de 2027.
 
 ## 04 · Empresário, quanto vale a sua hora?
 
-**Situação:** arte em validação · **Slides:** 7 · **Data:** reserva para 09/01/2027, 17h no Acre
+**Situação:** aprovado em 23/12/2026 e agendado · **Slides:** 7 · **Data:** reserva para 09/01/2027, 17h no Acre
 
 1. Empresário, quanto vale · A SUA HORA? · Descubra o mínimo antes de dar o próximo preço.
 2. Nem toda hora é paga · Você trabalha 8 horas, mas não vende as 8. · Responder mensagens · Comprar material · Ir até o cliente · Organizar as contas · Esse tempo também é trabalho. As horas vendidas precisam pagar por ele.
