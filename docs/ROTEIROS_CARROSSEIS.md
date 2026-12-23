@@ -24,7 +24,7 @@ Cada tema entrega uma ferramenta: algo que o MEI preenche, calcula ou decide na 
 | 14 | Como está a saúde do seu negócio? | Diagnóstico | Autoavaliação com nota e 3 prioridades | Proposto |
 | 15 | Seu produto mais vendido é o que dá mais lucro? | Produtos e serviços | Comparação de lucro por produto | Proposto |
 | 16 | Tire uma melhoria do papel em 4 semanas | Projetos | Mini plano com etapa, prazo e responsável | Proposto |
-| 17 | E se você precisar parar por uma semana? | Continuidade | Plano de emergência de uma página | Proposto |
+| 17 | E se você precisar parar por uma semana? | Continuidade | Plano de emergência de uma página | Em validação |
 
 ### Temas novos, a partir da crença, do propósito e da missão
 
@@ -53,7 +53,7 @@ Propostos em 23/12/2026, a pedido de Marcelo Sampaio, sem roteiro nem arte. Segu
 |---|---|---|---|---|
 | 30 | Planejamento estratégico não é coisa de empresa grande | Começar | Plano de uma página: onde estou, aonde quero ir e o que faço primeiro | Agendado |
 | 31 | Forças, fraquezas, oportunidades e ameaças do seu negócio | Diagnóstico | Análise SWOT com 4 perguntas simples | Proposto |
-| 32 | "Quero vender mais" não é meta | Metas | Modelo de meta com número, prazo e motivo | Proposto |
+| 32 | "Quero vender mais" não é meta | Metas | Modelo de meta com número, prazo e motivo | Em validação |
 | 33 | Sua meta do ano cabe nesta semana? | Metas | Conta que divide a meta do ano em mês, semana e dia | Proposto |
 | 34 | Você tem 10 prioridades? Então não tem nenhuma | Prioridades | Filtro para escolher 3 prioridades para 90 dias | Proposto |
 | 35 | Disciplina não é força de vontade, é rotina | Execução | Rotina com dia, hora e tarefa pequena, para marcar o que cumpriu | Proposto |
@@ -66,15 +66,15 @@ Propostos em 23/12/2026 para atender à [grade semanal](CALENDARIO_CARROSSEIS.md
 
 | Nº | Tema | Assunto | O que o MEI leva | Situação |
 |---|---|---|---|---|
-| 38 | A família ajuda no negócio? Combine estas 4 coisas | Família | Acordo de tarefas, horários, pagamento e decisões | Proposto |
+| 38 | A família ajuda no negócio? Combine estas 4 coisas | Família | Acordo de tarefas, horários, pagamento e decisões | Em validação |
 | 39 | O mês foi difícil. Como falar de dinheiro em casa? | Família | Roteiro de conversa com três números e um combinado | Proposto |
 | 40 | Hábitos Atômicos, de James Clear: a meta aponta, a rotina leva | Livro | Uma rotina pequena ligada à meta | Agendado |
-| 41 | Essencialismo, de Greg McKeown: o que você precisa parar de fazer | Livro | Lista do que cortar esta semana | Proposto |
+| 41 | Essencialismo, de Greg McKeown: o que você precisa parar de fazer | Livro | Lista do que cortar esta semana | Em validação |
 | 42 | O Homem Mais Rico da Babilônia, de George S. Clason: guarde antes de gastar | Livro | Regra simples para começar a reserva do negócio | Proposto |
 | 43 | Os 7 Hábitos, de Stephen R. Covey: comece pelo fim | Livro | Descrição de como o negócio deve estar em dezembro | Agendado |
 | 44 | 5 tarefas em que a IA pode ajudar o empresário hoje | IA | Cinco pedidos prontos para copiar | Agendado |
 | 45 | Como pedir para a IA e receber uma resposta melhor | IA | Modelo de pedido para preencher | Agendado |
-| 46 | O que você nunca deve colocar na IA | IA | Lista de dados que não se compartilha | Proposto |
+| 46 | O que você nunca deve colocar na IA | IA | Lista de dados que não se compartilha | Em validação |
 | 47 | A IA erra com confiança: 4 conferências antes de usar | IA | Lista de conferência da resposta | Proposto |
 
 ### Complemento do calendário
@@ -560,3 +560,149 @@ Os temas 01, 02 e 03 têm prazo: perdem força depois de janeiro de 2027.
 > Por que você abriu o seu negócio? Conte nos comentários.
 >
 > #Empreendedorismo #EmpresaEFamilia #Proposito #Metas2027 #PequenosNegocios
+
+## 41 · Essencialismo: o que você precisa parar de fazer
+
+**Situação:** arte em validação · **Slides:** 7 · **Data:** 06/01/2027, 17h no Acre
+
+1. Empresário, o que você precisa · PARAR DE FAZER? · Uma lição do livro Essencialismo, de Greg McKeown
+2. Fazer menos, porém melhor · O livro defende que poucas coisas são essenciais e que a maioria pode esperar ou sair. · Quem tenta fazer tudo acaba avançando pouco em tudo. · No negócio, isso aparece no fim do dia: cansaço grande, resultado pequeno.
+3. Anote um dia de trabalho · Escreva tudo o que você fez e marque: · Trouxe venda ou lucro: Atender, vender, cobrar, produzir · Protegeu o negócio: Pagar contas, organizar, conferir · Só ocupou o tempo: O que ninguém sentiria falta
+4. Se não é um sim claro, é um não · McKeown sugere dar uma nota de 0 a 100 para cada escolha. Abaixo de 90, recuse. · Reunião sem assunto definido: 20 · Novo produto só porque pediram: 60 · Pedido que dá lucro e cabe no prazo: 95 · Notas de exemplo.
+5. Como dizer não com educação · Para um prazo impossível: "Para entregar bem feito, consigo na quinta. Pode ser?" · Para um desconto: "Neste preço eu não consigo manter a qualidade." · Para um convite: "Agora não posso assumir. Obrigado por lembrar de mim."
+6. Esta semana, escolha · Uma tarefa para parar de fazer: ______ · Uma tarefa para passar a alguém: ______ · Uma tarefa que merece mais tempo: ______ · O tempo que você libera deve ir para a terceira linha.
+7. O que você vai parar de fazer? · Escreva nos comentários e salve este post para rever na sexta-feira. · Siga @10passoscom para aprender gestão de um jeito simples.
+
+**Descrição:**
+
+> Em Essencialismo, Greg McKeown defende fazer menos, porém melhor. Para o empresário, a pergunta é: o que ocupa o seu dia sem ajudar o negócio?
+>
+> Como aplicar:
+> 1. Anote tudo o que você fez em um dia de trabalho.
+> 2. Marque o que trouxe venda ou lucro, o que protegeu o negócio e o que só ocupou o tempo.
+> 3. Dê uma nota de 0 a 100 para as novas escolhas. No livro, abaixo de 90 a resposta é não.
+> 4. Escolha uma tarefa para parar, uma para passar a alguém e uma que merece mais tempo.
+>
+> Dizer não a uma coisa é abrir espaço para outra mais importante.
+>
+> O que você vai parar de fazer esta semana?
+>
+> #Essencialismo #Produtividade #GestaoDoTempo #Empreendedorismo #PequenosNegocios
+
+## 17 · E se você precisar parar por uma semana?
+
+**Situação:** arte em validação · **Slides:** 7 · **Data:** 07/01/2027, 17h no Acre
+
+1. E se você precisar · PARAR POR 1 SEMANA? · Doença, viagem ou família: monte um plano antes de precisar.
+2. Se tudo depende de você, o negócio para junto · Continuidade é manter o essencial funcionando quando algo sai do normal. · Não precisa de um documento longo. Uma página já ajuda.
+3. 1. O que não pode parar? · Entregas já combinadas · Respostas aos clientes · Contas que vencem na semana · Escolha só o essencial. O resto pode esperar alguns dias.
+4. 2. Quem pode ajudar? · Entregas: Quem pode levar ou avisar o cliente · Atendimento: Quem responde às mensagens · Contas: Quem confere os vencimentos · Converse antes e pergunte se a pessoa aceita.
+5. 3. Mensagem para o cliente · Deixe pronta para enviar: "Oi, [nome]! Precisei parar por alguns dias. Seu pedido será entregue em [nova data]. Se preferir, podemos combinar outra solução. Obrigado pela compreensão." · Cliente avisado cedo tem tempo para se organizar.
+6. Seu plano em uma página · Não pode parar: ______ · Quem ajuda: ______ Telefone: ______ · Onde estão pedidos e contas: ______ · Reserva para esses dias: R$ ______ · Mostre para alguém de confiança e combine onde fica guardado.
+7. Quem cuidaria do seu negócio amanhã? · Envie este post para essa pessoa e preencham o plano juntos. · Siga @10passoscom para aprender gestão de um jeito simples.
+
+**Descrição:**
+
+> Uma doença, uma viagem ou um problema na família pode afastar você do negócio. O plano para esses dias deve ser feito antes.
+>
+> Em uma página, escreva:
+> 1. O que não pode parar: entregas, atendimento e contas da semana.
+> 2. Quem pode ajudar em cada parte, com telefone.
+> 3. Onde estão os pedidos, os contatos e os vencimentos.
+> 4. Quanto você tem de reserva para esses dias.
+>
+> Deixe também uma mensagem pronta para avisar os clientes e combinar novas datas. Mostre o plano a alguém de confiança e atualize a cada três meses.
+>
+> Quem cuidaria do seu negócio amanhã?
+>
+> #ContinuidadeDeNegocios #GestaoDeRiscos #Empreendedorismo #Planejamento #PequenosNegocios
+
+## 32 · "Quero vender mais" não é meta
+
+**Situação:** arte em validação · **Slides:** 7 · **Data:** 08/01/2027, 17h no Acre
+
+1. "Quero vender mais" · NÃO É META · É um desejo. Veja como transformar em meta.
+2. Meta responde a 4 perguntas · Quanto? · Até quando? · Como vou chegar lá? · Quando vou conferir? · Se faltar uma resposta, fica difícil saber se você está perto ou longe.
+3. Veja a diferença · Desejo: "Quero vender mais este ano." · Meta: "Vou vender R$ 6.400 por mês até março, oferecendo um plano semanal, e conferir toda sexta." · Exemplo da Marmitaria Sabor Caseiro, empresa fictícia, que hoje vende R$ 5.800 por mês.
+4. Divida até caber no dia · Falta vender por mês: R$ 600 · Preço de cada marmita: R$ 20 · Marmitas a mais no mês: 30 · Em 25 dias de trabalho: 1 OU 2 POR DIA · Agora parece possível? É isso que a conta faz. · Valores de exemplo.
+5. Antes de fechar o número · Cada venda a mais deixa lucro? · Você consegue atender com qualidade? · Tem dinheiro para comprar o material? · Se a resposta for não, arrume isso primeiro. Vender mais com prejuízo aumenta o prejuízo.
+6. Escreva a sua meta · Vou vender R$ ______ por mês · Até ______ · Fazendo ______ · Vou conferir toda ______ · Não bateu na primeira semana? Mude o "fazendo" antes de mudar a meta.
+7. Qual é a sua meta até março? · Escreva nos comentários com número e data. Salve este post para conferir toda semana. · Siga @10passoscom para aprender gestão de um jeito simples.
+
+**Descrição:**
+
+> "Quero vender mais" é um desejo. Para virar meta, ele precisa de número, prazo, ação e dia para conferir.
+>
+> Monte a sua:
+> 1. Quanto você quer vender por mês.
+> 2. Até quando.
+> 3. O que vai fazer de diferente para chegar lá.
+> 4. Em que dia da semana vai conferir.
+>
+> Depois, divida o que falta pelo preço médio e pelos dias de trabalho. No exemplo do carrossel, R$ 600 a mais por mês, com marmitas de R$ 20, são 30 marmitas, ou seja, uma ou duas a mais por dia.
+>
+> Antes de fechar o número, confirme se cada venda deixa lucro e se você consegue atender bem.
+>
+> Qual é a sua meta até março?
+>
+> #Vendas #MetasDeVendas #Empreendedorismo #GestaoEmpresarial #PequenosNegocios
+
+## 46 · O que nunca colocar na IA
+
+**Situação:** arte em validação · **Slides:** 7 · **Data:** 10/01/2027, 17h no Acre
+
+1. Empresário, antes de colar na IA, · PARE E OLHE · Algumas informações não devem sair do seu negócio.
+2. O que você não deve colar · Senhas e códigos de acesso · Dados de cartão e de conta · CPF, endereço e telefone de clientes · Dados de saúde ou documentos de pessoas · Contratos e informações sigilosas
+3. Por que tomar cuidado? · O texto que você envia vai para o sistema de outra empresa. Conforme o serviço e a configuração, ele pode ficar guardado ou ser usado para treinar a ferramenta. · E os dados do cliente são dele. A Lei Geral de Proteção de Dados também vale para pequenos negócios.
+4. Troque o dado por um apelido · Em vez de: "Escreva uma cobrança para Maria Souza, CPF tal, que deve R$ 350." · Escreva: "Escreva uma cobrança educada para um cliente com 10 dias de atraso. Deixe espaço para nome e valor." · Complete o nome e o valor depois, fora da IA. · Nome e valor de exemplo.
+5. Configure antes de usar · Procure a opção de privacidade ou de dados · Veja se dá para não usar suas conversas no treinamento · Use uma senha forte e só sua · Não deixe a conta aberta em outro aparelho
+6. Já colou algo que não devia? · Era uma senha: Troque agora · Eram dados de cartão: Avise o banco · Eram dados de cliente: Apague a conversa e busque orientação · Depois, combine a regra com quem trabalha com você.
+7. Sua equipe sabe disso? · Envie este post para quem usa IA no seu negócio e salve a lista. · Siga @10passoscom para aprender gestão de um jeito simples.
+
+**Descrição:**
+
+> A IA ajuda no trabalho, mas o que você cola nela vai para o sistema de outra empresa. Por isso, escolha bem o que compartilhar.
+>
+> Não coloque: senhas, dados de cartão ou conta, CPF, endereço, telefone, dados de saúde, documentos e informações sigilosas.
+>
+> Como usar com mais cuidado:
+> 1. Troque nomes e números por descrições, como "um cliente com 10 dias de atraso".
+> 2. Complete os dados depois, fora da IA.
+> 3. Confira as opções de privacidade da ferramenta.
+> 4. Combine a mesma regra com quem trabalha com você.
+>
+> Os dados dos clientes merecem o mesmo cuidado que você quer para os seus.
+>
+> Quem precisa ver esta lista?
+>
+> #InteligenciaArtificial #LGPD #SegurancaDigital #Empreendedorismo #PequenosNegocios
+
+## 38 · A família ajuda no negócio? Combine 4 coisas
+
+**Situação:** arte em validação · **Slides:** 7 · **Data:** 11/01/2027, 17h no Acre
+
+1. A família ajuda no negócio? · COMBINE 4 COISAS · Acordo claro protege a empresa e a convivência.
+2. "Depois a gente vê" vira problema · Quando nada é combinado, cada um imagina uma coisa. · Um acha que está ajudando · O outro acha que é obrigação · E ninguém fala de dinheiro · Uma conversa curta evita uma mágoa longa.
+3. 1 e 2: tarefa e horário · 1. O que cada um faz: "Você cuida das entregas. Eu cuido dos pedidos e do caixa." · 2. Quando começa e termina: "Terça e quinta, das 14h às 18h." · Tarefa de todo mundo costuma ser tarefa de ninguém.
+4. 3 e 4: dinheiro e decisão · 3. Quanto e como recebe: Combine o valor e o dia, e anote todo pagamento · 4. Quem decide o quê: "Compra acima de R$ 200, a gente conversa antes." · Trabalho frequente pode exigir registro. Pergunte a um contador qual é a forma correta no seu caso.
+5. Em casa é família · Escolha um horário para falar do negócio · Fora dele, deixe o assunto para depois · Corrija a tarefa, sem atacar a pessoa · Agradeça quando der certo · A empresa precisa de regras. A família precisa de vocês.
+6. Escrevam juntos · Tarefa de cada um: ______ · Dias e horários: ______ · Pagamento e dia: ______ · Decisões em conjunto: ______ · Revejam daqui a 30 dias. Combinado também se ajusta.
+7. Quem da sua família está com você no negócio? · Marque essa pessoa nos comentários e façam o combinado ainda esta semana. · Siga @10passoscom para aprender gestão de um jeito simples.
+
+**Descrição:**
+
+> Trabalhar com a família pode aproximar ou desgastar. O que faz diferença é combinar antes.
+>
+> Conversem sobre 4 pontos:
+> 1. O que cada um faz.
+> 2. Em que dias e horários.
+> 3. Quanto recebe, como e quando.
+> 4. Quais decisões precisam ser tomadas em conjunto.
+>
+> Escrevam o combinado e revejam daqui a 30 dias. Se um familiar trabalha com frequência no negócio, pergunte a um contador qual é a forma correta de registrar e pagar no seu caso.
+>
+> E definam um horário para falar da empresa. Fora dele, a casa volta a ser casa.
+>
+> Quem da sua família está com você no negócio?
+>
+> #EmpresaFamiliar #Empreendedorismo #EmpresaEFamilia #GestaoDePessoas #PequenosNegocios
