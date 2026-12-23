@@ -2,7 +2,7 @@
 
 **Atualizado em:** 23/12/2026
 **Situação:** artes dos temas 01, 02 e 03 em validação por Marcelo Sampaio. Demais temas propostos.
-**Regras:** [Padrão de produção dos carrosséis](PADRAO_CARROSSEIS.md)
+**Regras:** [Padrão de produção dos carrosséis](PADRAO_CARROSSEIS.md) · **Datas:** [Calendário dos carrosséis](CALENDARIO_CARROSSEIS.md)
 
 ## Temas
 
@@ -59,6 +59,23 @@ Propostos em 23/12/2026, a pedido de Marcelo Sampaio, sem roteiro nem arte. Segu
 | 35 | Disciplina não é força de vontade, é rotina | Execução | Rotina com dia, hora e tarefa pequena, para marcar o que cumpriu | Proposto |
 | 36 | Por que o plano de janeiro morre em fevereiro? | Execução | Lista de causas comuns e o ajuste para cada uma | Proposto |
 | 37 | Não bateu a meta? Faça isto antes de desistir | Revisão | 4 perguntas para corrigir o plano ou a meta | Proposto |
+
+### Família, livros e inteligência artificial
+
+Propostos em 23/12/2026 para atender à [grade semanal](CALENDARIO_CARROSSEIS.md), sem roteiro nem arte.
+
+| Nº | Tema | Assunto | O que o MEI leva | Situação |
+|---|---|---|---|---|
+| 38 | A família ajuda no negócio? Combine estas 4 coisas | Família | Acordo de tarefas, horários, pagamento e decisões | Proposto |
+| 39 | O mês foi difícil. Como falar de dinheiro em casa? | Família | Roteiro de conversa com três números e um combinado | Proposto |
+| 40 | Hábitos Atômicos, de James Clear: a meta aponta, a rotina leva | Livro | Uma rotina pequena ligada à meta | Proposto |
+| 41 | Essencialismo, de Greg McKeown: o que você precisa parar de fazer | Livro | Lista do que cortar esta semana | Proposto |
+| 42 | O Homem Mais Rico da Babilônia, de George S. Clason: guarde antes de gastar | Livro | Regra simples para começar a reserva do negócio | Proposto |
+| 43 | Os 7 Hábitos, de Stephen R. Covey: comece pelo fim | Livro | Descrição de como o negócio deve estar em dezembro | Proposto |
+| 44 | 5 tarefas em que a IA pode ajudar o MEI hoje | IA | Cinco pedidos prontos para copiar | Proposto |
+| 45 | Como pedir para a IA e receber uma resposta melhor | IA | Modelo de pedido para preencher | Proposto |
+| 46 | O que você nunca deve colocar na IA | IA | Lista de dados que não se compartilha | Proposto |
+| 47 | A IA erra com confiança: 4 conferências antes de usar | IA | Lista de conferência da resposta | Proposto |
 
 **Em reserva:** 10, O que não pode faltar em um orçamento (parecido com o 08), e 13, Perdão de dívidas do MEI (mais notícia do que gestão).
 

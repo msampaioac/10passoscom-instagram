@@ -24,3 +24,4 @@ posts/06_carrosseis/
 
 - [Padrão de produção dos carrosséis](../../docs/PADRAO_CARROSSEIS.md)
 - [Temas e roteiros](../../docs/ROTEIROS_CARROSSEIS.md)
+- [Calendário dos carrosséis](../../docs/CALENDARIO_CARROSSEIS.md)
