@@ -1,7 +1,7 @@
 # Carrosséis: temas e roteiros
 
 **Atualizado em:** 23/12/2026
-**Situação:** carrosséis de 23/12/2026 a 11/01/2027 aprovados e agendados, menos o de 09/01. A coluna Situação mostra cada tema.
+**Situação:** carrosséis de 23/12/2026 a 18/01/2027 aprovados e agendados, menos o de 09/01. A coluna Situação mostra cada tema.
 **Regras:** [Padrão de produção dos carrosséis](PADRAO_CARROSSEIS.md) · **Datas:** [Calendário dos carrosséis](CALENDARIO_CARROSSEIS.md)
 
 ## Temas
@@ -17,13 +17,13 @@ Cada tema entrega uma ferramenta: algo que o MEI preenche, calcula ou decide na 
 | 05 | Faturamento não é lucro: para onde foi o dinheiro? | Finanças | Conta do lucro do mês | Agendado |
 | 06 | Quanto você precisa vender por dia para pagar as contas? | Vendas | Meta diária mínima | Proposto |
 | 07 | Como reajustar o preço sem perder o cliente | Finanças e clientes | Passo a passo e mensagem de aviso | Proposto |
-| 08 | O cliente pediu orçamento e sumiu | Vendas | 3 mensagens prontas de retorno | Em validação |
-| 09 | Como cobrar um cliente atrasado sem perder a amizade | Finanças e clientes | Mensagens de cobrança por etapa | Em validação |
+| 08 | O cliente pediu orçamento e sumiu | Vendas | 3 mensagens prontas de retorno | Agendado |
+| 09 | Como cobrar um cliente atrasado sem perder a amizade | Finanças e clientes | Mensagens de cobrança por etapa | Agendado |
 | 11 | Caderno, planilha ou sistema: qual serve para você hoje? | Processos | Teste rápido de escolha | Proposto |
 | 12 | Golpes contra o MEI: como reconhecer uma cobrança falsa | Riscos | Lista de conferência antes de pagar | Proposto |
 | 14 | Como está a saúde do seu negócio? | Diagnóstico | Autoavaliação com nota e 3 prioridades | Proposto |
 | 15 | Seu produto mais vendido é o que dá mais lucro? | Produtos e serviços | Comparação de lucro por produto | Proposto |
-| 16 | Tire uma melhoria do papel em 4 semanas | Projetos | Mini plano com etapa, prazo e responsável | Em validação |
+| 16 | Tire uma melhoria do papel em 4 semanas | Projetos | Mini plano com etapa, prazo e responsável | Agendado |
 | 17 | E se você precisar parar por uma semana? | Continuidade | Plano de emergência de uma página | Agendado |
 
 ### Temas novos, a partir da crença, do propósito e da missão
@@ -35,7 +35,7 @@ Propostos em 23/12/2026, sem roteiro nem arte. A crença da 10Passos é que o em
 | 18 | Seu negócio sustenta a sua família ou a sua família sustenta o negócio? | Crença: famílias | Conta para separar o dinheiro e definir quanto retirar por mês | Agendado |
 | 19 | O que você quer que o seu negócio mude na sua vida? | Propósito: transformar vidas | Uma frase com o seu motivo e uma meta ligada a ele | Agendado |
 | 20 | Quem do seu bairro cresce junto com você? | Crença: comunidades | Lista de fornecedores e parceiros locais para procurar | Proposto |
-| 21 | Dá para tirar folga sendo dono do negócio? | Propósito: transformar vidas | Semana planejada com um dia de descanso e aviso aos clientes | Em validação |
+| 21 | Dá para tirar folga sendo dono do negócio? | Propósito: transformar vidas | Semana planejada com um dia de descanso e aviso aos clientes | Agendado |
 | 22 | 5 números que todo empresário precisa saber | Crença: clareza | Ficha com vendas, custos, lucro, contas a pagar e reserva | Agendado |
 | 23 | Antes de dizer sim, faça estas 4 perguntas | Princípio: autonomia | Roteiro de decisão para desconto, compra e encomenda grande | Proposto |
 | 24 | Vale a pena pegar esse empréstimo? | Missão: autonomia | Conta da parcela contra o que sobra no mês | Proposto |
@@ -56,7 +56,7 @@ Propostos em 23/12/2026, a pedido de Marcelo Sampaio, sem roteiro nem arte. Segu
 | 32 | "Quero vender mais" não é meta | Metas | Modelo de meta com número, prazo e motivo | Agendado |
 | 33 | Sua meta do ano cabe nesta semana? | Metas | Conta que divide a meta do ano em mês, semana e dia | Proposto |
 | 34 | Você tem 10 prioridades? Então não tem nenhuma | Prioridades | Filtro para escolher 3 prioridades para 90 dias | Proposto |
-| 35 | Disciplina não é força de vontade, é rotina | Execução | Rotina com dia, hora e tarefa pequena, para marcar o que cumpriu | Em validação |
+| 35 | Disciplina não é força de vontade, é rotina | Execução | Rotina com dia, hora e tarefa pequena, para marcar o que cumpriu | Agendado |
 | 36 | Por que o plano de janeiro morre em fevereiro? | Execução | Lista de causas comuns e o ajuste para cada uma | Proposto |
 | 37 | Não bateu a meta? Faça isto antes de desistir | Revisão | 4 perguntas para corrigir o plano ou a meta | Proposto |
 
@@ -75,7 +75,7 @@ Propostos em 23/12/2026 para atender à [grade semanal](CALENDARIO_CARROSSEIS.md
 | 44 | 5 tarefas em que a IA pode ajudar o empresário hoje | IA | Cinco pedidos prontos para copiar | Agendado |
 | 45 | Como pedir para a IA e receber uma resposta melhor | IA | Modelo de pedido para preencher | Agendado |
 | 46 | O que você nunca deve colocar na IA | IA | Lista de dados que não se compartilha | Agendado |
-| 47 | A IA erra com confiança: 4 conferências antes de usar | IA | Lista de conferência da resposta | Em validação |
+| 47 | A IA erra com confiança: 4 conferências antes de usar | IA | Lista de conferência da resposta | Agendado |
 
 ### Complemento do calendário
 
@@ -85,7 +85,7 @@ Propostos em 23/12/2026 para cobrir o período até 05/02/2027 sem repetir tema.
 |---|---|---|---|---|
 | 48 | Feche o ano em 30 minutos: o que guardar, cortar e começar | Organização | Lista de fechamento do ano para preencher | Agendado |
 | 49 | Se você faltar, sua família sabe cuidar do negócio? | Família | Ficha com contatos, contas e tarefas essenciais | Proposto |
-| 50 | Comece pelo Porquê: por que o cliente deveria escolher você? | Livro, de Simon Sinek | Uma frase que explica por que o negócio existe | Em validação |
+| 50 | Comece pelo Porquê: por que o cliente deveria escolher você? | Livro, de Simon Sinek | Uma frase que explica por que o negócio existe | Agendado |
 | 51 | A Startup Enxuta: teste pequeno antes de gastar muito | Livro, de Eric Ries | Teste simples de uma ideia, com prazo e limite de gasto | Proposto |
 | 52 | Como Fazer Amigos e Influenciar Pessoas: o cliente quer ser ouvido | Livro, de Dale Carnegie | 3 perguntas para ouvir melhor o cliente | Proposto |
 | 53 | Faltou luz, internet ou fornecedor. E agora? | Continuidade | Alternativa para cada falta que pode parar o negócio | Proposto |
@@ -709,7 +709,7 @@ Os temas 01, 02 e 03 têm prazo: perdem força depois de janeiro de 2027.
 
 ## 35 · Disciplina não é força de vontade, é rotina
 
-**Situação:** arte em validação · **Slides:** 7 · **Data:** 12/01/2027, 17h no Acre
+**Situação:** aprovado em 23/12/2026 e agendado · **Slides:** 7 · **Data:** 12/01/2027, 17h no Acre
 
 1. Disciplina não é força de vontade. · É ROTINA · Monte a sua com dia, hora e uma tarefa pequena.
 2. Vontade muda todo dia · Na segunda você está animado. Na quinta, cansado e cheio de pedidos. · Se a gestão depende do seu ânimo, ela para justamente na semana mais difícil. · Rotina resolve isso: você já sabe o que fazer e quando.
@@ -738,7 +738,7 @@ Os temas 01, 02 e 03 têm prazo: perdem força depois de janeiro de 2027.
 
 ## 50 · Comece pelo Porquê: por que o cliente deveria escolher você?
 
-**Situação:** arte em validação · **Slides:** 7 · **Data:** 13/01/2027, 17h no Acre
+**Situação:** aprovado em 23/12/2026 e agendado · **Slides:** 7 · **Data:** 13/01/2027, 17h no Acre
 
 1. Por que o cliente deveria escolher · VOCÊ? · Uma lição do livro Comece pelo Porquê, de Simon Sinek
 2. A ideia do livro · Por quê: A razão de o seu negócio existir · Como: O seu jeito de fazer · O quê: O que você vende · Muita gente começa falando do que vende. Sinek sugere começar pelo porquê.
@@ -767,7 +767,7 @@ Os temas 01, 02 e 03 têm prazo: perdem força depois de janeiro de 2027.
 
 ## 16 · Tire uma melhoria do papel em 4 semanas
 
-**Situação:** arte em validação · **Slides:** 7 · **Data:** 14/01/2027, 17h no Acre
+**Situação:** aprovado em 23/12/2026 e agendado · **Slides:** 7 · **Data:** 14/01/2027, 17h no Acre
 
 1. Tire uma melhoria do papel em · 4 SEMANAS · Um projeto pequeno, com começo, prazo e fim.
 2. Por que a ideia não sai do papel? · É grande demais · Não tem data · Ninguém ficou responsável · Outra ideia entrou na frente · Projeto resolve isso com etapa, prazo e responsável.
@@ -797,7 +797,7 @@ Os temas 01, 02 e 03 têm prazo: perdem força depois de janeiro de 2027.
 
 ## 08 · O cliente pediu orçamento e sumiu
 
-**Situação:** arte em validação · **Slides:** 7 · **Data:** 15/01/2027, 17h no Acre
+**Situação:** aprovado em 23/12/2026 e agendado · **Slides:** 7 · **Data:** 15/01/2027, 17h no Acre
 
 1. O cliente pediu orçamento · E SUMIU? · 3 mensagens para retomar a conversa sem pressionar.
 2. Silêncio nem sempre é não · O cliente pode ter: · Esquecido de responder · Ficado com uma dúvida · Achado caro e ficado sem jeito · Deixado para depois · Sem perguntar, você não sabe qual foi.
@@ -826,7 +826,7 @@ Os temas 01, 02 e 03 têm prazo: perdem força depois de janeiro de 2027.
 
 ## 09 · Como cobrar um cliente atrasado sem perder a amizade
 
-**Situação:** arte em validação · **Slides:** 7 · **Data:** 16/01/2027, 17h no Acre
+**Situação:** aprovado em 23/12/2026 e agendado · **Slides:** 7 · **Data:** 16/01/2027, 17h no Acre
 
 1. Cobrar um cliente atrasado sem · PERDER A AMIZADE · O que dizer em cada etapa do atraso.
 2. Cobrar não é ofender · Você entregou o trabalho. Receber faz parte do combinado. · Enquanto o cliente não paga, é o seu caixa que cobre o material e o tempo. · Quanto antes você fala, mais fácil é a conversa.
@@ -856,7 +856,7 @@ Os temas 01, 02 e 03 têm prazo: perdem força depois de janeiro de 2027.
 
 ## 47 · A IA erra com confiança: 4 conferências antes de usar
 
-**Situação:** arte em validação · **Slides:** 7 · **Data:** 17/01/2027, 17h no Acre
+**Situação:** aprovado em 23/12/2026 e agendado · **Slides:** 7 · **Data:** 17/01/2027, 17h no Acre
 
 1. Empresário, a IA · ERRA COM CONFIANÇA · Faça 4 conferências antes de usar a resposta.
 2. Texto bonito não é prova · A IA monta respostas prováveis a partir do que aprendeu. Às vezes, ela inventa um dado e escreve com toda a certeza. · Quem assina a proposta, o preço e a mensagem é você.
@@ -884,7 +884,7 @@ Os temas 01, 02 e 03 têm prazo: perdem força depois de janeiro de 2027.
 
 ## 21 · Dá para tirar folga sendo dono do negócio?
 
-**Situação:** arte em validação · **Slides:** 7 · **Data:** 18/01/2027, 17h no Acre
+**Situação:** aprovado em 23/12/2026 e agendado · **Slides:** 7 · **Data:** 18/01/2027, 17h no Acre
 
 1. Dá para tirar · FOLGA · sendo dono do negócio? Dá, se ela entrar no plano.
 2. Folga que espera sobrar tempo não chega · Sempre vai existir mais um pedido, mais uma mensagem, mais uma conta. · Quem está em casa também espera por você. E dono cansado erra mais e decide pior.
