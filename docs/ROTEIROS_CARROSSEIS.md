@@ -17,13 +17,13 @@ Cada tema entrega uma ferramenta: algo que o MEI preenche, calcula ou decide na 
 | 05 | Faturamento não é lucro: para onde foi o dinheiro? | Finanças | Conta do lucro do mês | Agendado |
 | 06 | Quanto você precisa vender por dia para pagar as contas? | Vendas | Meta diária mínima | Proposto |
 | 07 | Como reajustar o preço sem perder o cliente | Finanças e clientes | Passo a passo e mensagem de aviso | Proposto |
-| 08 | O cliente pediu orçamento e sumiu | Vendas | 3 mensagens prontas de retorno | Proposto |
-| 09 | Como cobrar um cliente atrasado sem perder a amizade | Finanças e clientes | Mensagens de cobrança por etapa | Proposto |
+| 08 | O cliente pediu orçamento e sumiu | Vendas | 3 mensagens prontas de retorno | Em validação |
+| 09 | Como cobrar um cliente atrasado sem perder a amizade | Finanças e clientes | Mensagens de cobrança por etapa | Em validação |
 | 11 | Caderno, planilha ou sistema: qual serve para você hoje? | Processos | Teste rápido de escolha | Proposto |
 | 12 | Golpes contra o MEI: como reconhecer uma cobrança falsa | Riscos | Lista de conferência antes de pagar | Proposto |
 | 14 | Como está a saúde do seu negócio? | Diagnóstico | Autoavaliação com nota e 3 prioridades | Proposto |
 | 15 | Seu produto mais vendido é o que dá mais lucro? | Produtos e serviços | Comparação de lucro por produto | Proposto |
-| 16 | Tire uma melhoria do papel em 4 semanas | Projetos | Mini plano com etapa, prazo e responsável | Proposto |
+| 16 | Tire uma melhoria do papel em 4 semanas | Projetos | Mini plano com etapa, prazo e responsável | Em validação |
 | 17 | E se você precisar parar por uma semana? | Continuidade | Plano de emergência de uma página | Agendado |
 
 ### Temas novos, a partir da crença, do propósito e da missão
@@ -35,7 +35,7 @@ Propostos em 23/12/2026, sem roteiro nem arte. A crença da 10Passos é que o em
 | 18 | Seu negócio sustenta a sua família ou a sua família sustenta o negócio? | Crença: famílias | Conta para separar o dinheiro e definir quanto retirar por mês | Agendado |
 | 19 | O que você quer que o seu negócio mude na sua vida? | Propósito: transformar vidas | Uma frase com o seu motivo e uma meta ligada a ele | Agendado |
 | 20 | Quem do seu bairro cresce junto com você? | Crença: comunidades | Lista de fornecedores e parceiros locais para procurar | Proposto |
-| 21 | Dá para tirar folga sendo dono do negócio? | Propósito: transformar vidas | Semana planejada com um dia de descanso e aviso aos clientes | Proposto |
+| 21 | Dá para tirar folga sendo dono do negócio? | Propósito: transformar vidas | Semana planejada com um dia de descanso e aviso aos clientes | Em validação |
 | 22 | 5 números que todo empresário precisa saber | Crença: clareza | Ficha com vendas, custos, lucro, contas a pagar e reserva | Agendado |
 | 23 | Antes de dizer sim, faça estas 4 perguntas | Princípio: autonomia | Roteiro de decisão para desconto, compra e encomenda grande | Proposto |
 | 24 | Vale a pena pegar esse empréstimo? | Missão: autonomia | Conta da parcela contra o que sobra no mês | Proposto |
@@ -56,7 +56,7 @@ Propostos em 23/12/2026, a pedido de Marcelo Sampaio, sem roteiro nem arte. Segu
 | 32 | "Quero vender mais" não é meta | Metas | Modelo de meta com número, prazo e motivo | Agendado |
 | 33 | Sua meta do ano cabe nesta semana? | Metas | Conta que divide a meta do ano em mês, semana e dia | Proposto |
 | 34 | Você tem 10 prioridades? Então não tem nenhuma | Prioridades | Filtro para escolher 3 prioridades para 90 dias | Proposto |
-| 35 | Disciplina não é força de vontade, é rotina | Execução | Rotina com dia, hora e tarefa pequena, para marcar o que cumpriu | Proposto |
+| 35 | Disciplina não é força de vontade, é rotina | Execução | Rotina com dia, hora e tarefa pequena, para marcar o que cumpriu | Em validação |
 | 36 | Por que o plano de janeiro morre em fevereiro? | Execução | Lista de causas comuns e o ajuste para cada uma | Proposto |
 | 37 | Não bateu a meta? Faça isto antes de desistir | Revisão | 4 perguntas para corrigir o plano ou a meta | Proposto |
 
@@ -75,7 +75,7 @@ Propostos em 23/12/2026 para atender à [grade semanal](CALENDARIO_CARROSSEIS.md
 | 44 | 5 tarefas em que a IA pode ajudar o empresário hoje | IA | Cinco pedidos prontos para copiar | Agendado |
 | 45 | Como pedir para a IA e receber uma resposta melhor | IA | Modelo de pedido para preencher | Agendado |
 | 46 | O que você nunca deve colocar na IA | IA | Lista de dados que não se compartilha | Agendado |
-| 47 | A IA erra com confiança: 4 conferências antes de usar | IA | Lista de conferência da resposta | Proposto |
+| 47 | A IA erra com confiança: 4 conferências antes de usar | IA | Lista de conferência da resposta | Em validação |
 
 ### Complemento do calendário
 
@@ -85,7 +85,7 @@ Propostos em 23/12/2026 para cobrir o período até 05/02/2027 sem repetir tema.
 |---|---|---|---|---|
 | 48 | Feche o ano em 30 minutos: o que guardar, cortar e começar | Organização | Lista de fechamento do ano para preencher | Agendado |
 | 49 | Se você faltar, sua família sabe cuidar do negócio? | Família | Ficha com contatos, contas e tarefas essenciais | Proposto |
-| 50 | Comece pelo Porquê: por que o cliente deveria escolher você? | Livro, de Simon Sinek | Uma frase que explica por que o negócio existe | Proposto |
+| 50 | Comece pelo Porquê: por que o cliente deveria escolher você? | Livro, de Simon Sinek | Uma frase que explica por que o negócio existe | Em validação |
 | 51 | A Startup Enxuta: teste pequeno antes de gastar muito | Livro, de Eric Ries | Teste simples de uma ideia, com prazo e limite de gasto | Proposto |
 | 52 | Como Fazer Amigos e Influenciar Pessoas: o cliente quer ser ouvido | Livro, de Dale Carnegie | 3 perguntas para ouvir melhor o cliente | Proposto |
 | 53 | Faltou luz, internet ou fornecedor. E agora? | Continuidade | Alternativa para cada falta que pode parar o negócio | Proposto |
@@ -706,3 +706,209 @@ Os temas 01, 02 e 03 têm prazo: perdem força depois de janeiro de 2027.
 > Quem da sua família está com você no negócio?
 >
 > #EmpresaFamiliar #Empreendedorismo #EmpresaEFamilia #GestaoDePessoas #PequenosNegocios
+
+## 35 · Disciplina não é força de vontade, é rotina
+
+**Situação:** arte em validação · **Slides:** 7 · **Data:** 12/01/2027, 17h no Acre
+
+1. Disciplina não é força de vontade. · É ROTINA · Monte a sua com dia, hora e uma tarefa pequena.
+2. Vontade muda todo dia · Na segunda você está animado. Na quinta, cansado e cheio de pedidos. · Se a gestão depende do seu ânimo, ela para justamente na semana mais difícil. · Rotina resolve isso: você já sabe o que fazer e quando.
+3. Toda rotina tem 3 partes · Dia: Sempre o mesmo dia da semana · Hora: Logo depois de algo que você já faz · Tarefa pequena: Cabe em 10 minutos e tem fim · "Organizar as finanças" é grande demais. "Anotar as vendas de hoje" cabe no dia.
+4. Um exemplo de semana · Segunda, 8h: PLANEJAR A SEMANA · Quarta, 18h: COBRAR ATRASADOS · Sexta, 18h: SOMAR AS VENDAS · São 10 minutos por vez. Meia hora na semana.
+5. Falhou um dia? Volte no próximo · Não tente compensar tudo de uma vez · Descubra o que atrapalhou · Mude a hora, se for preciso · Diminua a tarefa, mas não pare · Disciplina é voltar rápido. Ninguém acerta todos os dias.
+6. Marque o que cumpriu · Semana 1: ______ · Semana 2: ______ · Semana 3: ______ · Semana 4: ______ · Escolha uma tarefa só para começar. Depois de 4 semanas, inclua a segunda.
+7. Qual vai ser a sua primeira rotina? · Escreva nos comentários com dia e hora. Salve este post para marcar as 4 semanas. · Siga @10passoscom para aprender gestão de um jeito simples.
+
+**Descrição:**
+
+> Disciplina parece um dom, mas no negócio ela funciona melhor como rotina: dia certo, hora certa e uma tarefa pequena.
+>
+> Como montar a sua:
+> 1. Escolha uma tarefa que cabe em 10 minutos.
+> 2. Defina o dia e a hora, logo depois de algo que você já faz.
+> 3. Marque cada semana cumprida.
+> 4. Se falhar, volte no próximo dia, sem tentar compensar tudo.
+> 5. Depois de 4 semanas, inclua a segunda tarefa.
+>
+> Um bom começo é somar as vendas toda sexta-feira. Em um mês, você já tem 4 anotações para comparar.
+>
+> Qual vai ser a sua primeira rotina?
+>
+> #Disciplina #Rotina #Organizacao #Empreendedorismo #PequenosNegocios
+
+## 50 · Comece pelo Porquê: por que o cliente deveria escolher você?
+
+**Situação:** arte em validação · **Slides:** 7 · **Data:** 13/01/2027, 17h no Acre
+
+1. Por que o cliente deveria escolher · VOCÊ? · Uma lição do livro Comece pelo Porquê, de Simon Sinek
+2. A ideia do livro · Por quê: A razão de o seu negócio existir · Como: O seu jeito de fazer · O quê: O que você vende · Muita gente começa falando do que vende. Sinek sugere começar pelo porquê.
+3. Compare as duas frases · Só o quê: "Vendo marmitas. Peça a sua." · Começando pelo porquê: "Quem trabalha o dia todo merece comida de casa. Por isso eu cozinho cedo e entrego antes do almoço. Quer a sua?" · Exemplo da Marmitaria Sabor Caseiro, empresa fictícia.
+4. "Ganhar dinheiro" é resultado · Para Sinek, o lucro é consequência, não o porquê. · Você precisa dele para continuar. Mas o cliente quer saber o que muda na vida dele. · Porquê também não substitui qualidade, prazo e preço justo. Ele dá sentido a tudo isso.
+5. Encontre o seu · Que problema me incomodava quando comecei? · Quem eu gosto de ajudar? · O que os clientes agradecem? · Do que eu não abro mão no trabalho? · Pergunte também a 3 clientes: "por que você compra de mim?"
+6. Escreva em uma frase · Eu acredito que ______ · Por isso, eu ______ · Para que o cliente ______ · Use no seu perfil, no atendimento e no orçamento. E confira: o seu trabalho mostra isso?
+7. Por que o seu negócio existe? · Escreva a sua frase nos comentários e salve este post para melhorar o texto do seu perfil. · Siga @10passoscom para aprender gestão de um jeito simples.
+
+**Descrição:**
+
+> Em Comece pelo Porquê, Simon Sinek mostra que muitas empresas falam primeiro do que vendem, quando poderiam começar pela razão de existir.
+>
+> Para aplicar no seu negócio, complete:
+> 1. Eu acredito que...
+> 2. Por isso, eu...
+> 3. Para que o cliente...
+>
+> Depois, pergunte a 3 clientes por que eles compram de você. Compare as respostas com a sua frase: pode aparecer um motivo que você nem percebia.
+>
+> Use o resultado no perfil, no atendimento e nos orçamentos. E lembre: o porquê aproxima, mas qualidade, prazo e preço justo sustentam a relação.
+>
+> Por que o seu negócio existe?
+>
+> #ComecePeloPorque #SimonSinek #Proposito #Empreendedorismo #PequenosNegocios
+
+## 16 · Tire uma melhoria do papel em 4 semanas
+
+**Situação:** arte em validação · **Slides:** 7 · **Data:** 14/01/2027, 17h no Acre
+
+1. Tire uma melhoria do papel em · 4 SEMANAS · Um projeto pequeno, com começo, prazo e fim.
+2. Por que a ideia não sai do papel? · É grande demais · Não tem data · Ninguém ficou responsável · Outra ideia entrou na frente · Projeto resolve isso com etapa, prazo e responsável.
+3. Escolha uma só · Dê preferência para a melhoria que: · Resolve um problema que se repete · Cabe em 4 semanas · Cabe no seu dinheiro de hoje · As outras vão para uma lista. Elas não se perdem, só esperam.
+4. Divida em 4 etapas · Semana 1: decidir: O que muda, quanto custa e quem faz · Semana 2: preparar: Comprar, escrever, combinar · Semana 3: testar: Com poucos clientes · Semana 4: ajustar e adotar: Corrigir e virar rotina
+5. Exemplo: pedido sem erro · Semana 1: Listar o que todo pedido precisa ter · Semana 2: Criar uma mensagem padrão · Semana 3: Usar com 5 clientes · Semana 4: Corrigir e usar com todos · Exemplo da Marmitaria Sabor Caseiro, empresa fictícia.
+6. Seu plano de 4 semanas · Melhoria: ______ · Começa em ______ e termina em ______ · Quem faz: ______ · Quanto posso gastar: R$ ______ · Vou saber que deu certo quando ______
+7. Qual melhoria sai do papel até fevereiro? · Escreva nos comentários e salve este post para acompanhar as 4 semanas. · Siga @10passoscom para aprender gestão de um jeito simples.
+
+**Descrição:**
+
+> Aquela melhoria que você adia há meses pode virar um projeto pequeno, de 4 semanas.
+>
+> Como organizar:
+> Semana 1: decida o que muda, quanto custa e quem faz.
+> Semana 2: prepare o que for preciso.
+> Semana 3: teste com poucos clientes.
+> Semana 4: corrija e transforme em rotina.
+>
+> Escolha uma melhoria por vez. De preferência, uma que resolva um problema repetido e caiba no seu dinheiro de hoje. Anote as outras ideias em uma lista para depois.
+>
+> E defina antes como vai saber que deu certo: menos erros, menos tempo ou mais clientes atendidos.
+>
+> Qual melhoria você vai tirar do papel?
+>
+> #GestaoDeProjetos #MelhoriaContinua #Planejamento #Empreendedorismo #PequenosNegocios
+
+## 08 · O cliente pediu orçamento e sumiu
+
+**Situação:** arte em validação · **Slides:** 7 · **Data:** 15/01/2027, 17h no Acre
+
+1. O cliente pediu orçamento · E SUMIU? · 3 mensagens para retomar a conversa sem pressionar.
+2. Silêncio nem sempre é não · O cliente pode ter: · Esquecido de responder · Ficado com uma dúvida · Achado caro e ficado sem jeito · Deixado para depois · Sem perguntar, você não sabe qual foi.
+3. 1. No dia seguinte: tire a dúvida · Mensagem pronta: "Oi, [nome]! Conseguiu ver o orçamento? Se ficou alguma dúvida sobre o que está incluído, eu explico por aqui." · O objetivo é ajudar a decidir, não cobrar resposta.
+4. 2. Depois de 3 dias: dê uma opção · Mensagem pronta: "Oi, [nome]! Se o valor ou o prazo não couber agora, posso montar uma opção menor. Quer que eu envie?" · Mude o que está incluído. Baixar só o preço tira o seu lucro.
+5. 3. Depois de 7 dias: feche com respeito · Mensagem pronta: "Oi, [nome]! Vou encerrar este orçamento por aqui, para não incomodar. Se quiser retomar, é só me chamar. Obrigado!" · Depois desta, pare. Insistir demais fecha a porta.
+6. Evite o sumiço no próximo · Pergunte para quando a pessoa precisa · Escreva o que está incluído · Coloque a validade do orçamento · Combine o dia do retorno · Anote cada orçamento e o dia de voltar a falar. Memória falha.
+7. Quantos orçamentos estão sem resposta? · Escolha um e envie a mensagem hoje. Salve este post para usar as outras duas. · Siga @10passoscom para aprender gestão de um jeito simples.
+
+**Descrição:**
+
+> O cliente pediu o orçamento e não respondeu mais? Antes de desistir, faça um retorno educado. Ele pode ter esquecido ou ficado com uma dúvida.
+>
+> Sugestão de sequência:
+> 1. No dia seguinte: pergunte se ficou alguma dúvida.
+> 2. Depois de 3 dias: ofereça uma opção menor, mudando o que está incluído.
+> 3. Depois de 7 dias: encerre com respeito e deixe a porta aberta.
+>
+> Os prazos são um ponto de partida. Ajuste ao seu tipo de venda.
+>
+> Nos próximos orçamentos, escreva o que está incluído, coloque a validade e combine o dia do retorno. Isso evita boa parte do silêncio.
+>
+> Quantos orçamentos você tem sem resposta hoje?
+>
+> #Vendas #Orcamento #Atendimento #Empreendedorismo #PequenosNegocios
+
+## 09 · Como cobrar um cliente atrasado sem perder a amizade
+
+**Situação:** arte em validação · **Slides:** 7 · **Data:** 16/01/2027, 17h no Acre
+
+1. Cobrar um cliente atrasado sem · PERDER A AMIZADE · O que dizer em cada etapa do atraso.
+2. Cobrar não é ofender · Você entregou o trabalho. Receber faz parte do combinado. · Enquanto o cliente não paga, é o seu caixa que cobre o material e o tempo. · Quanto antes você fala, mais fácil é a conversa.
+3. 1. Um dia antes: lembre · Mensagem pronta: "Oi, [nome]! Passando para lembrar que o pagamento de R$ [valor] vence amanhã. Quer que eu envie o Pix?" · Muito atraso é só esquecimento. O lembrete resolve sem cobrança.
+4. 2. Venceu: pergunte · Com 2 dias de atraso: "Oi, [nome]! Ainda não vi o pagamento de R$ [valor]. Aconteceu alguma coisa?" · Com 7 dias de atraso: "Oi, [nome]! Preciso fechar esse valor. Você consegue pagar até [data] ou prefere dividir em 2 vezes?"
+5. 3. Combinou? Escreva · Mensagem pronta: "Combinado, [nome]: 2 parcelas de R$ [valor], em [data] e [data]. Até lá, os novos pedidos ficam com pagamento na hora. Pode ser?" · Acordo escrito evita dúvida e nova discussão.
+6. O que nunca fazer · Cobrar em grupo ou em comentário · Contar a dívida para outras pessoas · Ameaçar ou humilhar · O Código de Defesa do Consumidor proíbe expor o cliente ao ridículo, constranger ou ameaçar na cobrança.
+7. Quem está devendo para você hoje? · Faça a lista, escolha a mensagem certa e salve este post para a próxima cobrança. · Siga @10passoscom para aprender gestão de um jeito simples.
+
+**Descrição:**
+
+> Cobrar dá vergonha, mas o atraso do cliente sai do seu caixa. Com respeito e um passo de cada vez, dá para receber e manter a relação.
+>
+> A sequência:
+> 1. Um dia antes do vencimento, envie um lembrete.
+> 2. Com 2 dias de atraso, pergunte se aconteceu alguma coisa.
+> 3. Com 7 dias, peça uma data ou ofereça dividir.
+> 4. Escreva o que foi combinado, com valores e datas.
+>
+> Nunca cobre em público, ameace ou humilhe. O artigo 42 do Código de Defesa do Consumidor proíbe esse tipo de cobrança.
+>
+> E anote quem deve, quanto e desde quando. Sem lista, a cobrança fica para depois.
+>
+> Qual parte da cobrança é mais difícil para você?
+>
+> #Cobranca #FluxoDeCaixa #GestaoFinanceira #Empreendedorismo #PequenosNegocios
+
+## 47 · A IA erra com confiança: 4 conferências antes de usar
+
+**Situação:** arte em validação · **Slides:** 7 · **Data:** 17/01/2027, 17h no Acre
+
+1. Empresário, a IA · ERRA COM CONFIANÇA · Faça 4 conferências antes de usar a resposta.
+2. Texto bonito não é prova · A IA monta respostas prováveis a partir do que aprendeu. Às vezes, ela inventa um dado e escreve com toda a certeza. · Quem assina a proposta, o preço e a mensagem é você.
+3. 1 e 2: números e datas · 1. Refaça a conta: Use a calculadora para preço, desconto e parcela · 2. Confira a data e a regra: Prazo e imposto mudam. Veja no site oficial ou com um contador · Erro aqui custa dinheiro.
+4. 3 e 4: fonte e promessa · 3. Peça a fonte e abra o link: A fonte também pode ser inventada · 4. Leia como cliente: A resposta promete prazo, garantia ou desconto que você não oferece? · O que está escrito o cliente pode cobrar.
+5. Peça ajuda para conferir · Copie e use: "Separe na sua resposta: o que é fato, o que é suposição e o que eu preciso confirmar. Se não souber, diga que não sabe." · Isso ajuda a achar os pontos fracos, mas não substitui a sua conferência.
+6. Antes de copiar e enviar · Refiz as contas · Conferi datas e regras · Abri as fontes · Cumpro tudo o que está prometido · Quanto maior o prejuízo de um erro, maior deve ser a conferência.
+7. A IA já errou com você? · Conte nos comentários o que aconteceu e salve a lista para conferir a próxima resposta. · Siga @10passoscom para aprender gestão de um jeito simples.
+
+**Descrição:**
+
+> A IA pode escrever uma informação errada com o mesmo tom seguro de uma certa. Por isso, confira antes de usar no seu negócio.
+>
+> 4 conferências:
+> 1. Refaça as contas de preço, desconto e parcela.
+> 2. Confirme datas, regras e impostos no site oficial ou com um contador.
+> 3. Peça a fonte e abra o link, porque ela também pode ser inventada.
+> 4. Leia como cliente e veja se o texto promete algo que você não oferece.
+>
+> Um texto para divulgação pede uma leitura atenta. Um preço, um contrato ou um imposto pede conferência completa.
+>
+> A IA já errou com você? Conte nos comentários.
+>
+> #InteligenciaArtificial #IAnosNegocios #Produtividade #Empreendedorismo #PequenosNegocios
+
+## 21 · Dá para tirar folga sendo dono do negócio?
+
+**Situação:** arte em validação · **Slides:** 7 · **Data:** 18/01/2027, 17h no Acre
+
+1. Dá para tirar · FOLGA · sendo dono do negócio? Dá, se ela entrar no plano.
+2. Folga que espera sobrar tempo não chega · Sempre vai existir mais um pedido, mais uma mensagem, mais uma conta. · Quem está em casa também espera por você. E dono cansado erra mais e decide pior.
+3. Escolha o dia pelo movimento · Veja as vendas de cada dia da semana · Encontre o dia mais fraco · Confira com a família qual dia funciona · Se um dia inteiro não cabe agora, comece com meio período.
+4. Prepare a semana · Três dias antes: Avise os clientes e combine as entregas · Na véspera: Adiante o que vence e deixe a resposta automática pronta · No dia: Celular do trabalho desligado ou longe
+5. Mensagem para o cliente · Deixe pronta: "Olá! Hoje não temos atendimento. Voltamos amanhã, às 8h, e respondemos por ordem de chegada. Obrigado!" · Horário claro mostra organização. O cliente sabe quando terá resposta.
+6. A folga também tem conta · Venda média do dia mais fraco: R$ 120 · Dias de folga no mês: 4 · Para distribuir nos outros dias: R$ 480 · Em 22 dias de trabalho, são cerca de R$ 22 a mais por dia. · Valores de exemplo. Considera que a venda do dia de folga se perde.
+7. Qual vai ser o seu dia de folga? · Combine com a sua família, marque na agenda e envie este post para outro empresário que nunca para. · Siga @10passoscom para aprender gestão de um jeito simples.
+
+**Descrição:**
+
+> Folga não precisa ser prêmio para quando sobrar tempo. Ela pode entrar no planejamento do negócio, como uma entrega ou uma conta.
+>
+> Como começar:
+> 1. Veja qual é o dia de menor movimento.
+> 2. Combine com a família o dia que funciona para todos.
+> 3. Avise os clientes com 3 dias de antecedência.
+> 4. Adiante o que vence e deixe a resposta automática pronta.
+> 5. Calcule quanto você deixa de vender e distribua nos outros dias.
+>
+> Se um dia inteiro ainda não cabe, comece com meio período por semana.
+>
+> O negócio existe para melhorar a sua vida e a de quem está com você.
+>
+> Qual vai ser o seu dia de folga?
+>
+> #EmpresaEFamilia #QualidadeDeVida #Planejamento #Empreendedorismo #PequenosNegocios
