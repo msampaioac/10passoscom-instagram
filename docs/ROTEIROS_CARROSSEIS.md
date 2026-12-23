@@ -35,8 +35,8 @@ Propostos em 23/12/2026, sem roteiro nem arte. A crença da 10Passos é que o em
 | 18 | Seu negócio sustenta a sua família ou a sua família sustenta o negócio? | Crença: famílias | Conta para separar o dinheiro e definir quanto retirar por mês | Proposto |
 | 19 | O que você quer que o seu negócio mude na sua vida? | Propósito: transformar vidas | Uma frase com o seu motivo e uma meta ligada a ele | Proposto |
 | 20 | Quem do seu bairro cresce junto com você? | Crença: comunidades | Lista de fornecedores e parceiros locais para procurar | Proposto |
-| 21 | Dá para tirar folga sendo MEI? | Propósito: transformar vidas | Semana planejada com um dia de descanso e aviso aos clientes | Proposto |
-| 22 | 5 números que todo MEI precisa saber | Crença: clareza | Ficha com vendas, custos, lucro, contas a pagar e reserva | Proposto |
+| 21 | Dá para tirar folga sendo dono do negócio? | Propósito: transformar vidas | Semana planejada com um dia de descanso e aviso aos clientes | Proposto |
+| 22 | 5 números que todo empresário precisa saber | Crença: clareza | Ficha com vendas, custos, lucro, contas a pagar e reserva | Proposto |
 | 23 | Antes de dizer sim, faça estas 4 perguntas | Princípio: autonomia | Roteiro de decisão para desconto, compra e encomenda grande | Proposto |
 | 24 | Vale a pena pegar esse empréstimo? | Missão: autonomia | Conta da parcela contra o que sobra no mês | Proposto |
 | 25 | Seu negócio só funciona na sua cabeça? | Missão: produtividade | Passo a passo de uma tarefa, para outra pessoa conseguir fazer | Proposto |
@@ -68,14 +68,30 @@ Propostos em 23/12/2026 para atender à [grade semanal](CALENDARIO_CARROSSEIS.md
 |---|---|---|---|---|
 | 38 | A família ajuda no negócio? Combine estas 4 coisas | Família | Acordo de tarefas, horários, pagamento e decisões | Proposto |
 | 39 | O mês foi difícil. Como falar de dinheiro em casa? | Família | Roteiro de conversa com três números e um combinado | Proposto |
-| 40 | Hábitos Atômicos, de James Clear: a meta aponta, a rotina leva | Livro | Uma rotina pequena ligada à meta | Proposto |
+| 40 | Hábitos Atômicos, de James Clear: a meta aponta, a rotina leva | Livro | Uma rotina pequena ligada à meta | Em validação |
 | 41 | Essencialismo, de Greg McKeown: o que você precisa parar de fazer | Livro | Lista do que cortar esta semana | Proposto |
 | 42 | O Homem Mais Rico da Babilônia, de George S. Clason: guarde antes de gastar | Livro | Regra simples para começar a reserva do negócio | Proposto |
 | 43 | Os 7 Hábitos, de Stephen R. Covey: comece pelo fim | Livro | Descrição de como o negócio deve estar em dezembro | Proposto |
-| 44 | 5 tarefas em que a IA pode ajudar o MEI hoje | IA | Cinco pedidos prontos para copiar | Proposto |
+| 44 | 5 tarefas em que a IA pode ajudar o empresário hoje | IA | Cinco pedidos prontos para copiar | Proposto |
 | 45 | Como pedir para a IA e receber uma resposta melhor | IA | Modelo de pedido para preencher | Proposto |
 | 46 | O que você nunca deve colocar na IA | IA | Lista de dados que não se compartilha | Proposto |
 | 47 | A IA erra com confiança: 4 conferências antes de usar | IA | Lista de conferência da resposta | Proposto |
+
+### Complemento do calendário
+
+Propostos em 23/12/2026 para cobrir o período até 05/02/2027 sem repetir tema.
+
+| Nº | Tema | Assunto | O que o empresário leva | Situação |
+|---|---|---|---|---|
+| 48 | Feche o ano em 30 minutos: o que guardar, cortar e começar | Organização | Lista de fechamento do ano para preencher | Proposto |
+| 49 | Se você faltar, sua família sabe cuidar do negócio? | Família | Ficha com contatos, contas e tarefas essenciais | Proposto |
+| 50 | Comece pelo Porquê: por que o cliente deveria escolher você? | Livro, de Simon Sinek | Uma frase que explica por que o negócio existe | Proposto |
+| 51 | A Startup Enxuta: teste pequeno antes de gastar muito | Livro, de Eric Ries | Teste simples de uma ideia, com prazo e limite de gasto | Proposto |
+| 52 | Como Fazer Amigos e Influenciar Pessoas: o cliente quer ser ouvido | Livro, de Dale Carnegie | 3 perguntas para ouvir melhor o cliente | Proposto |
+| 53 | Faltou luz, internet ou fornecedor. E agora? | Continuidade | Alternativa para cada falta que pode parar o negócio | Proposto |
+| 54 | O cliente comprou no Natal. Como fazer ele voltar em janeiro? | Vendas | Mensagem pronta e prazo para o retorno | Proposto |
+| 55 | Curiosidade: por que a IA responde diferente a cada vez? | IA | Como pedir de novo e comparar respostas | Proposto |
+| 56 | O que a IA não faz pelo empresário | IA | Divisão entre o que delegar e o que decidir | Proposto |
 
 **Em reserva:** 10, O que não pode faltar em um orçamento (parecido com o 08), e 13, Perdão de dívidas do MEI (mais notícia do que gestão).
 
@@ -195,3 +211,35 @@ Os temas 01, 02 e 03 têm prazo: perdem força depois de janeiro de 2027.
 **Fontes, consultadas em 23/12/2026:** as mesmas do tema 02. O efeito retroativo e o imposto sobre o excesso vêm do Perguntas e Respostas e do [Manual do Desenquadramento](https://www8.receita.fazenda.gov.br/SimplesNacional/Arquivos/manual/MANUAL_DESENQUADRAMENTO_SIMEI.pdf) da Receita, ambos de abril de 2025, anteriores à Lei Complementar nº 238/2026.
 
 **Conferir antes de publicar:** pedir a um contador que valide as três faixas, porque a orientação da Receita consultada é de abril de 2025.
+
+## 40 · Hábitos Atômicos: sua meta para 2027 precisa de rotina
+
+**Situação:** arte em validação · **Slides:** 7 · **Data:** 23/12/2026, 17h no Acre
+
+1. **Capa:** Empresário, sua meta para 2027 precisa de rotina. Uma lição do livro Hábitos Atômicos, de James Clear.
+2. Vender mais é o que todo empresário quer. Quem consegue e quem não consegue costumam ter a mesma meta. Para James Clear, a diferença está no sistema: aquilo que você repete todos os dias. A meta aponta o caminho. A rotina faz você andar.
+3. Troque o desejo por uma rotina: vender mais, chamar 3 clientes antigos toda manhã; ter lucro, anotar vendas e gastos ao fechar o dia; parar de atrasar contas, conferir os vencimentos toda segunda.
+4. Comece com 2 minutos. Em vez de "organizar as finanças", anote as vendas de hoje. Primeiro você cria o costume. Depois aumenta.
+5. Junte a rotina nova a uma que você já tem: depois de abrir a loja, depois de fechar o caixa, depois do café de segunda.
+6. Agora monte a sua: minha meta é; depois de; eu vou (em até 2 minutos). Falhou um dia? Volte no dia seguinte.
+7. Empresário, qual rotina você começa amanhã? Escreva nos comentários e salve este post. Siga @10passoscom.
+
+**Descrição:**
+
+> A meta diz aonde você quer chegar. O que leva o negócio até lá é o que você repete todos os dias.
+>
+> Essa é uma das lições do livro Hábitos Atômicos, de James Clear, e serve muito bem para quem é dono do próprio negócio.
+>
+> Como aplicar hoje:
+> 1. Escolha uma meta para 2027, como vender mais ou parar de atrasar contas.
+> 2. Transforme a meta em uma ação pequena, que caiba em 2 minutos.
+> 3. Junte essa ação a algo que você já faz, como abrir a loja ou fechar o caixa.
+> 4. Falhou um dia? Volte no dia seguinte.
+>
+> Depois de uma semana, veja quantos dias você cumpriu e ajuste. Uma rotina pequena que acontece vale mais do que um plano grande parado.
+>
+> Qual rotina você começa amanhã? Escreva nos comentários.
+>
+> #Empreendedorismo #GestaoEmpresarial #Disciplina #HabitosAtomicos #PequenosNegocios
+
+**Fonte:** ideias do livro Hábitos Atômicos, de James Clear (sistemas e metas, regra dos dois minutos, empilhamento de hábitos e não falhar duas vezes), explicadas com palavras próprias. Os exemplos de negócio são da 10Passos.

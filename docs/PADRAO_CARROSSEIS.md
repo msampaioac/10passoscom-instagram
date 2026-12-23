@@ -1,9 +1,9 @@
 # Padrão de produção dos carrosséis
 
-**Versão:** 1.1 · 23/12/2026
+**Versão:** 1.2 · 23/12/2026
 **Perfil:** @10passoscom
 **Público:** microempreendedores individuais (MEI).
-**Situação:** carrosséis 01, 02 e 03 em validação. Nenhum carrossel agendado.
+**Situação:** carrosséis 01, 02, 03 e 40 em validação.
 
 ## 1. O que todo carrossel precisa ter
 
@@ -13,6 +13,7 @@ Definido por Marcelo Sampaio em 23/12/2026:
 - Conteúdo educativo, informativo, atual e útil, que prenda quem está lendo.
 - **Descrição instrutiva e educativa** no post.
 - **5 hashtags**.
+- Linguagem sempre dirigida ao empresário: "você", "seu negócio". Citar o MEI quando a regra for do MEI.
 
 ## 2. Missão e propósito
 
@@ -82,6 +83,9 @@ Com 5 ou 6 slides, reduzir a explicação e manter a capa, a parte prática e a 
 
 Não pular etapas.
 
-## 9. Publicação: o que falta
+## 9. Publicação
 
-O `publicar.py` atual publica imagem única e vídeo. **Ele ainda não publica carrossel.** Antes de agendar o primeiro, é preciso adaptar e testar o script e, se o horário for novo, ajustar também o `relogio.yml`. Até lá, não incluir carrossel em `agenda.csv`.
+- **Horário:** todos os dias às 17h no Acre (22h UTC), de 23/12/2026 a 05/02/2027. Datas no [calendário](CALENDARIO_CARROSSEIS.md).
+- O `publicar.py` publica carrossel quando o campo `arquivo` da `agenda.csv` traz a **pasta** do carrossel, com `slide_01.jpg` em diante. O `relogio.yml` tem o horário das 22:05 UTC.
+- Para conferir sem publicar: executar "Publicar no Instagram" com a pasta no campo `preparar`.
+- A linha só entra em `agenda.csv` depois que Marcelo Sampaio aprovar a arte e a descrição.

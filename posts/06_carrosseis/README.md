@@ -1,6 +1,6 @@
 # Carrosséis do @10passoscom
 
-Esta pasta recebe as artes finais dos carrosséis. **Nada aqui é publicado sozinho:** o agendador só publica o que tem uma linha em `agenda.csv`, e nenhum carrossel está nela.
+Esta pasta recebe as artes finais dos carrosséis. **Nada aqui é publicado sozinho:** o agendador só publica o que tem uma linha em `agenda.csv`, e a linha só entra depois da aprovação da arte.
 
 ## Como cada carrossel fica guardado
 
