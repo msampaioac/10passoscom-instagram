@@ -134,7 +134,7 @@ def legendas(trechos, T, tela=None):
         ws = c.split(); hl = [i for i, w in enumerate(ws) if w[0] == "*"]; ws = [w.lstrip("*") for w in ws]
         falado += ws; s = T.ini[k]; k += len(ws)
         prox = T.ini[k] if k < len(T.w) else T.dur - .06
-        q = [p[0] for p in T.pausas if s < p[0] < prox - .3]
+        q = [p[0] for p in T.pausas if s < p[0] < prox - .3 and p[1] > prox - .15]
         e = min(prox, q[-1] + .12) if q else prox
         ws = [(tela or {}).get(w, w) for w in ws]
         out.append((s, e, ws) + R.caption(ws, FONT, CFG, COL, hl))
