@@ -7,8 +7,9 @@ Entrada (pasta de trabalho, fora do repositório): a.mp4 (gravação), a.srt
   python reel_NN.py PASTA folha 1,5,9 saida.jpg    quadros para conferir
   python reel_NN.py PASTA video saida.mp4          vídeo final
 
-Se um trecho do avatar for regravado, salvar como troca.mp4 e informar
-TROCA=(quadro_inicial, quadro_final) no reel_NN.py; o áudio continua o de a.mp4.
+Se trechos do avatar forem regravados com o mesmo áudio, salvar tudo em
+troca.mp4 e informar no reel_NN.py, para cada trecho, TROCA=[(quadro_inicial,
+quadro_final, quadro_em_troca), ...]; o áudio continua o de a.mp4.
 """
 import bisect, os, re, subprocess, sys
 from concurrent.futures import ThreadPoolExecutor
@@ -171,7 +172,8 @@ class Reel:
             if a <= t + 1e-6 < b: c.paste(tile, pos, tile)
         return c
     def fonte_do(self, n):
-        if self.troca and self.troca[0] <= n < self.troca[1]: return f"{self.p}/troca.mp4", n - self.troca[0]
+        for a, b, m in self.troca or ():
+            if a <= n < b: return f"{self.p}/troca.mp4", n - a + m
         return f"{self.p}/a.mp4", n
     def ler(self, n, qtd):
         arq, m = self.fonte_do(n)
@@ -194,12 +196,12 @@ class Reel:
             w.stdin.write(self.quadro(n, Image.frombytes("RGB", (W, H), bruto)).tobytes())
         w.stdin.close(); assert w.wait() == 0
     def video(self, saida):
-        cortes = {0, self.n} | {round(self.n * k / 4) for k in (1, 2, 3)} | set(self.troca or ())
+        cortes = {0, self.n} | {round(self.n * k / 4) for k in (1, 2, 3)} | {q for t in self.troca or () for q in t[:2]}
         cortes = sorted(cortes); cmds = []
         for i, (a, b) in enumerate(zip(cortes, cortes[1:])):
             cmds.append([sys.executable, sys.argv[0], self.p, "parte", str(a), str(b), f"{self.p}/p{i}.mp4"])
         with ThreadPoolExecutor(4) as ex: list(ex.map(lambda c: subprocess.run(c, check=True, stdout=subprocess.DEVNULL), cmds))
-        open(f"{self.p}/partes.txt", "w").write("".join(f"file p{i}.mp4\n" for i in range(len(cmds))))
+        with open(f"{self.p}/partes.txt", "w") as f: f.write("".join(f"file p{i}.mp4\n" for i in range(len(cmds))))
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-i", f"{self.p}/partes.txt", "-i", f"{self.p}/a.mp4",
             "-map", "0:v", "-map", "1:a", "-c", "copy", "-movflags", "+faststart", saida], check=True)
     def rodar(self):
