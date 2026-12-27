@@ -20,7 +20,7 @@ Roteiros e descrições da série de 50 Reels, criados em 27/12/2026. Cada Reel 
 | 3 | Aprovado e agendado | 29/12/2026 | `dor-03` |
 | 4 | Aprovado e agendado | 30/12/2026 | `dor-04` |
 | 5 | Aprovado e agendado | 31/12/2026 | `dor-05` |
-| 6 | Gravado, em aprovação | | |
+| 6 | Aprovado e agendado | 01/01/2027 | `dor-06` |
 | 7 a 50 | Roteiro pronto, falta gravar | | |
 
 ## Passo a passo de cada Reel
