@@ -28,7 +28,7 @@ Roteiros e descrições da série de 50 Reels, criados em 27/12/2026. Cada Reel 
 ## Passo a passo de cada Reel
 
 1. Copiar o roteiro abaixo; no HeyGen, escrever "você" no lugar de "vc" e os números por extenso.
-2. Gravar com o avatar de camiseta preta e fundo escuro: 9:16, 1080p, voz do Marcelo com similaridade máxima, expressividade 0,7 e velocidade 0,95, gestos naturais e variados, com SRT separado. Os códigos do avatar e da voz ficam fora deste repositório público.
+2. Gravar com o avatar de camiseta preta e fundo escuro: 9:16, 1080p, voz do Marcelo com similaridade máxima, expressividade 0,7 e velocidade 0,95, com SRT separado. Movimento: sem instrução de gestos e com `motionExpressiveness` "less" (padrão aprovado no Reel 8). Não pedir gestos contínuos nem marcar gestos frase por frase, porque o movimento fica robótico. As mãos podem descansar fora do quadro. Os códigos do avatar e da voz ficam fora deste repositório público.
 3. Conferir as mãos em sequência de quadros nos trechos com avatar. Se houver defeito, regravar só o trecho, com o mesmo áudio.
 4. Montar com `tools/reels_dores/`: copiar o último `reel_NN.py`, trocar fala, legendas e cenas, e usar `kit.py`. Fotos do Pexels, cada uma usada uma única vez na série.
 5. Rotular valores inventados com "Exemplo ilustrativo". Não citar o GePro.
