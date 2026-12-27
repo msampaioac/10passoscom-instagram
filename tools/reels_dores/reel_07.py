@@ -46,11 +46,12 @@ C.append(dict(ini=T.corte("Depois compare"), els=[(0, titulo(["Compare as taxas"
     (T("duas empresas"), duas), (T("e peça"), neg)]))
 # solução 2
 C.append(dict(ini=T.corte("Segunda solução"), av=1, els=[(T("Segunda solução"), faixa(["Dê desconto no Pix", "ou no dinheiro"], "2"))]))
-def barra(y, rot, larg, c):
-    im, d = camada(); texto(d, 120, y, rot, 58, anchor="lm"); cartao(d, (120, y + 60, 120 + larg, y + 200), fill=c, r=22); return im
-reg, d = camada(); cartao(d, (120, 1150, 960, 1300)); texto(d, 540, 1225, "Assim você ainda ganha", 62)
-C.append(dict(ini=T.corte("Mas ele"), els=[(0, titulo(["O desconto precisa", "ser menor"], "2")), (T("ser menor"), barra(520, "Desconto que você dá", 480, AMB)),
-    (T("do que a taxa"), barra(830, "Taxa que você economiza", 840, RED)), (T("economiza"), reg)]))
+def barra(y, rot, larg, c, valor, ct):
+    im, d = camada(); texto(d, 120, y, rot, 58, anchor="lm"); cartao(d, (120, y + 60, 120 + larg, y + 200), fill=c, r=22); texto(d, 160, y + 130, valor, 72, ct, anchor="lm"); return im
+reg, d = camada(); cartao(d, (120, 1150, 960, 1300)); texto(d, 540, 1225, "Sobram R$ 2 a mais para você", 54)
+venda2, d = camada(); texto(d, 540, 1345, "Exemplo ilustrativo: venda de R$ 100", 40, b=False)
+C.append(dict(ini=T.corte("Mas ele"), els=[(0, titulo(["O desconto precisa", "ser menor"], "2")), (0, venda2), (T("ser menor"), barra(520, "Desconto que você dá: 2%", 420, AMB, "R$ 2", NAVY)),
+    (T("do que a taxa"), barra(830, "Taxa que você economiza: 4%", 840, RED, "R$ 4", TXT)), (T("economiza"), reg)]))
 # fechamento
 C.append(dict(ini=T.corte("Confira a sua"), foto=Foto(f"{P}/ph/L6023608.jpg", (90, 460, 990, 1340), (.58, .5)),
               els=[(0, titulo(["Confira a sua", "taxa hoje"]))]))
