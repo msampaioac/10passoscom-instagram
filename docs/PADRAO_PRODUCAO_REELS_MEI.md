@@ -290,6 +290,8 @@ A importação, o agendamento e a publicação fazem parte de etapas distintas. 
 
 **Série “Dores do MEI”, Reel 11 — Só vende por indicação (27/12/2026):** aprovado pelo Marcelo. Fila `dor-11`, 06/01/2027 às 18h Acre (20h Brasília, 23h UTC), arquivo `posts/07_reels_dores/dor_11.mp4`; demais posts preservados. Teste do formato com o avatar no canto. 46,5 s, 1163 quadros, 49 legendas. Pexels, vídeos: 6689151, 7308090, 5240899, 5058453, 7525498, 6781906, 7792462; fotos: 18483778, 6653228, 7525182, 7697319, 7691709. Áudio da montagem igual ao da gravação convertida; não houve escuta. Montagem em `tools/reels_dores/reel_11.py`.
 
+**Série “Dores do MEI”, Reel 12 — Como atrair mais clientes (27/12/2026):** gravado e montado; **aguarda aprovação do Marcelo, sem data na fila**. Formato avatar no canto. 49,08 s, 1227 quadros, 47 legendas, largura de tinta máxima 726 px. Pexels, vídeos: 7660187, 3796613, 8943403, 4625286, 14614813, 7976535, 5089224; fotos: 40012869, 5463583, 32588555, 8422724, 3856116. Revisão por folha de quadros a cada segundo, mãos, cortes e recortes ampliados; decodificação íntegra; áudio igual ao da gravação convertida; sem escuta. Montagem em `tools/reels_dores/reel_12.py`.
+
 **Regra do Marcelo (27/12/2026):** cada atualização ou aprovação é agendada, quando for o caso, e documentada no repositório na mesma hora, sem novo pedido. Roteiros, descrições, situação e passo a passo da série: [SERIE_DORES_DO_MEI_50_REELS.md](SERIE_DORES_DO_MEI_50_REELS.md).
 
 Este guia documenta o padrão editorial e a integração com a fila; não contém mídias, credenciais ou identificadores privados.

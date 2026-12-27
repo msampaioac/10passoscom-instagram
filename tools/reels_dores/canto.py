@@ -13,10 +13,29 @@ Cada cena leva fundo=("v", id, início_s, foco_x) ou ("f", id, foco_x, foco_y).
 import os, subprocess, sys
 from concurrent.futures import ThreadPoolExecutor
 from PIL import Image, ImageChops, ImageDraw
-from kit import FPS, H, NAVY, W, Foto, Reel
+from kit import AMB, FPS, H, NAVY, TXT, W, Foto, Reel, camada, cartao, fonte, texto
 
 ESCALA, AV_X, TOPO = .62, -70, 540      # tamanho, posição e corte acima da cabeça
 AW, AH = round(1080 * ESCALA), round((1920 - TOPO) * ESCALA)
+
+def quadro(y, linhas, num=None, tam=62):
+    """Cartão marinho com o texto principal da cena."""
+    im, d = camada(); h = 60 + 80 * len(linhas); cartao(d, (80, y, 1000, y + h), fill=(16, 39, 55, 236), r=30)
+    if num: d.ellipse((112, y + h // 2 - 54, 220, y + h // 2 + 54), fill=AMB); texto(d, 166, y + h // 2, num, 66, NAVY)
+    for i, s in enumerate(linhas):
+        c = AMB if i else TXT
+        if num: texto(d, 252, y + 70 + i * 80, s, tam, c, anchor="lm")
+        else: texto(d, 540, y + 70 + i * 80, s, tam, c)
+    return im
+def etiqueta(y, s, fill=AMB, cor=NAVY, tam=54):
+    im, d = camada(); w = d.textlength(s, font=fonte(tam)) / 2 + 50
+    cartao(d, (540 - w, y - 56, 540 + w, y + 56), fill=fill, r=26); texto(d, 540, y, s, tam, cor); return im
+def balao(y, linhas):
+    """Balão de conversa claro."""
+    im, d = camada(); h = 60 + 78 * len(linhas); cartao(d, (110, y, 970, y + h), fill=TXT, r=36)
+    d.polygon([(200, y + h - 4), (300, y + h - 4), (200, y + h + 56)], fill=TXT)
+    for i, s in enumerate(linhas): texto(d, 160, y + 69 + i * 78, s, 58, NAVY, anchor="lm")
+    return im
 
 def preparar(pasta):
     """a.mp4 provisório, só com o áudio, para calcular os tempos."""
