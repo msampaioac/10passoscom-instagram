@@ -1,0 +1,4 @@
+const {chromium}=require('playwright'),fs=require('fs');(async()=>{const b=await chromium.launch(),p=await b.newPage({viewport:{width:1040,height:1200}});
+for(const x of JSON.parse(fs.readFileSync('rec.json'))){fs.writeFileSync('p.html',x.html);await p.goto('file:///tmp/ig/forca/p.html');await p.evaluate(()=>document.fonts.ready);await p.evaluate(()=>{const n=document.querySelector('.n'),w=n.firstChild.offsetWidth;if(w>850)n.style.fontSize=108*840/w+'px'});
+const [h,o]=await p.evaluate(()=>[document.querySelector('#p').offsetHeight,document.querySelector('.n span').offsetWidth]);await p.evaluate(c=>document.querySelector('#p').style.clipPath=c,x.clips[h]);
+await p.screenshot({path:`rec/${x.n}.png`,omitBackground:true,clip:{x:0,y:0,width:1040,height:Math.min(h+90,1200)}});console.log(x.n,h,o)}await b.close()})()
