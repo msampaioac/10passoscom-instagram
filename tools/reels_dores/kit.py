@@ -151,7 +151,7 @@ class Reel:
         for a, b in zip(cenas, cenas[1:] + [dict(ini=99)]): a["fim"] = b["ini"]
         self.n = int(subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v", "-show_entries",
                  "stream=nb_frames", "-of", "csv=p=0", f"{pasta}/a.mp4"], capture_output=True, text=True).stdout.strip(", \n"))
-        self.cache = {}
+        self.cache = {}; self.passagem = True
     def quadro(self, n, av):
         t = n / FPS; i = max(k for k, s in enumerate(self.S) if s["ini"] <= t + 1e-6); s = self.S[i]
         els = [e for e in s["els"] if e[0] <= t + 1e-6]
@@ -172,8 +172,8 @@ class Reel:
         for k, a in enumerate(al):
             if k not in prontos: c.paste(els[k][1], (0, 0), els[k][1].getchannel("A").point(lambda v, a=a: int(v * a)))
         f = 0  # passagem de 0,20 s pelo fundo marinho
-        if i and t - s["ini"] < .1: f = 1 - (t - s["ini"] + .02) / .1
-        if s["fim"] - t <= .1: f = max(f, 1 - (s["fim"] - t - .02) / .1)
+        if self.passagem and i and t - s["ini"] < .1: f = 1 - (t - s["ini"] + .02) / .1
+        if self.passagem and s["fim"] - t <= .1: f = max(f, 1 - (s["fim"] - t - .02) / .1)
         if f > 0: c = Image.blend(c, Image.new("RGB", (W, H), NAVY), min(1, f))
         for a, b, _, tile, pos in self.caps:
             if a <= t + 1e-6 < b: c.paste(tile, pos, tile)

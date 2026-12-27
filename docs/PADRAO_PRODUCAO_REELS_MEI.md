@@ -288,6 +288,19 @@ A importação, o agendamento e a publicação fazem parte de etapas distintas. 
 
 **Série “Dores do MEI”, Reel 10 — Dívida no cartão e no cheque especial (27/12/2026):** aprovado pelo Marcelo. Fila `dor-10`, 05/01/2027 às 18h Acre (20h Brasília, 23h UTC), arquivo `posts/07_reels_dores/dor_10.mp4`; demais posts preservados. Gravado no padrão de gestos naturais, sem regravação. Contas conferidas, iguais às da descrição: 12 × R$ 200 = R$ 2.400; 24 × R$ 130 = R$ 3.120; diferença de R$ 720. A lista de dívidas (saldos, juros e vencimentos) é inventada, com “Exemplo ilustrativo” na tela. 44 blocos de legenda em linha única, 72 px, largura de tinta máxima 728 px. Fotos Pexels: [contas em atraso](https://www.pexels.com/photo/7926655/), [mãos escrevendo](https://www.pexels.com/photo/9218633/). Revisão por folha de quadros a cada segundo, sequência das mãos e recortes ampliados, decodificação íntegra, áudio idêntico ao A-roll (média −23,8 dB, pico −3,4 dB), sem escuta integral. Duração 47,76 s, 1080 × 1920, 25 fps, H.264/AAC. Montagem em `tools/reels_dores/reel_10.py`.
 
+**Série “Dores do MEI”, Reel 11 — Só vende por indicação (27/12/2026):** gravado e montado; **aguarda aprovação do Marcelo, sem data na fila**. Teste do formato com o avatar no canto. 46,5 s, 1163 quadros, 49 legendas. Pexels, vídeos: 6689151, 7308090, 5240899, 5058453, 7525498, 6781906, 7792462; fotos: 18483778, 6653228, 7525182, 7697319, 7691709. Áudio da montagem igual ao da gravação convertida; não houve escuta. Montagem em `tools/reels_dores/reel_11.py`.
+
 **Regra do Marcelo (27/12/2026):** cada atualização ou aprovação é agendada, quando for o caso, e documentada no repositório na mesma hora, sem novo pedido. Roteiros, descrições, situação e passo a passo da série: [SERIE_DORES_DO_MEI_50_REELS.md](SERIE_DORES_DO_MEI_50_REELS.md).
 
 Este guia documenta o padrão editorial e a integração com a fila; não contém mídias, credenciais ou identificadores privados.
+
+## Formato em teste: avatar no canto (pedido do Marcelo em 27/12/2026)
+
+Situação: **em teste no Reel 11, aguarda aprovação**. Até ele decidir, o formato aprovado continua sendo o dos Reels 1 a 10.
+
+- Gravação no HeyGen em WebM, que já sai com fundo transparente. Voz e gestos iguais aos do padrão aprovado.
+- Avatar com 62% do tamanho, encostado no canto inferior esquerdo e presente do começo ao fim. O lado direito fica livre porque ali ficam os botões do Instagram.
+- Vídeos e fotos do Pexels em tela cheia ao fundo, trocando conforme a fala, com corte seco. Escurecer de leve em cima e embaixo para o texto aparecer.
+- Texto em cartões entre y=230 e y=1040, sem cobrir rostos. Legenda no lugar de sempre (centro em y=1560), sobre a camiseta.
+- Vídeos deitados perdem as laterais: preferir vídeos em pé ou em 4K e conferir foco, dinheiro estrangeiro e texto em inglês.
+- Montagem: `tools/reels_dores/canto.py` e `reel_11.py` (primeiro `fundo`, depois `folha` e `video`).
