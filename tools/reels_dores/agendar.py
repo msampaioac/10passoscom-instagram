@@ -1,4 +1,4 @@
-"""Agenda um Reel aprovado da série Dores do MEI e atualiza a tabela da série.
+"""Agenda um Reel aprovado da série Dores do MEI e atualiza a tabela da série e o guia.
 
   python tools/reels_dores/agendar.py NN AAAA-MM-DD descricao.txt
 
@@ -22,9 +22,14 @@ b = io.StringIO(newline="")
 csv.DictWriter(b, list(antes[0]), lineterminator=nl).writerow(nova)
 p = "docs/SERIE_DORES_DO_MEI_50_REELS.md"; s = open(p, encoding="utf-8").read()
 linha = f"| {n} | Gravado, em aprovação | | |"; assert s.count(linha) == 1, linha
+g = "docs/PADRAO_PRODUCAO_REELS_MEI.md"; guia = open(g, encoding="utf-8").read()
+ini = guia.index(f"**Série “Dores do MEI”, Reel {n:02d} "); fim = guia.index("\n", ini)
+pend = "gravado e montado; **aguarda aprovação do Marcelo, sem data na fila**."; assert guia[ini:fim].count(pend) == 1, pend
 br = "/".join(reversed(dia.split("-")))
 open("agenda.csv", "wb").write((raw + ("" if raw.endswith("\n") else nl) + b.getvalue()).encode())
 depois = list(csv.DictReader(open("agenda.csv", encoding="utf-8", newline="")))
 assert depois[:-1] == antes and depois[-1] == nova, "a agenda antiga mudou"
 open(p, "w", encoding="utf-8").write(s.replace(linha, f"| {n} | Aprovado e agendado | {br} | `{ident}` |"))
+feito = f"aprovado pelo Marcelo. Fila `{ident}`, {br} às 18h Acre (20h Brasília, 23h UTC), arquivo `{arq}`; demais posts preservados."
+open(g, "w", encoding="utf-8").write(guia[:ini] + guia[ini:fim].replace(pend, feito) + guia[fim:])
 print(f"{ident}: {br} às 18h do Acre; agenda com {len(depois)} itens")
