@@ -45,4 +45,6 @@ C.append(dict(ini=T.corte("Deixe em"), els=[(0, titulo(["Onde deixar", "a reserv
 C.append(dict(ini=T.corte("Reserva não"), foto=Foto(f"{P}/ph/L3833052.jpg", (90, 460, 990, 1340), (.4, .5)),
               els=[(0, titulo(["Reserva nasce", "do hábito"]))]))
 C.append(dict(ini=T.corte("Se esse conteúdo"), av=1, els=[(T("e me segue"), siga())]))
+# avatar regravado com o mesmo áudio (movimento livre e suave)
+TROCA = [(0, 130, 0), (581, 719, 130), (1081, 1183, 268)]
 if __name__ == "__main__": Reel(P, C, caps, T.dur, globals().get("TROCA")).rodar()
