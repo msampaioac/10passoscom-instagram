@@ -102,13 +102,20 @@ class Tempos:
             c = [q[1] for q in self.pausas if s - .05 <= q[1] <= s + .25]
             A[k] = c[0] if c else s; k += len(ws); fim[k - 1] = e
         assert k == len(self.w), (k, len(self.w))
-        for frase, t in ancoras: A[self.idx(frase)] = t
-        ks = sorted(A) + [len(self.w)]; self.ini = [0.] * len(self.w)
+        fixas = {self.idx(frase): t for frase, t in ancoras}
+        A.update(fixas); self.fim_bloco = fim; self._interpolar(A)
+        # palavra depois de pontuação: começa no fim da pausa mais próxima
+        for i in range(1, len(self.w)):
+            if self.w[i - 1][-1] in ",.:;?!" and i not in fixas:
+                q = min((p[1] for p in self.pausas), key=lambda x: abs(x - self.ini[i]))
+                if abs(q - self.ini[i]) < .35: A[i] = q
+        self._interpolar(A)
+    def _interpolar(self, A):
+        fim = self.fim_bloco; ks = sorted(A) + [len(self.w)]; self.ini = [0.] * len(self.w)
         for a, z in zip(ks, ks[1:]):
             t0 = A[a]; t1 = A[z] if z in A and (z - 1) not in fim else fim.get(z - 1, self.dur)
             p = [len(x) + 1.5 for x in self.w[a:z]]; soma = 0
             for i in range(a, z): self.ini[i] = t0 + (t1 - t0) * soma / sum(p); soma += p[i - a]
-        self.fim_bloco = fim
     def idx(self, frase, n=1):
         p = [_norm(x) for x in frase.split()]; W_ = [_norm(x) for x in self.w]
         r = [i for i in range(len(W_)) if W_[i:i + len(p)] == p]
