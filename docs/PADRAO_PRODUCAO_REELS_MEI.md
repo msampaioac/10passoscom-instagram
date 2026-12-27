@@ -294,9 +294,16 @@ A importação, o agendamento e a publicação fazem parte de etapas distintas. 
 
 Este guia documenta o padrão editorial e a integração com a fila; não contém mídias, credenciais ou identificadores privados.
 
-## Formato em teste: avatar no canto (pedido do Marcelo em 27/12/2026)
+## Os dois formatos aprovados
 
-Situação: **em teste no Reel 11, aguarda aprovação**. Até ele decidir, o formato aprovado continua sendo o dos Reels 1 a 10.
+**Decisão do Marcelo (27/12/2026, 17h10):** o avatar no canto, testado no Reel 11, foi aprovado e passa a ser **um dos formatos** da série.
+
+1. **Avatar em tela cheia** (Reels 1 a 10): avatar grande, alternado com cenas de fundo marinho, contas e fotos. Melhor para temas com contas e comparações.
+2. **Avatar no canto** (Reel 11): avatar pequeno e sem fundo, sempre na tela, com vídeos e fotos ao fundo. Melhor para temas de atendimento, vendas e rotina, que rendem boas imagens.
+
+Escolher pelo tema e variar na série. Se o Marcelo pedir um formato, vale o pedido.
+
+## Formato avatar no canto: como fazer
 
 - Gravação no HeyGen em WebM, que já sai com fundo transparente. Voz e gestos iguais aos do padrão aprovado.
 - Avatar com 62% do tamanho, encostado no canto inferior esquerdo e presente do começo ao fim. O lado direito fica livre porque ali ficam os botões do Instagram.
