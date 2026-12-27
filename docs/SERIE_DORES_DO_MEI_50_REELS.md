@@ -17,7 +17,7 @@ Roteiros e descrições da série de 50 Reels, criados em 27/12/2026. Cada Reel 
 | --- | --- | --- | --- |
 | 1 | Aprovado e agendado | 27/12/2026 | `dor-01` |
 | 2 | Aprovado e agendado | 28/12/2026 | `dor-02` |
-| 3 | Gravado, em aprovação | | |
+| 3 | Aprovado e agendado | 29/12/2026 | `dor-03` |
 | 4 a 50 | Roteiro pronto, falta gravar | | |
 
 ## Passo a passo de cada Reel
@@ -29,7 +29,7 @@ Roteiros e descrições da série de 50 Reels, criados em 27/12/2026. Cada Reel 
 5. Rotular valores inventados com "Exemplo ilustrativo". Não citar o GePro.
 6. Revisar pelo menos 16 quadros e 5 recortes ampliados, a decodificação e o áudio.
 7. Enviar ao Marcelo com a descrição.
-8. Aprovado: copiar para `posts/07_reels_dores/dor_NN.mp4`, incluir na `agenda.csv`, atualizar a tabela acima e registrar no guia de produção.
+8. Aprovado: copiar para `posts/07_reels_dores/dor_NN.mp4`, rodar `tools/reels_dores/agendar.py`, que inclui na `agenda.csv` e atualiza a tabela acima, e registrar no guia de produção.
 
 ## Roteiros e descrições
 
