@@ -6,7 +6,7 @@ Roteiros aprovados pelo Marcelo em 27/12/2026, condicionados à conferência dos
 
 | Reel | Situação | Data | Fila |
 |---|---|---|---|
-| 1 | Aprovado e agendado | 28/12/2026 | `for-01` |
+| 1 | Publicado | 28/12/2026 | `for-01` |
 | 2 | Aprovado e agendado | 29/12/2026 | `for-02` |
 | 3 | Aprovado e agendado | 30/12/2026 | `for-03` |
 | 4 | Aprovado e agendado | 31/12/2026 | `for-04` |
