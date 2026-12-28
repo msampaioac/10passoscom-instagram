@@ -11,7 +11,8 @@ Roteiros aprovados pelo Marcelo em 27/12/2026, condicionados à conferência dos
 | 3 | Aprovado e agendado | 30/12/2026 | `for-03` |
 | 4 | Aprovado e agendado | 31/12/2026 | `for-04` |
 | 5 | Aprovado e agendado | 01/01/2027 | `for-05` |
-| 6 a 10 | Roteiro pronto, falta gravar | | |
+| 6 | Gravado, em aprovação | | |
+| 7 a 10 | Roteiro pronto, falta gravar | | |
 
 ## Conferência dos dados (27/12/2026)
 
@@ -186,7 +187,7 @@ Fonte: GEM 2025/Sebrae.
 
 ### 6. De cada quatro reais do Brasil, um vem do agro
 
-**Roteiro:** De cada quatro reais que o Brasil produz, um vem do agro. Foram 3 trilhões e 200 bilhões de reais em 2025. E de cada quatro trabalhadores do país, um está nele: 28 milhões de pessoas. Agora, preste atenção, empresário: isso não é só fazenda. É transporte, oficina, embalagem, uniforme, marmita, tecnologia, loja e restaurante. Você também pode vender para essa cadeia. Liste dez empresas da sua região que atendem o produtor. Cooperativa, revenda, transportadora, frigorífico. Descubra o que elas compram todo mês e quem decide a compra. Depois, ofereça uma solução pronta, com prazo e preço claros. O dinheiro do agro também passa pela sua rua. Se esse conteúdo é útil pra vc, compartilha e me segue.
+**Roteiro:** De cada quatro reais que o Brasil produz, um vem do agro: foram 3 trilhões e 200 bilhões de reais em 2025. E de cada quatro trabalhadores do país, um está nele, são 28 milhões de pessoas. Agora presta atenção, empresário: isso não é só fazenda, é transporte, oficina, embalagem, uniforme, marmita, loja e restaurante. Você também pode vender pra essa cadeia. Então faz assim: primeiro, lista dez empresas da sua região que atendem o produtor, como cooperativa, revenda, transportadora e frigorífico. Segundo, descobre o que elas compram todo mês e quem decide a compra. Depois, oferece uma solução pronta, com prazo e preço claros. O dinheiro do agro também passa pela sua rua. Se esse conteúdo é útil pra vc, compartilha e me segue.
 
 **Fontes:** [CNA e Cepea, mai/2026](https://cnabrasil.org.br/noticias/cna-e-cepea-apontam-crescimento-de-12-2-do-pib-do-agronegocio-em-2025); [CNA e Cepea, out/2026](https://cnabrasil.org.br/storage/arquivos/dagro.mt_agronegocio_sumario_2tri2026.14out2026_expediente.pdf)
 
@@ -205,9 +206,7 @@ Como procurar essa oportunidade:
 4️⃣ Leve uma oferta simples: o que você entrega, em quanto tempo, por quanto e como resolve um imprevisto.
 5️⃣ Comece pequeno. Um pedido de teste bem entregue abre a porta para o próximo.
 
-Cuidado: não dependa de um cliente só. Se ele parar de comprar, o seu caixa sente na hora. Acompanhe quanto cada cliente representa nas vendas.
-
-Exemplo ilustrativo: R$ 6.000 de um cliente ÷ R$ 20.000 de vendas = 30% do faturamento em uma só mão.
+Antes de prometer, faça a conta do volume. Exemplo ilustrativo: 20 marmitas por dia × R$ 20 = R$ 400 por dia. Em 22 dias, são R$ 8.800 por mês. Você consegue entregar essa quantidade todo dia, no horário? Se não, comece com um setor da empresa e cresça aos poucos.
 
 Qual empresa do agro da sua região poderia ser sua cliente? 👇
 
@@ -381,3 +380,4 @@ Fontes: Ministério da Agricultura (ago e dez/2026), com dados do USDA.
 - **Reel 04, aprovado em 27/12/2026:** 38,0 s, 1080×1920, 25 fps, 48 legendas. Fotos Pexels 7358409, 29221025, 6461199, 6461157, 7256925, 33495913, 3811855, 4440852, 7542641, 4492076, 5727738, 18022030. Contas (exemplo ilustrativo): R$ 600 + R$ 600 + R$ 300 = R$ 1.500, igual à descrição; retirada fixa de R$ 2.500 todo dia 5. Instrução de gestos reescrita: a gravação veio sem mãos transparentes; um trecho de 2 s com as mãos paradas no ar foi coberto com `canto.TRONCO`. Decodificação ok e áudio idêntico à gravação; sem escuta humana.
 - **Conselhos repetidos, 27/12/2026:** a pedido do Marcelo, os 60 roteiros das duas séries foram comparados. Trocados os conselhos dos Reels 5, 7, 8, 9 e 10 desta série e dos Reels 23, 30, 32 e 39 das Dores do MEI (todos ainda não gravados). Ficam como estão, por já estarem na agenda: retirada fixa (Força 4 e Dores 1 e 9) e reserva (Força 1 e Dores 8). Antes de gravar, conferir se o conselho já saiu em outro Reel.
 - **Reel 05, aprovado em 27/12/2026:** 39,2 s, 1080×1920, 25 fps, 49 legendas. Conselho novo (teste do cliente). Fotos Pexels 11041517, 1778809, 40726672, 7579196, 38209393, 20792616, 36753978, 6545445, 36730431, 7971838, 8936887, 4442103. Exemplo ilustrativo: resposta em 3 horas contra 20 minutos, igual à descrição. Gestos naturais na gravação, sem correção. Decodificação ok e áudio idêntico à gravação; sem escuta humana.
+- **Reel 06, em aprovação desde 28/12/2026:** 46,4 s, 1080×1920, 25 fps, 52 legendas. Fotos Pexels 41001488, 31226915, 30717830, 4975405, 20862827, 6720551, 4481259, 30635719, 5313173, 33813082, 7541360, 6995300, 29812833, 7125559. Exemplo ilustrativo: 20 marmitas × R$ 20 = R$ 400 por dia; × 22 dias = R$ 8.800 por mês, igual à descrição. A gravação trouxe mãos transparentes até 25 s, cobertas com `canto.TRONCO`. Decodificação ok e áudio idêntico à gravação; sem escuta humana.

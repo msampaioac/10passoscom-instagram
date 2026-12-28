@@ -142,7 +142,7 @@ Fonte: GEM 2025/Sebrae.""",
 h="#empreendedorismo #diferencialcompetitivo #atendimentoaocliente #vendas #empresario"),
 
 dict(t="De cada quatro reais do Brasil, um vem do agro",
-f="De cada quatro reais que o Brasil produz, um vem do agro. Foram 3 trilhões e 200 bilhões de reais em 2025. E de cada quatro trabalhadores do país, um está nele: 28 milhões de pessoas. Agora, preste atenção, empresário: isso não é só fazenda. É transporte, oficina, embalagem, uniforme, marmita, tecnologia, loja e restaurante. Você também pode vender para essa cadeia. Liste dez empresas da sua região que atendem o produtor. Cooperativa, revenda, transportadora, frigorífico. Descubra o que elas compram todo mês e quem decide a compra. Depois, ofereça uma solução pronta, com prazo e preço claros. O dinheiro do agro também passa pela sua rua.",
+f="De cada quatro reais que o Brasil produz, um vem do agro: foram 3 trilhões e 200 bilhões de reais em 2025. E de cada quatro trabalhadores do país, um está nele, são 28 milhões de pessoas. Agora presta atenção, empresário: isso não é só fazenda, é transporte, oficina, embalagem, uniforme, marmita, loja e restaurante. Você também pode vender pra essa cadeia. Então faz assim: primeiro, lista dez empresas da sua região que atendem o produtor, como cooperativa, revenda, transportadora e frigorífico. Segundo, descobre o que elas compram todo mês e quem decide a compra. Depois, oferece uma solução pronta, com prazo e preço claros. O dinheiro do agro também passa pela sua rua.",
 c=[("Economia","Agro responde por um quarto do PIB","R$ 3,20 trilhões","foi o PIB do agronegócio em 2025, 25,13% do total do país",("barras",[("2025",25.13,"25,1%"),("2024",22.9,"22,9%")]),"pagro"),
    ("Trabalho","Agro bate recorde de pessoas trabalhando","28,4 milhões","de pessoas no 2º trimestre de 2026, 26% dos trabalhadores do país",("dez",2.6),"eagro")],
 d="""O agronegócio movimentou R$ 3,20 trilhões em 2025, 25,13% do PIB, segundo a CNA e o Cepea. No segundo trimestre de 2026, 28,4 milhões de pessoas trabalhavam nele.
@@ -157,9 +157,7 @@ Como procurar essa oportunidade:
 4️⃣ Leve uma oferta simples: o que você entrega, em quanto tempo, por quanto e como resolve um imprevisto.
 5️⃣ Comece pequeno. Um pedido de teste bem entregue abre a porta para o próximo.
 
-Cuidado: não dependa de um cliente só. Se ele parar de comprar, o seu caixa sente na hora. Acompanhe quanto cada cliente representa nas vendas.
-
-Exemplo ilustrativo: R$ 6.000 de um cliente ÷ R$ 20.000 de vendas = 30% do faturamento em uma só mão.
+Antes de prometer, faça a conta do volume. Exemplo ilustrativo: 20 marmitas por dia × R$ 20 = R$ 400 por dia. Em 22 dias, são R$ 8.800 por mês. Você consegue entregar essa quantidade todo dia, no horário? Se não, comece com um setor da empresa e cresça aos poucos.
 
 Qual empresa do agro da sua região poderia ser sua cliente? 👇
 
