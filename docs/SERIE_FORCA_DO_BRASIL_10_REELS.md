@@ -12,7 +12,7 @@ Roteiros aprovados pelo Marcelo em 27/12/2026, condicionados à conferência dos
 | 4 | Aprovado e agendado | 31/12/2026 | `for-04` |
 | 5 | Aprovado e agendado | 01/01/2027 | `for-05` |
 | 6 | Aprovado e agendado | 02/01/2027 | `for-06` |
-| 7 | Gravado, em aprovação | | |
+| 7 | Aprovado e agendado | 03/01/2027 | `for-07` |
 | 8 a 10 | Roteiro pronto, falta gravar | | |
 
 ## Conferência dos dados (27/12/2026)
@@ -382,4 +382,4 @@ Fontes: Ministério da Agricultura (ago e dez/2026), com dados do USDA.
 - **Conselhos repetidos, 27/12/2026:** a pedido do Marcelo, os 60 roteiros das duas séries foram comparados. Trocados os conselhos dos Reels 5, 7, 8, 9 e 10 desta série e dos Reels 23, 30, 32 e 39 das Dores do MEI (todos ainda não gravados). Ficam como estão, por já estarem na agenda: retirada fixa (Força 4 e Dores 1 e 9) e reserva (Força 1 e Dores 8). Antes de gravar, conferir se o conselho já saiu em outro Reel.
 - **Reel 05, aprovado em 27/12/2026:** 39,2 s, 1080×1920, 25 fps, 49 legendas. Conselho novo (teste do cliente). Fotos Pexels 11041517, 1778809, 40726672, 7579196, 38209393, 20792616, 36753978, 6545445, 36730431, 7971838, 8936887, 4442103. Exemplo ilustrativo: resposta em 3 horas contra 20 minutos, igual à descrição. Gestos naturais na gravação, sem correção. Decodificação ok e áudio idêntico à gravação; sem escuta humana.
 - **Reel 06, aprovado em 28/12/2026:** 46,4 s, 1080×1920, 25 fps, 52 legendas. Fotos Pexels 41001488, 31226915, 30717830, 4975405, 20862827, 6720551, 4481259, 30635719, 5313173, 33813082, 7541360, 6995300, 29812833, 7125559. Exemplo ilustrativo: 20 marmitas × R$ 20 = R$ 400 por dia; × 22 dias = R$ 8.800 por mês, igual à descrição. A gravação trouxe mãos transparentes até 25 s, cobertas com `canto.TRONCO`. Decodificação ok e áudio idêntico à gravação; sem escuta humana.
-- **Reel 07, em aprovação desde 28/12/2026:** 43,0 s, 1080×1920, 25 fps, 51 legendas. Fotos Pexels 37121072, 2252584, 2965707, 17437555, 21711160, 5410129, 8296978, 6969967, 6892909, 7778195, 974314, 265216. Exemplo ilustrativo: R$ 4.500 ÷ R$ 15 = 300 vendas por mês; ÷ 25 dias = 12 por dia, igual à descrição. Gestos sem mãos transparentes, sem correção. Decodificação ok e áudio idêntico à gravação; sem escuta humana.
+- **Reel 07, aprovado em 28/12/2026:** 43,0 s, 1080×1920, 25 fps, 51 legendas. Fotos Pexels 37121072, 2252584, 2965707, 17437555, 21711160, 5410129, 8296978, 6969967, 6892909, 7778195, 974314, 265216. Exemplo ilustrativo: R$ 4.500 ÷ R$ 15 = 300 vendas por mês; ÷ 25 dias = 12 por dia, igual à descrição. Gestos sem mãos transparentes, sem correção. Decodificação ok e áudio idêntico à gravação; sem escuta humana.
