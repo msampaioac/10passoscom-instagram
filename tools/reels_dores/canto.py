@@ -66,6 +66,48 @@ def _limpar(im):
 def _tom(v, a=58):
     b = a + 37; return v if v <= 22 or v >= b else 22 if v <= a else round(22 + (v - a) * (b - 22) / 37)
 
+TRONCO = None   # dict(trechos=[(ini, fim)], limpo=(ini, fim)): troca o tronco nos trechos com defeito nas mãos
+class Tronco:
+    """Cobre o peito e os braços, nos trechos com defeito, com o mesmo tronco de um trecho sem mãos da gravação.
+    Cada quadro é alinhado pelos ombros; rosto, voz e boca não mudam."""
+    def __init__(self, pasta):
+        import numpy as np
+        self.np = np; a, b = TRONCO["limpo"]; self.n = int((b - a) * FPS); self.pasta = pasta
+        r = self._ler(a, self.n); self.d = np.frombuffer(r, np.uint8).reshape(-1, AH, AW, 4); self.n = len(self.d)
+        x = np.abs(np.arange(AW) / ESCALA - 540)[None]; y = (np.arange(AH) / ESCALA + TOPO)[:, None]
+        borda = 1245 + 55 * np.clip((230 - x) / 70, 0, 1)
+        self.m = np.clip((y - borda) / 30, 0, 1).astype(np.float32)
+        f = lambda v: round((v - TOPO) * ESCALA)
+        self.faixa = slice(f(1080), f(1270)); self.ref = [self._perfil(q) for q in self.d]
+        self.desl = {}
+        for ini, fim in TRONCO["trechos"]:
+            i0, i1 = round(ini * FPS), round(fim * FPS)
+            t = np.frombuffer(self._ler(i0 / FPS, i1 - i0), np.uint8).reshape(-1, AH, AW, 4)
+            v = np.array([self._casar(self._perfil(q), self.ref[self._idx(i0 + k)]) for k, q in enumerate(t)], float)
+            v = np.stack([np.convolve(np.pad(v[:, c], 3, "edge"), np.ones(7) / 7, "valid") for c in (0, 1)], 1)
+            for k in range(len(t)): self.desl[i0 + k] = (*np.rint(v[k]).astype(int), min(1, (k + 1) / 8, (len(t) - k) / 8))
+    def _ler(self, t, qtd):
+        return _pipe(["-c:v", "libvpx-vp9", "-ss", str(max(0, t - .001)), "-i", f"{self.pasta}/a.webm"],
+                     f"crop=1080:{1920 - TOPO}:0:{TOPO},scale={AW}:{AH}:flags=lanczos,format=rgba", qtd, "rgba").read()
+    def _idx(self, n):
+        k = n % (2 * self.n - 2); return k if k < self.n else 2 * self.n - 2 - k
+    def _perfil(self, q):
+        return q[self.faixa, :, 3].astype(self.np.float32)          # contorno dos ombros
+    def _casar(self, a, b, r=14):
+        np = self.np; e = lambda dy, dx: np.abs(a[r:-r:2, r:-r:2] - b[r - dy:b.shape[0] - r - dy:2, r - dx:b.shape[1] - r - dx:2]).mean()
+        m = (0, 0)
+        for passo in (4, 2, 1):
+            m = min(((m[0] + i * passo, m[1] + j * passo) for i in range(-2, 3) for j in range(-2, 3)
+                     if abs(m[0] + i * passo) <= r and abs(m[1] + j * passo) <= r), key=lambda v: e(*v))
+        return m
+    def aplicar(self, im, n):
+        if n not in self.desl: return im
+        np = self.np; dy, dx, f = self.desl[n]; d = self.d[self._idx(n)]
+        yy = np.clip(np.arange(AH) - dy, 0, AH - 1); xx = np.clip(np.arange(AW) - dx, 0, AW - 1); d = d[yy][:, xx]
+        m = (self.m * f)[..., None]; q = np.asarray(im)
+        return Image.fromarray((q * (1 - m) + d * m + .5).astype(np.uint8), "RGBA")
+_tronco = None
+
 def _pipe(args, vf, qtd, pix):
     return subprocess.Popen(["ffmpeg", "-v", "error", "-threads", "2", *args, "-vf", vf, "-frames:v", str(qtd),
                              "-f", "rawvideo", "-pix_fmt", pix, "-"], stdout=subprocess.PIPE).stdout
@@ -91,12 +133,15 @@ def _cena(pasta, k, cena, a, b):
         c.paste(escuro, (0, 0), som)
         r = av.read(AW * AH * 4); assert len(r) == AW * AH * 4, ("avatar", k, n)
         i = Image.frombytes("RGBA", (AW, AH), r)
+        if _tronco: i = _tronco.aplicar(i, a + n)
         rosto = i.convert("RGB")
         if limpa: rosto.paste(rosto.point(tons), (0, 0), limpa)
         c.paste(rosto, (AV_X, H - AH), ImageChops.multiply(i.getchannel("A"), bor)); w.stdin.write(c.tobytes())
     w.stdin.close(); assert w.wait() == 0
 
 def fundo(pasta, cenas, dur):
+    global _tronco
+    if TRONCO: _tronco = Tronco(pasta)
     n = int(dur * FPS); q = [round(c["ini"] * FPS) for c in cenas] + [n]
     with ThreadPoolExecutor(4) as ex: list(ex.map(lambda k: _cena(pasta, k, cenas[k], q[k], q[k + 1]), range(len(cenas))))
     with open(f"{pasta}/b.txt", "w") as f: f.write("".join(f"file b{k}.mp4\n" for k in range(len(cenas))))

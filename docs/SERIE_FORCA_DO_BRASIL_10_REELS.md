@@ -7,7 +7,8 @@ Roteiros aprovados pelo Marcelo em 27/12/2026, condicionados à conferência dos
 | Reel | Situação | Data | Fila |
 |---|---|---|---|
 | 1 | Aprovado e agendado | 28/12/2026 | `for-01` |
-| 2 a 10 | Roteiro pronto, falta gravar | | |
+| 2 | Gravado, em aprovação | | |
+| 3 a 10 | Roteiro pronto, falta gravar | | |
 
 ## Conferência dos dados (27/12/2026)
 
@@ -55,7 +56,7 @@ Fonte: Sebrae, Atlas dos Pequenos Negócios (2025).
 
 ### 2. Quem gera emprego no Brasil é você
 
-**Roteiro:** Quem mais gera emprego no Brasil não é a gigante. É você, dono de micro ou pequena empresa. No primeiro semestre de 2026, de cada dez vagas com carteira criadas no país, quase seis vieram dos pequenos. Foram 543 mil. E tem mais: de cada cem reais pagos em salário, cerca de 40 saem de um pequeno negócio. Você move a economia. Agora, cuide da sua equipe. Primeiro: diga com clareza o que espera de cada pessoa. Tarefa, prazo e resultado. Segundo: reserve quinze minutos por semana com a equipe. O que funcionou, o que travou e o que muda. Equipe que sabe para onde vai erra menos. Se esse conteúdo é útil pra vc, compartilha e me segue.
+**Roteiro:** Quem mais gera emprego no Brasil não é a gigante, é você, dono de micro ou pequena empresa. No primeiro semestre de 2026, de cada dez vagas com carteira criadas no país, quase seis vieram dos pequenos: foram 543 mil. E tem mais: de cada cem reais pagos em salário, cerca de 40 saem de um pequeno negócio. Você move a economia, então agora cuida da sua equipe. Primeiro, diz com clareza o que você espera de cada pessoa: tarefa, prazo e resultado. Segundo, separa quinze minutos por semana com a equipe, pra ver o que funcionou, o que travou e o que muda. Equipe que sabe pra onde vai erra menos. Se esse conteúdo é útil pra vc, compartilha e me segue.
 
 **Fontes:** [Sebrae, com dados do Caged, ago/2026](https://ce.agenciasebrae.com.br/economia-e-politica/micro-e-pequenas-empresas-lideram-a-criacao-de-empregos-no-primeiro-semestre-de-2026/); [Sebrae, jun/2026](https://agenciasebrae.com.br/cultura-empreendedora/o-brasil-que-empreende-gera-inclusao-e-sustenta-o-futuro-da-nossa-economia/)
 
@@ -364,3 +365,4 @@ Fontes: Ministério da Agricultura (ago e dez/2026), com dados do USDA.
 ## Registro
 
 - **Reel 01, versão 3, aprovado em 27/12/2026:** 40,3 s, 1080×1920, 25 fps, 45 legendas. O Marcelo achou a voz da versão 1 (47,4 s) muito lenta. Regravado com velocidade 1,15 (antes 0,95), expressividade 0,8 (antes 0,7) e frases emendadas, com menos pontos finais: de cerca de 155 para 188 palavras por minuto e de 9,9 s para 7,3 s de pausas. Na versão 2 ele achou as mãos robóticas: ficaram erguidas na mesma pose por 13 s. Na versão 3, a mesma voz e gestos regravados com instrução de repouso (mãos baixas, fora do quadro, só gestos curtos de vez em quando). A gravação deixou uma sombra de mão na camiseta, apagada na montagem (`canto.MANCHA`). Voz e gestos aprovados: são o padrão dos próximos Reels (ver PADRAO_PRODUCAO_REELS_MEI.md). Fotos Pexels 37358114, 1518419, 6996355, 4353574, 4484047, 8296969, 5668885, 3983712; vídeos 5990511, 5183601, 8298286, 7026689. Conta: R$ 12.000 ÷ R$ 8.000 = 1,5 mês (exemplo ilustrativo). Decodificação ok e áudio idêntico à gravação; sem escuta humana.
+- **Reel 02 (27/12/2026), em aprovação:** 42,1 s, 1080×1920, 25 fps, 47 legendas, cerca de 188 palavras por minuto. Fotos Pexels 8101437, 8422729, 36122947, 4483561, 17671110, 12885859, 4480982, 4349746, 5792871; vídeo 7252825. A gravação trouxe mãos transparentes sobre a camiseta em dois trechos; o tronco foi coberto com um trecho limpo da mesma gravação (`canto.TRONCO`), sem mudar rosto, boca nem voz. Decodificação ok e áudio idêntico à gravação; sem escuta humana.
