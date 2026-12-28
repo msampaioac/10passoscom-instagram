@@ -149,7 +149,7 @@ Fonte: Sebrae e MDS (mai/2026).
 
 ### 5. 42 milhões querem abrir um negócio. E você, está pronto?
 
-**Roteiro:** Empresário, 42 milhões de brasileiros querem abrir um negócio nos próximos três anos. No mundo, só a Índia tem mais gente com esse plano. Ter a própria empresa já é o segundo maior sonho do brasileiro, atrás apenas da casa própria. Muita gente quer estar onde você já está. Isso é orgulho, mas também é aviso: vem mais concorrência. E quem compete só por preço sofre primeiro. Então, saia na frente. Pergunte a cinco clientes por que eles compram de você. A resposta que mais se repetir é a sua diferença. Coloque essa diferença no atendimento, na vitrine e nas redes. Preço qualquer um copia. Confiança leva tempo. Se esse conteúdo é útil pra vc, compartilha e me segue.
+**Roteiro:** Empresário, 42 milhões de brasileiros querem abrir um negócio nos próximos três anos, e no mundo só a Índia tem mais gente com esse plano. Ter a própria empresa já é o segundo maior sonho do brasileiro, atrás apenas da casa própria. Muita gente quer estar onde você já está, e isso é orgulho, mas também é aviso: vem mais concorrência. Então sai na frente com dois testes. Primeiro, pede pra um amigo comprar de você como se fosse um cliente novo e te contar onde travou. Segundo, compra em dois concorrentes e anota o que cada um faz melhor. Depois, escolhe um ponto e melhora ainda nesta semana. Se esse conteúdo é útil pra vc, compartilha e me segue.
 
 **Fontes:** [Pesquisa GEM 2025, Sebrae](https://sebraepr.com.br/wp-content/uploads/2026/04/GEM-Apresentacao-Global-Entrepreneurship-Monitor-2025.pdf)
 
@@ -158,21 +158,23 @@ Fonte: Sebrae e MDS (mai/2026).
 ```text
 42,5 milhões de brasileiros pretendem abrir uma empresa em até três anos, segundo a pesquisa GEM 2025, divulgada pelo Sebrae. O negócio próprio é o segundo maior sonho do país: 40% dos adultos.
 
-Nem todos vão abrir, claro. Mas quem já está no mercado precisa saber responder: por que o cliente escolhe você?
+Nem todos vão abrir, claro. Mas quem já está no mercado pode usar esse tempo para melhorar. E o jeito mais simples é olhar a própria empresa com os olhos do cliente.
 
-Descubra a sua diferença em uma semana:
+Faça o teste do cliente em uma semana:
 
-1️⃣ Escolha 5 clientes que compram sempre.
-2️⃣ Pergunte a cada um: "O que fez você comprar de mim e não de outro?" e "O que eu poderia fazer melhor?".
-3️⃣ Anote com as palavras deles, sem corrigir.
-4️⃣ Marque o que apareceu mais de uma vez. Essa é a diferença que o cliente percebe.
-5️⃣ Transforme em uma frase curta e use na vitrine, no WhatsApp e no perfil.
+1️⃣ Peça a um amigo que nunca comprou de você para fazer uma compra completa. Não ajude e não avise a equipe.
+2️⃣ Ele anota cinco pontos: quanto tempo levou para achar o contato, para receber resposta, para entender o preço, para pagar e para receber.
+3️⃣ Pergunte: "Em que momento você quase desistiu?". Ouça sem se defender.
+4️⃣ Compre algo em dois concorrentes e use os mesmos cinco pontos.
+5️⃣ Compare lado a lado e escolha um ponto para melhorar em 7 dias.
 
-Exemplo ilustrativo: três clientes disseram "você entrega no dia que promete". A frase vira: "Combinou, chegou. Entrega no dia marcado".
+Exemplo ilustrativo: o seu WhatsApp respondeu em 3 horas e o do concorrente, em 20 minutos. O primeiro ajuste já apareceu.
 
-E a segunda pergunta? Ela mostra o que melhorar antes que o concorrente melhore.
+Não é para copiar o outro. É para saber o que o cliente encontra quando compara.
 
-Se um cliente respondesse agora, o que ele diria do seu negócio? 👇
+Repita o teste a cada seis meses, com outra pessoa.
+
+Se você comprasse da sua empresa hoje, onde iria travar? 👇
 
 Fonte: GEM 2025/Sebrae.
 
@@ -215,7 +217,7 @@ Fontes: CNA e Cepea (mai e out/2026).
 
 ### 7. O Brasil alimenta 800 milhões de pessoas
 
-**Roteiro:** O Brasil produz comida para cerca de 800 milhões de pessoas, contando os brasileiros. A estimativa é da Embrapa. É quase quatro vezes a nossa população. E a nossa fatia no mundo cresceu. E como o produtor consegue, sem controlar a chuva nem o preço? Ele planeja antes. Decide o que plantar, calcula o custo e se prepara para a safra ruim. Faça o mesmo na sua empresa. Pegue as vendas dos últimos doze meses e marque os três mais fortes e os três mais fracos. No mês forte, guarde. Antes do mês fraco, prepare a oferta e compre menos estoque. Colheita boa começa antes do plantio. Se esse conteúdo é útil pra vc, compartilha e me segue.
+**Roteiro:** O Brasil produz comida para cerca de 800 milhões de pessoas, contando os brasileiros, segundo estimativa da Embrapa. É quase quatro vezes a nossa população, e a nossa fatia no mundo cresceu. E como o produtor consegue, sem controlar a chuva nem o preço? Antes de plantar, ele calcula quanto precisa colher pra pagar a safra. Faz o mesmo na sua empresa. Primeiro, divide os gastos fixos do mês pelo que sobra em cada venda: 4.500 reais de gastos, com 15 de sobra por venda, dão 300 vendas. Segundo, transforma isso em meta do dia: 300 vendas em 25 dias são 12 por dia. Colheita boa começa antes do plantio. Se esse conteúdo é útil pra vc, compartilha e me segue.
 
 **Fontes:** [Estudo da Embrapa, mar/2021](https://www.noticiasagricolas.com.br/noticia/281828)
 
@@ -224,19 +226,23 @@ Fontes: CNA e Cepea (mai e out/2026).
 ```text
 Um estudo da Embrapa estimou que o Brasil alimenta cerca de 800 milhões de pessoas, incluindo os brasileiros. É uma estimativa, feita com dados de 2019 e 2020, e dá a dimensão do trabalho de quem produz.
 
-O produtor não controla a chuva nem o preço. Por isso, planeja. A sua empresa também tem safra e entressafra. Monte o seu calendário:
+O produtor não controla a chuva nem o preço. Por isso, faz a conta antes de plantar. Na sua empresa, essa conta se chama ponto de equilíbrio: a quantidade de vendas que paga o mês.
 
-1️⃣ Anote as vendas de cada um dos últimos 12 meses.
-2️⃣ Some tudo e divida por 12. Essa é a sua média.
-3️⃣ Marque os meses acima e abaixo da média.
-4️⃣ Para o mês forte: reforce o estoque do que gira, organize a equipe e separe uma parte da sobra.
-5️⃣ Para o mês fraco: reduza compras, chame clientes antigos e prepare uma oferta com 30 dias de antecedência.
+Como calcular:
 
-Exemplo ilustrativo: média de R$ 15.000 por mês. Dezembro vende R$ 24.000 e fevereiro, R$ 9.000. Guardando R$ 6.000 em dezembro, você cobre a diferença de fevereiro (R$ 15.000 − R$ 9.000).
+1️⃣ Some os gastos fixos do mês, incluindo a sua retirada.
+2️⃣ Veja quanto sobra em cada venda: preço menos material, embalagem, entrega e taxa.
+3️⃣ Divida o primeiro número pelo segundo. Esse é o mínimo de vendas do mês.
+4️⃣ Divida pelos dias de trabalho. Agora você tem a meta do dia.
+5️⃣ Marque no calendário o dia em que as contas ficaram pagas. Dali em diante, começa o lucro.
 
-Se você tem menos de 12 meses de registro, comece agora. No ano que vem, essa informação vai valer muito.
+Exemplo ilustrativo: R$ 4.500 de gastos fixos ÷ R$ 15 de sobra por venda = 300 vendas. Em 25 dias de trabalho, são 12 por dia.
 
-Qual é o mês mais fraco do seu negócio? 👇
+Deu um número alto demais? Existem três caminhos: reduzir gasto fixo, gastar menos em cada venda ou rever o preço. Teste um de cada vez e refaça a conta.
+
+Vende produtos diferentes? Use a sobra média por venda.
+
+Quantas vendas por dia pagam o seu mês? 👇
 
 Fonte: Embrapa (mar/2021).
 
@@ -245,7 +251,7 @@ Fonte: Embrapa (mar/2021).
 
 ### 8. Mais carne em menos pasto: a lição do agro
 
-**Roteiro:** Em 2025, o Brasil foi o maior produtor de carne bovina do mundo. Foram mais de 12 milhões de toneladas, vendidas também para 177 países. Mas o número que mais interessa a você, empresário, é outro. Desde 1990, a produtividade da pecuária quase triplicou. E a área de pasto diminuiu 18%. Mais resultado, com menos espaço. Isso se chama produtividade. E na sua empresa? Antes de buscar mais espaço, mais estoque ou mais gente, olhe o desperdício. Primeiro: anote por uma semana tudo o que foi refeito, perdido ou ficou parado. Segundo: escolha a maior perda e corrija só ela neste mês. Crescer não é só fazer mais. É perder menos. Se esse conteúdo é útil pra vc, compartilha e me segue.
+**Roteiro:** Em 2025, o Brasil foi o maior produtor de carne bovina do mundo, com mais de 12 milhões de toneladas, vendidas também para 177 países. Mas o número que mais interessa a você, empresário, é outro: desde 1990, a produtividade da pecuária quase triplicou, e a área de pasto diminuiu 18%. Na sua empresa, antes de buscar mais espaço ou mais gente, descobre o que rende mais. Primeiro, divide o que sobra em cada serviço pelas horas que ele toma: 90 reais em três horas são 30 por hora, e 60 reais em uma hora só rendem o dobro. Segundo, dá mais espaço na agenda pro que rende mais. Crescer é usar melhor o que você já tem. Se esse conteúdo é útil pra vc, compartilha e me segue.
 
 **Fontes:** [USDA, out/2026](https://apps.fas.usda.gov/psdonline/circulars/livestock_poultry.pdf); [ABIEC, Beef Report 2026, no Canal Rural](https://www.canalrural.com.br/pecuaria/beef-report-2026-aponta-producao-recorde-e-r-115-trilhao-na-pecuaria-de-corte/)
 
@@ -256,19 +262,21 @@ Em 2025, o Brasil produziu 12,6 milhões de toneladas de carne bovina e ficou à
 
 A grande lição está em outro número. Entre 1990 e 2025, a produtividade subiu 183%, enquanto a área de pastagem caiu 18%, segundo a ABIEC.
 
-Como buscar produtividade na sua empresa:
+Produtividade é tirar mais resultado do que você já tem. Descubra o que rende mais na sua empresa:
 
-1️⃣ Durante 7 dias, anote três coisas: o que foi refeito, o que foi perdido e o tempo parado.
-2️⃣ Coloque valor em cada item, mesmo aproximado.
-3️⃣ Ordene do maior para o menor.
-4️⃣ Ataque só o primeiro da lista por 30 dias. Descubra a causa e mude o processo.
-5️⃣ Meça de novo e compare.
+1️⃣ Escolha os 3 produtos ou serviços que mais saem.
+2️⃣ Calcule quanto sobra em cada um, depois de pagar o material e as taxas.
+3️⃣ Marque no relógio o tempo total: atender, produzir, entregar e limpar.
+4️⃣ Divida a sobra pelo tempo. O resultado é quanto cada um rende por hora.
+5️⃣ Coloque o campeão em destaque: melhor horário, primeira posição no cardápio ou na vitrine e mais divulgação.
 
-Exemplo ilustrativo: uma lanchonete joga fora R$ 40 de comida por dia. Em 26 dias de trabalho, são R$ 1.040 por mês. Cortando metade, sobram R$ 520 todo mês, sem vender nada a mais.
+Exemplo ilustrativo: o serviço A deixa R$ 90 e leva 3 horas, ou seja, R$ 30 por hora. O serviço B deixa R$ 60 e leva 1 hora, ou seja, R$ 60 por hora. O A parece melhor, mas o B rende o dobro.
 
-Vale para salão, oficina, loja, clínica ou escritório. Retrabalho e espera também custam dinheiro.
+E o que rende pouco? Não precisa acabar. Veja se dá para fazer em menos tempo, juntar com outro serviço ou rever o preço.
 
-Onde a sua empresa mais perde hoje: material, tempo ou retrabalho? 👇
+Tem loja? Troque a hora pelo espaço: quanto sobra por prateleira.
+
+Qual dos seus serviços rende mais por hora? 👇
 
 Fontes: USDA (out/2026) e ABIEC, Beef Report 2026.
 Obs.: a Conab estimou uma produção menor para 2025, de 11,38 milhões de toneladas.
@@ -278,7 +286,7 @@ Obs.: a Conab estimou uma produção menor para 2025, de 11,38 milhões de tonel
 
 ### 9. A maior parte do campo é empresa de família
 
-**Roteiro:** Agro é só fazenda gigante? O Censo do IBGE mostra outra coisa. De cada quatro propriedades rurais do país, três são da agricultura familiar. E elas ocupam mais de 10 milhões de pessoas, duas de cada três que trabalham no campo. É empresa de família. Talvez como a sua. E empresa de família tem um risco: misturar tudo. A conta da casa com a do negócio. A conversa de sócio com a do jantar. Resolva com dois acordos. Primeiro: escreva quem decide o quê. Compra, venda, dinheiro e equipe. Segundo: marque uma reunião por semana, com hora para começar e terminar. Família unida ajuda. Com papel definido, ajuda muito mais. Se esse conteúdo é útil pra vc, compartilha e me segue.
+**Roteiro:** Agro é só fazenda gigante? O Censo do IBGE mostra outra coisa: de cada quatro propriedades rurais do país, três são da agricultura familiar, e elas ocupam mais de 10 milhões de pessoas, duas de cada três que trabalham no campo. É empresa de família, talvez como a sua. E empresa de família tem um risco: todo mundo manda e ninguém decide. Resolve com dois acordos. Primeiro, escreve quem decide o quê, com um nome só para compra, venda, dinheiro e equipe. Segundo, combina um limite: até 500 reais, essa pessoa decide sozinha, e acima disso a família conversa antes. Família unida ajuda, e com papel definido, ajuda muito mais. Se esse conteúdo é útil pra vc, compartilha e me segue.
 
 **Fontes:** [IBGE, Censo Agropecuário 2017](https://biblioteca.ibge.gov.br/visualizacao/periodicos/3096/agro_2017_agricultura_familiar.pdf)
 
@@ -294,10 +302,12 @@ Monte o quadro de papéis da família em 30 minutos:
 1️⃣ Liste as áreas: compras, vendas, dinheiro, produção ou atendimento e equipe.
 2️⃣ Coloque um responsável em cada uma. Só um nome por área.
 3️⃣ Combine o limite de decisão. Exemplo ilustrativo: até R$ 500, o responsável decide sozinho. Acima disso, a família conversa antes.
-4️⃣ Separe o dinheiro. A conta da casa não paga a empresa, e o caixa da empresa não paga a feira da casa.
-5️⃣ Faça uma reunião semanal de 40 minutos: números, problemas e próximos passos. Assunto de casa fica fora.
+4️⃣ Defina o desempate. Se não houver acordo, vale a palavra de quem cuida da área, e a decisão é avaliada depois de 30 dias.
+5️⃣ Escolha onde se fala de trabalho. Discussão de sócio não acontece na frente do cliente nem na mesa do jantar.
 
-Deixe o quadro em um lugar visível e revise a cada três meses.
+E quando alguém passar por cima do combinado? Mostre o quadro, não o defeito da pessoa. A conversa fica mais leve.
+
+Deixe o quadro em um lugar visível e revise quando alguém entrar, sair ou mudar de função.
 
 Um bom acordo protege a empresa e, principalmente, a família.
 
@@ -310,7 +320,7 @@ Fonte: IBGE, Censo Agropecuário 2017.
 
 ### 10. O que o agro sabe sobre vender para o mundo
 
-**Roteiro:** De janeiro a novembro de 2026, o agro brasileiro vendeu 164 bilhões de dólares para o mundo. É quase meio bilhão de dólares por dia, e 46% de tudo o que o Brasil exporta. Somos os primeiros do mundo em café, açúcar, suco de laranja, soja e carne bovina. E ninguém chega lá no improviso. Comprador de fora exige qualidade igual, prazo cumprido e combinado respeitado. O seu cliente também. Faça dois ajustes hoje. Primeiro: escreva o passo a passo do que você mais vende. Segundo: antes de prometer um prazo, confira a agenda e deixe uma folga. Quem cumpre o que promete vende de novo. No bairro ou no mundo. Se esse conteúdo é útil pra vc, compartilha e me segue.
+**Roteiro:** De janeiro a novembro de 2026, o agro brasileiro vendeu 164 bilhões de dólares para o mundo. É quase meio bilhão de dólares por dia, e 46% de tudo o que o Brasil exporta. Somos os primeiros do mundo em café, açúcar, suco de laranja, soja e carne bovina. E ninguém chega lá no improviso: comprador de fora exige qualidade igual em toda entrega. O seu cliente também. Faz dois ajustes hoje. Primeiro, tira uma foto do seu produto ou serviço bem feito e compara cada entrega com ela. Segundo, antes de um pedido grande ou diferente, mostra uma amostra e espera o cliente aprovar. Quem entrega sempre igual vende de novo, no bairro ou no mundo. Se esse conteúdo é útil pra vc, compartilha e me segue.
 
 **Fontes:** [Ministério da Agricultura, dez/2026](https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/exportacoes-do-agronegocio-brasileiro-batem-recorde-em-novembro-e-somam-us-164-6-bilhoes-no-ano); [Ministério da Agricultura, com dados do USDA, ago/2026](https://www.gov.br/agricultura/pt-br/assuntos/politica-agricola/todas-publicacoes-de-politica-agricola/agropecuaria-brasileira-em-numeros/abn-2026-08.pdf)
 
@@ -321,21 +331,19 @@ De janeiro a novembro de 2026, o agro brasileiro exportou US$ 164,6 bilhões, 46
 
 Para vender ao mundo, é preciso entregar o mesmo padrão sempre. A sua empresa ganha com a mesma disciplina.
 
-Crie um padrão para o que você mais vende:
+Crie o seu padrão de qualidade:
 
 1️⃣ Escolha o produto ou serviço campeão de vendas.
-2️⃣ Escreva o passo a passo, do pedido à entrega, em até 10 linhas.
-3️⃣ Marque os 3 pontos em que mais acontece erro.
-4️⃣ Crie uma conferência rápida antes de entregar: quantidade, qualidade e dados do cliente.
-5️⃣ Peça para outra pessoa seguir o passo a passo. Se ela travar, o texto precisa melhorar.
+2️⃣ Faça um bem feito e fotografe de três ângulos. Essa é a sua foto-padrão.
+3️⃣ Anote ao lado o que dá para medir: peso, tamanho, cor, quantidade ou temperatura.
+4️⃣ Defina o que é aceitável e o que volta. Exemplo ilustrativo: marmita de 500 g pode sair com 490 g a 510 g. Fora disso, corrige antes de fechar.
+5️⃣ Deixe a foto onde o trabalho acontece e compare antes de cada entrega.
 
-E o prazo? Some o tempo real de cada etapa e coloque uma folga.
+E a amostra? Use quando o pedido for grande, personalizado ou novo. Pode ser uma unidade pronta, um pedaço pintado da parede ou a prévia da arte. Só continue depois do "pode fazer".
 
-Exemplo ilustrativo: 2 dias para produzir + 1 dia para acabamento + 1 dia de folga = prometa 4 dias. Se entregar em 3, o cliente sai ganhando.
+Exemplo ilustrativo: em um pedido de 100 lembranças, refazer 1 amostra custa pouco. Refazer as 100 custa o lucro do mês.
 
-Se houver atraso, avise antes do cliente perguntar. Isso também é qualidade.
-
-Qual produto ou serviço você vai padronizar primeiro? 👇
+Qual produto ou serviço vai ganhar a primeira foto-padrão? 👇
 
 Fontes: Ministério da Agricultura (ago e dez/2026), com dados do USDA.
 
@@ -370,3 +378,4 @@ Fontes: Ministério da Agricultura (ago e dez/2026), com dados do USDA.
 - **Reel 02, aprovado em 27/12/2026:** 42,1 s, 1080×1920, 25 fps, 47 legendas, cerca de 188 palavras por minuto. Fotos Pexels 8101437, 8422729, 36122947, 4483561, 17671110, 12885859, 4480982, 4349746, 5792871; vídeo 7252825. A gravação trouxe mãos transparentes sobre a camiseta em dois trechos; o tronco foi coberto com um trecho limpo da mesma gravação (`canto.TRONCO`), sem mudar rosto, boca nem voz. Decodificação ok e áudio idêntico à gravação; sem escuta humana.
 - **Reel 03, aprovado em 27/12/2026:** 39,1 s, 1080×1920, 25 fps, 44 legendas. Fotos Pexels 8475171, 29177654, 8475169, 5325006, 7857526, 6962993, 7289725, 7019314, 9885410; vídeos 4486705, 5173824, 7196309. Contas (exemplo ilustrativo): R$ 10.000 − R$ 8.000 = R$ 2.000; meta de R$ 3.000 em 90 dias, igual à descrição. Mãos transparentes da gravação cobertas com `canto.TRONCO` e `canto.MANCHA`. Decodificação ok e áudio idêntico à gravação; sem escuta humana.
 - **Reel 04, aprovado em 27/12/2026:** 38,0 s, 1080×1920, 25 fps, 48 legendas. Fotos Pexels 7358409, 29221025, 6461199, 6461157, 7256925, 33495913, 3811855, 4440852, 7542641, 4492076, 5727738, 18022030. Contas (exemplo ilustrativo): R$ 600 + R$ 600 + R$ 300 = R$ 1.500, igual à descrição; retirada fixa de R$ 2.500 todo dia 5. Instrução de gestos reescrita: a gravação veio sem mãos transparentes; um trecho de 2 s com as mãos paradas no ar foi coberto com `canto.TRONCO`. Decodificação ok e áudio idêntico à gravação; sem escuta humana.
+- **Conselhos repetidos, 27/12/2026:** a pedido do Marcelo, os 60 roteiros das duas séries foram comparados. Trocados os conselhos dos Reels 5, 7, 8, 9 e 10 desta série e dos Reels 23, 30, 32 e 39 das Dores do MEI (todos ainda não gravados). Ficam como estão, por já estarem na agenda: retirada fixa (Força 4 e Dores 1 e 9) e reserva (Força 1 e Dores 8). Antes de gravar, conferir se o conselho já saiu em outro Reel.

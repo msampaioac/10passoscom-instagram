@@ -964,44 +964,47 @@ Qual incêndio aparece toda semana no seu negócio?
 
 #### 23. Trabalha muito, mas para chegar aonde?
 
-**Gancho:** Daqui a três meses, como o seu negócio precisa estar? Você já parou para pensar?
+**Gancho:** Daqui a um ano, como vai ser uma terça-feira comum na sua empresa? Você já parou para pensar?
 
 **Dor:** Sem um destino, qualquer correria parece progresso. Você se cansa e não sabe se avançou.
 
-**Solução 1:** Primeira solução: escolha uma meta para noventa dias. Só uma, com número e data. "Quero vender mais" é desejo. "Quero passar de quarenta para cinquenta pedidos por mês até trinta e um de março" é meta.
+**Solução 1:** Primeira solução: escreva esse dia em uma página. A que horas você começa e termina? O que você vende? Quem compra? Quanto sobra no fim do mês? Se não dá para escrever, ainda não está claro.
 
-**Solução 2:** Segunda solução: transforme a meta em tarefa da semana. Se faltam dez pedidos por mês, o que você vai fazer nesta segunda? Ligar para clientes antigos? Pedir três indicações? Toda sexta, confira o que fez e ajuste.
+**Solução 2:** Segunda solução: use a página como filtro. Apareceu um pedido diferente, uma parceria ou uma ideia nova? Pergunte: "Isso me aproxima daquele dia?" Se sim, entra na agenda da semana. Se não, recuse ou deixe para depois.
 
-**Fechamento:** Meta que não entra na agenda vira lembrança.
+**Fechamento:** Quem sabe aonde quer chegar também sabe o que recusar.
 
 **Chamada final:** Se esse conteúdo é útil pra vc, compartilha e me segue.
 
-**Na tela:** 1. Uma meta com número e prazo · 2. Dividir em passos semanais
+**Na tela:** 1. O dia ideal em uma página · 2. Um filtro para dizer sim ou não
 
 **Descrição para o Instagram:**
 
 ```text
-Planejar não é adivinhar o futuro. É escolher uma direção, dar o primeiro passo e corrigir o caminho com base no que acontece.
+Planejar não é adivinhar o futuro. É escolher uma direção para não aceitar qualquer caminho.
 
-Uma boa meta responde a cinco perguntas: o que vai mudar, de quanto para quanto, até quando, por que importa e o que vou fazer.
+Muita gente trabalha demais porque diz sim para tudo: o pedido fora da área, o desconto do conhecido, a parceria que só dá trabalho. Quando o destino está escrito, fica mais fácil escolher.
 
-Vamos desmontar o exemplo do vídeo. Passar de 40 para 50 pedidos por mês significa 10 pedidos a mais. Se, em média, de cada 5 orçamentos você fecha 2, precisará de cerca de 25 orçamentos extras. Em quatro semanas, são de 6 a 7 por semana. Agora a meta virou uma tarefa que cabe na agenda.
+Escreva a sua página "daqui a um ano" respondendo:
+1. A que horas começo e termino o trabalho?
+2. Quais são os dois ou três produtos ou serviços principais?
+3. Que tipo de cliente eu atendo?
+4. Quanto o negócio precisa deixar por mês?
+5. O que eu não faço mais?
 
-Faça o seu plano de 90 dias:
-1. Escreva o ponto de partida, com número real.
-2. Defina uma única meta principal.
-3. Escolha até três ações.
-4. Coloque responsável, dia e custo em cada uma.
-5. Marque uma revisão curta toda sexta.
-6. Ao fim de cada mês, decida: manter, ajustar ou trocar a ação.
+A última pergunta é a mais importante. Exemplo: "Não faço entrega em outra cidade" ou "não aceito pedido para o mesmo dia".
 
-Antes de aumentar as vendas, confira se você consegue entregar com qualidade e se cada pedido deixa lucro. Crescer com preço errado aumenta o trabalho, e não o resultado.
+Agora teste o filtro com o que já está na sua agenda. Liste os trabalhos da semana e marque: aproxima, afasta ou é neutro. Se a maior parte afasta, o cansaço está explicado.
 
-Não bateu a meta? Investigue se faltou ação ou se a ação não funcionou. São problemas diferentes.
+Como recusar sem perder o cliente: "Esse serviço eu não faço, mas posso indicar alguém de confiança. O que eu faço muito bem é [serviço]. Se precisar, conte comigo."
 
-Qual é a sua meta para os próximos 90 dias?
+Nem sempre dá para recusar tudo de uma vez, porque as contas chegam. Comece com um tipo de pedido por mês.
 
-#MEI #Metas #PlanejamentoEstrategico #GestaoEmpresarial #Empreendedorismo
+Guarde a página onde você veja todo dia e reescreva quando a sua vida mudar.
+
+O que você quer parar de fazer no seu negócio?
+
+#MEI #Foco #PlanejamentoEstrategico #GestaoEmpresarial #Empreendedorismo
 ```
 
 #### 24. O dia acabou e não deu tempo
@@ -1278,36 +1281,40 @@ Quantos projetos estão abertos no seu negócio agora?
 
 **Dor:** Tem gente que dirige o negócio assim: só descobre que acabou o dinheiro quando o carro para.
 
-**Solução 1:** Primeira solução: acompanhe só quatro números. Quanto vendeu, quantos clientes compraram, quanto sobrou e quanto falta receber. São suficientes para começar.
+**Solução 1:** Primeira solução: escolha quatro luzes para o seu painel. Orçamentos enviados, orçamentos fechados, clientes que voltaram e valor médio de cada venda. Elas mudam antes de o dinheiro faltar.
 
-**Solução 2:** Segunda solução: marque quinze minutos toda segunda. Compare com a semana anterior e faça uma pergunta: "O que mudou e o que eu vou fazer?" Se as vendas caíram e os clientes continuam os mesmos, eles estão comprando menos. Ofereça um complemento. Se os clientes diminuíram, vá chamar quem sumiu.
+**Solução 2:** Segunda solução: marque o limite de cada luz e já escreva o que fazer. Exemplo: "Se de cada dez orçamentos eu fechar menos de quatro, ligo para quem não respondeu". "Se o valor médio cair de trinta reais, ofereço um complemento". Acendeu a luz, você já sabe o próximo passo.
 
 **Fechamento:** Número sozinho não resolve. O que resolve é a decisão que vem depois.
 
 **Chamada final:** Se esse conteúdo é útil pra vc, compartilha e me segue.
 
-**Na tela:** 1. Escolher 4 números · 2. Comparar e agir toda semana
+**Na tela:** 1. Escolher 4 sinais · 2. Definir o limite e a ação
 
 **Descrição para o Instagram:**
 
 ```text
 Indicador é um número que ajuda você a decidir. Se ele não muda nenhuma atitude, é só enfeite.
 
-Além dos quatro números do vídeo, aprenda a calcular um quinto, que explica muita coisa: o valor médio por compra. Basta dividir as vendas pelo número de compras. Vendeu R$ 1.500 em 50 compras? A média é de R$ 30.
+O saldo do banco avisa tarde, quando o problema já aconteceu. Os quatro sinais do vídeo avisam antes.
 
-Como interpretar:
-1. Vendas caíram e o número de clientes também: procure quem parou de comprar e reforce a divulgação.
-2. Vendas caíram e os clientes são os mesmos: veja se compram menos itens, menos vezes ou opções mais baratas.
-3. Vendas subiram e a sobra caiu: confira custo, desconto e taxa.
-4. A sobra subiu e falta dinheiro: olhe o que está para receber.
+Como calcular cada um:
+1. Orçamentos enviados: conte quantos saíram na semana.
+2. Orçamentos fechados: divida os fechados pelos enviados e multiplique por 100. Fechou 4 de 10? São 40%.
+3. Clientes que voltaram: de todos os que compraram no mês, quantos já eram clientes?
+4. Valor médio: divida as vendas pelo número de compras. Vendeu R$ 1.500 em 50 compras? A média é de R$ 30.
 
-Monte uma tabela com uma linha por semana e uma coluna por número. Acrescente a coluna "o que fiz". Depois de um mês, você consegue ligar a ação ao resultado.
+O que cada luz costuma dizer:
+• Poucos orçamentos enviados: falta divulgação ou contato.
+• Muitos enviados e poucos fechados: olhe o preço, a explicação ou a demora na resposta.
+• Poucos clientes voltando: olhe a entrega e o pós-venda.
+• Valor médio caindo: o cliente está levando menos itens ou a opção mais barata.
 
-Compare períodos parecidos. Uma semana com feriado não serve de medida para uma semana comum. E não tire conclusões de uma única variação: observe três ou quatro semanas.
+Como definir o limite? Anote quatro semanas normais e use o pior resultado delas como sinal amarelo. Depois, escreva a ação ao lado, em uma linha, enquanto está calmo. Na hora do aperto, você só executa.
 
-Defina também um sinal de alerta. Por exemplo: "Se o valor a receber passar de R$ 800, faço a cobrança no mesmo dia."
+Não reaja a uma única semana ruim. Feriado e chuva também mexem nos números. Duas semanas seguidas no amarelo já pedem ação.
 
-Qual desses números você vai anotar primeiro?
+Qual dessas luzes está acesa no seu negócio hoje?
 
 #MEI #Indicadores #GestaoEmpresarial #TomadaDeDecisao #PequenosNegocios
 ```
@@ -1363,38 +1370,33 @@ Qual conta você mais esquece?
 
 **Dor:** Muita gente responde "mais ou menos". Só que assim não dá para planejar nem saber se o negócio cresceu.
 
-**Solução 1:** Primeira solução: faça uma tabela com doze linhas, uma para cada mês. No último dia do mês, anote três valores: quanto vendeu, quanto gastou e quanto sobrou. Leva dez minutos.
+**Solução 1:** Primeira solução: recupere o ano que passou. Baixe o relatório de vendas da maquininha, separe no extrato os Pix de clientes e some o que foi anotado em dinheiro. Três fontes, um total por mês. Não achou tudo? Escreva "estimado" ao lado.
 
 **Solução 2:** Segunda solução: compare o mês com o mesmo mês do ano anterior. Vendeu cinco mil em março passado e seis mil neste? Cresceu vinte por cento. Agora pergunte o motivo: mais clientes, preço maior ou uma venda fora do comum?
 
-**Fechamento:** Ainda não tem os números? Comece pelo mês que acabou de passar.
+**Fechamento:** Comece hoje pelo relatório da maquininha.
 
 **Chamada final:** Se esse conteúdo é útil pra vc, compartilha e me segue.
 
-**Na tela:** 1. Uma linha por mês · 2. Comparar com o mesmo mês
+**Na tela:** 1. Somar maquininha, Pix e dinheiro · 2. Comparar com o mesmo mês
 
 **Descrição para o Instagram:**
 
 ```text
-O histórico de vendas é a memória do seu negócio. Com ele, você enxerga crescimento, épocas fracas e efeito das suas decisões. Sem ele, sobra a impressão, que costuma lembrar só do mês muito bom ou do muito ruim.
+O histórico de vendas é a memória do seu negócio. Sem ele, sobra a impressão, que costuma lembrar só do mês muito bom ou do muito ruim.
 
-Monte a sua tabela anual com seis colunas:
-1. Mês
-2. Total vendido
-3. Total gasto
-4. Quanto sobrou
-5. Número de vendas
-6. O que aconteceu de diferente
+Dá para recuperar o ano que passou em uma tarde. Siga esta ordem:
+1. Maquininha: abra o aplicativo, procure "relatório de vendas" e escolha o ano. Use o valor vendido, antes da taxa.
+2. Pix: no extrato da conta, marque só o que veio de cliente.
+3. Dinheiro: procure no caderno, nos recibos e nas conversas.
+4. Some os três, mês a mês.
+5. Ao lado de cada mês, escreva o que aconteceu de diferente: feira, feriado, doença ou cliente grande.
 
-A última coluna faz muita diferença. "Feira no bairro" ou "fiquei doente por uma semana" explica um número que, sozinho, pareceria sem motivo.
+Cuidado para não contar a mesma venda duas vezes. O dinheiro da maquininha também aparece no extrato quando cai na conta. Se ela já entrou no passo 1, não some de novo no passo 2. Empréstimo e dinheiro seu também não são venda.
 
 Para calcular o crescimento, subtraia o valor antigo do novo, divida pelo antigo e multiplique por 100. No exemplo do vídeo: R$ 6.000 - R$ 5.000 = R$ 1.000. Dividido por R$ 5.000, dá 20%.
 
-Agora compare com o que sobrou. Se as vendas subiram 20% e a sobra ficou igual, o esforço aumentou e o resultado não acompanhou. Vale olhar custos, descontos e preço.
-
-Não anotou nada no ano passado? Reconstrua o que der, usando extratos, comprovantes e conversas. Escreva "estimado" ao lado e comece certo a partir de agora.
-
-A cada três meses, responda: qual foi o melhor mês, por que foi o melhor e o que posso repetir?
+Cresceu? Descubra o motivo antes de comemorar. Se foi uma venda única, ela pode não se repetir. Se vieram mais clientes, vale reforçar o que trouxe essas pessoas.
 
 Qual foi o mês em que o seu negócio mais vendeu?
 
@@ -1684,11 +1686,11 @@ Quando foi o seu último reajuste?
 
 #### 39. Se você adoecer, o negócio para?
 
-**Gancho:** Se você ficar quinze dias de cama, quem paga as contas da empresa?
+**Gancho:** Se você ficar quinze dias de cama, a sua empresa vende alguma coisa?
 
 **Dor:** Quando o negócio depende das suas mãos, a sua saúde também faz parte da gestão. E ninguém marca data para adoecer.
 
-**Solução 1:** Primeira solução: calcule quanto custa ficar quinze dias sem trabalhar. Some metade das contas do mês, da empresa e de casa. Se são três mil reais por mês, a meta é mil e quinhentos. Guarde um pouco por semana.
+**Solução 1:** Primeira solução: tenha algo que venda sem as suas mãos. Uma cabeleireira pode vender produtos para o cabelo. Quem faz bolo pode ter massa congelada. Quem conserta pode vender peças. Escolha um item e ensine alguém a entregar.
 
 **Solução 2:** Segunda solução: escreva um plano de uma página. Quais pedidos estão em aberto, quem avisa os clientes, quais contas vencem e quem pode atender no seu lugar. Entregue para alguém de confiança.
 
@@ -1696,12 +1698,12 @@ Quando foi o seu último reajuste?
 
 **Chamada final:** Se esse conteúdo é útil pra vc, compartilha e me segue.
 
-**Na tela:** 1. Uma reserva só para parada · 2. Plano de parada em uma página
+**Na tela:** 1. Um item que vende sem você · 2. Plano de parada em uma página
 
 **Descrição para o Instagram:**
 
 ```text
-Um afastamento afeta quatro coisas ao mesmo tempo: a sua renda, as contas da empresa, os pedidos em andamento e os clientes. Um bom plano cuida de todas.
+Um afastamento afeta quatro coisas ao mesmo tempo: as vendas, as contas da empresa, os pedidos em andamento e os clientes. Um bom plano cuida de todas.
 
 Copie esta página e preencha:
 1. Quem assume a comunicação e tem o contato dos clientes?
@@ -1715,7 +1717,7 @@ Mensagem pronta: "Olá! [Nome] precisou se afastar por motivo de saúde. O seu p
 
 Não é preciso contar detalhes da doença.
 
-Para a reserva do exemplo, R$ 1.500, guardar R$ 60 por semana leva 25 semanas. Parece muito tempo, mas, na metade do caminho, você já tem R$ 750 que hoje não existem.
+Para escolher o item que vende sem você, use três filtros: o cliente já pergunta por ele, não estraga rápido e outra pessoa consegue entregar. Comece com pouca quantidade e acompanhe por um mês. Exemplo ilustrativo: 10 vendas com R$ 15 de sobra em cada uma deixam R$ 150 no período em que você está parado.
 
 Deixe os pagamentos importantes programados e não entregue as suas senhas do banco.
 
