@@ -6,7 +6,7 @@ Roteiros aprovados pelo Marcelo em 27/12/2026, condicionados à conferência dos
 
 | Reel | Situação | Data | Fila |
 |---|---|---|---|
-| 1 | Gravado, em aprovação | | |
+| 1 | Aprovado e agendado | 28/12/2026 | `for-01` |
 | 2 a 10 | Roteiro pronto, falta gravar | | |
 
 ## Conferência dos dados (27/12/2026)
@@ -363,4 +363,4 @@ Fontes: Ministério da Agricultura (ago e dez/2026), com dados do USDA.
 
 ## Registro
 
-- **Reel 01, versão 3 (27/12/2026), em aprovação:** 40,3 s, 1080×1920, 25 fps, 45 legendas. O Marcelo achou a voz da versão 1 (47,4 s) muito lenta. Regravado com velocidade 1,15 (antes 0,95), expressividade 0,8 (antes 0,7) e frases emendadas, com menos pontos finais: de cerca de 155 para 188 palavras por minuto e de 9,9 s para 7,3 s de pausas. Na versão 2 ele achou as mãos robóticas: ficaram erguidas na mesma pose por 13 s. Na versão 3, a mesma voz e gestos regravados com instrução de repouso (mãos baixas, fora do quadro, só gestos curtos de vez em quando). A gravação deixou uma sombra de mão na camiseta, apagada na montagem (`canto.MANCHA`). Voz e gestos só viram padrão se ele aprovar. Fotos Pexels 37358114, 1518419, 6996355, 4353574, 4484047, 8296969, 5668885, 3983712; vídeos 5990511, 5183601, 8298286, 7026689. Conta: R$ 12.000 ÷ R$ 8.000 = 1,5 mês (exemplo ilustrativo). Decodificação ok e áudio idêntico à gravação; sem escuta humana.
+- **Reel 01, versão 3, aprovado em 27/12/2026:** 40,3 s, 1080×1920, 25 fps, 45 legendas. O Marcelo achou a voz da versão 1 (47,4 s) muito lenta. Regravado com velocidade 1,15 (antes 0,95), expressividade 0,8 (antes 0,7) e frases emendadas, com menos pontos finais: de cerca de 155 para 188 palavras por minuto e de 9,9 s para 7,3 s de pausas. Na versão 2 ele achou as mãos robóticas: ficaram erguidas na mesma pose por 13 s. Na versão 3, a mesma voz e gestos regravados com instrução de repouso (mãos baixas, fora do quadro, só gestos curtos de vez em quando). A gravação deixou uma sombra de mão na camiseta, apagada na montagem (`canto.MANCHA`). Voz e gestos aprovados: são o padrão dos próximos Reels (ver PADRAO_PRODUCAO_REELS_MEI.md). Fotos Pexels 37358114, 1518419, 6996355, 4353574, 4484047, 8296969, 5668885, 3983712; vídeos 5990511, 5183601, 8298286, 7026689. Conta: R$ 12.000 ÷ R$ 8.000 = 1,5 mês (exemplo ilustrativo). Decodificação ok e áudio idêntico à gravação; sem escuta humana.

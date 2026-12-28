@@ -313,3 +313,13 @@ Escolher pelo tema e variar na série. Se o Marcelo pedir um formato, vale o ped
 - Texto em cartões entre y=230 e y=1040, sem cobrir rostos. Legenda no lugar de sempre (centro em y=1560), sobre a camiseta.
 - Vídeos deitados perdem as laterais: preferir vídeos em pé ou em 4K e conferir foco, dinheiro estrangeiro e texto em inglês.
 - Montagem: `tools/reels_dores/canto.py` e `reel_11.py` (primeiro `fundo`, depois `folha` e `video`).
+
+## Voz e gestos: padrão aprovado em 27/12/2026
+
+O Marcelo aprovou a versão 3 do Reel 01 da série "A força do Brasil", depois de achar a voz lenta (versão 1) e as mãos robóticas (versão 2). **Vale para todos os Reels gravados a partir de agora, nas duas séries.** Os já agendados não mudam.
+
+- **Voz:** velocidade 1,15 e expressividade 0,8 (antes 0,95 e 0,7), similaridade máxima. Resultado: cerca de 188 palavras por minuto.
+- **Texto para gravar:** emendar frases curtas com vírgula ou "e", em vez de ponto final, e usar o jeito falado ("faz a conta", "começa hoje").
+- **Gestos:** movimento "less" com instrução de repouso: braços baixos, mãos fora do quadro quase o tempo todo, fala com o rosto e a cabeça, e só de vez em quando uma mão sobe em gesto curto e volta. Nunca as duas mãos erguidas na frente do peito.
+- **Texto da instrução:** "Arms relaxed and lowered, hands resting low, out of frame most of the time. He talks mainly with his face, small head tilts and a natural smile. Only now and then one hand rises briefly for a soft, loose gesture and goes right back down. He never holds both hands up in front of his chest."
+- **Conferir:** 4 quadros por segundo da gravação inteira. Reprovar mãos paradas na mesma pose por mais de 2 segundos. Ver também a camiseta com o brilho aumentado: a gravação pode deixar uma sombra de mão, que se apaga com `canto.MANCHA`.
