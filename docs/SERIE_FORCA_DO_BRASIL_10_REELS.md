@@ -11,7 +11,7 @@ Roteiros aprovados pelo Marcelo em 27/12/2026, condicionados à conferência dos
 | 3 | Aprovado e agendado | 30/12/2026 | `for-03` |
 | 4 | Aprovado e agendado | 31/12/2026 | `for-04` |
 | 5 | Aprovado e agendado | 01/01/2027 | `for-05` |
-| 6 | Gravado, em aprovação | | |
+| 6 | Aprovado e agendado | 02/01/2027 | `for-06` |
 | 7 a 10 | Roteiro pronto, falta gravar | | |
 
 ## Conferência dos dados (27/12/2026)
@@ -380,4 +380,4 @@ Fontes: Ministério da Agricultura (ago e dez/2026), com dados do USDA.
 - **Reel 04, aprovado em 27/12/2026:** 38,0 s, 1080×1920, 25 fps, 48 legendas. Fotos Pexels 7358409, 29221025, 6461199, 6461157, 7256925, 33495913, 3811855, 4440852, 7542641, 4492076, 5727738, 18022030. Contas (exemplo ilustrativo): R$ 600 + R$ 600 + R$ 300 = R$ 1.500, igual à descrição; retirada fixa de R$ 2.500 todo dia 5. Instrução de gestos reescrita: a gravação veio sem mãos transparentes; um trecho de 2 s com as mãos paradas no ar foi coberto com `canto.TRONCO`. Decodificação ok e áudio idêntico à gravação; sem escuta humana.
 - **Conselhos repetidos, 27/12/2026:** a pedido do Marcelo, os 60 roteiros das duas séries foram comparados. Trocados os conselhos dos Reels 5, 7, 8, 9 e 10 desta série e dos Reels 23, 30, 32 e 39 das Dores do MEI (todos ainda não gravados). Ficam como estão, por já estarem na agenda: retirada fixa (Força 4 e Dores 1 e 9) e reserva (Força 1 e Dores 8). Antes de gravar, conferir se o conselho já saiu em outro Reel.
 - **Reel 05, aprovado em 27/12/2026:** 39,2 s, 1080×1920, 25 fps, 49 legendas. Conselho novo (teste do cliente). Fotos Pexels 11041517, 1778809, 40726672, 7579196, 38209393, 20792616, 36753978, 6545445, 36730431, 7971838, 8936887, 4442103. Exemplo ilustrativo: resposta em 3 horas contra 20 minutos, igual à descrição. Gestos naturais na gravação, sem correção. Decodificação ok e áudio idêntico à gravação; sem escuta humana.
-- **Reel 06, em aprovação desde 28/12/2026:** 46,4 s, 1080×1920, 25 fps, 52 legendas. Fotos Pexels 41001488, 31226915, 30717830, 4975405, 20862827, 6720551, 4481259, 30635719, 5313173, 33813082, 7541360, 6995300, 29812833, 7125559. Exemplo ilustrativo: 20 marmitas × R$ 20 = R$ 400 por dia; × 22 dias = R$ 8.800 por mês, igual à descrição. A gravação trouxe mãos transparentes até 25 s, cobertas com `canto.TRONCO`. Decodificação ok e áudio idêntico à gravação; sem escuta humana.
+- **Reel 06, aprovado em 28/12/2026:** 46,4 s, 1080×1920, 25 fps, 52 legendas. Fotos Pexels 41001488, 31226915, 30717830, 4975405, 20862827, 6720551, 4481259, 30635719, 5313173, 33813082, 7541360, 6995300, 29812833, 7125559. Exemplo ilustrativo: 20 marmitas × R$ 20 = R$ 400 por dia; × 22 dias = R$ 8.800 por mês, igual à descrição. A gravação trouxe mãos transparentes até 25 s, cobertas com `canto.TRONCO`. Decodificação ok e áudio idêntico à gravação; sem escuta humana.
