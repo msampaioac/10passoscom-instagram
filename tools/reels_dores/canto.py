@@ -12,7 +12,7 @@ Cada cena leva fundo=("v", id, início_s, foco_x) ou ("f", id, foco_x, foco_y).
 """
 import os, subprocess, sys
 from concurrent.futures import ThreadPoolExecutor
-from PIL import Image, ImageChops, ImageDraw
+from PIL import Image, ImageChops, ImageDraw, ImageFilter
 from kit import AMB, FPS, H, NAVY, TXT, W, Foto, Reel, camada, cartao, fonte, texto
 
 ESCALA, AV_X, TOPO = .62, -70, 540      # tamanho, posição e corte acima da cabeça
@@ -57,6 +57,15 @@ def _borda():
     for i in range(70): m.putpixel((AW - 1 - i, 0), int(255 * i / 70))
     return m.resize((AW, AH))
 
+MANCHA = None   # (x0, y0, x1, y1) na gravação 1080x1920: apaga sombra de mão na camiseta preta
+def _limpar(im):
+    """Leva os tons escuros da região ao preto da camiseta. Mãos de verdade, bem mais claras, ficam iguais."""
+    m = Image.new("L", im.size); d = ImageDraw.Draw(m); x0, y0, x1, y1 = MANCHA
+    d.rounded_rectangle([round(x0 * ESCALA), round((y0 - TOPO) * ESCALA), round(x1 * ESCALA), round((y1 - TOPO) * ESCALA)], 40, fill=255)
+    return m.filter(ImageFilter.GaussianBlur(14))
+def _tom(v, a=58):
+    b = a + 37; return v if v <= 22 or v >= b else 22 if v <= a else round(22 + (v - a) * (b - 22) / 37)
+
 def _pipe(args, vf, qtd, pix):
     return subprocess.Popen(["ffmpeg", "-v", "error", "-threads", "2", *args, "-vf", vf, "-frames:v", str(qtd),
                              "-f", "rawvideo", "-pix_fmt", pix, "-"], stdout=subprocess.PIPE).stdout
@@ -69,6 +78,7 @@ def _cena(pasta, k, cena, a, b):
         bg = _pipe(["-ss", str(p), "-i", f"{pasta}/v/{pid}.mp4"], f"fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase:"
                    f"flags=lanczos,crop={W}:{H}:(iw-{W})*{q}:(ih-{H})/2,format=rgb24", b - a, "rgb24")
     else: foto = Foto(f"{pasta}/ph/L{pid}.jpg", (0, 0, W, H), (p, q)); foto.m = Image.new("L", (W, H), 255)
+    limpa = _limpar(Image.new("L", (AW, AH))) if MANCHA else None; tons = [_tom(v, a) for a in (80, 58, 58) for v in range(256)]  # a sombra é avermelhada
     w = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
         "-i", "-", "-c:v", "libx264", "-threads", "2", "-preset", "veryfast", "-crf", "11", "-vf",
         "scale=out_color_matrix=bt709:out_range=tv,format=yuv420p", "-colorspace", "bt709", "-color_primaries", "bt709",
@@ -81,7 +91,9 @@ def _cena(pasta, k, cena, a, b):
         c.paste(escuro, (0, 0), som)
         r = av.read(AW * AH * 4); assert len(r) == AW * AH * 4, ("avatar", k, n)
         i = Image.frombytes("RGBA", (AW, AH), r)
-        c.paste(i.convert("RGB"), (AV_X, H - AH), ImageChops.multiply(i.getchannel("A"), bor)); w.stdin.write(c.tobytes())
+        rosto = i.convert("RGB")
+        if limpa: rosto.paste(rosto.point(tons), (0, 0), limpa)
+        c.paste(rosto, (AV_X, H - AH), ImageChops.multiply(i.getchannel("A"), bor)); w.stdin.write(c.tobytes())
     w.stdin.close(); assert w.wait() == 0
 
 def fundo(pasta, cenas, dur):
