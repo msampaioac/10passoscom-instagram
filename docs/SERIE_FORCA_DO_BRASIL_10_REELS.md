@@ -8,7 +8,7 @@ Roteiros aprovados pelo Marcelo em 27/12/2026, condicionados à conferência dos
 |---|---|---|---|
 | 1 | Aprovado e agendado | 28/12/2026 | `for-01` |
 | 2 | Aprovado e agendado | 29/12/2026 | `for-02` |
-| 3 | Gravado, em aprovação | | |
+| 3 | Aprovado e agendado | 30/12/2026 | `for-03` |
 | 4 a 10 | Roteiro pronto, falta gravar | | |
 
 ## Conferência dos dados (27/12/2026)
@@ -367,4 +367,4 @@ Fontes: Ministério da Agricultura (ago e dez/2026), com dados do USDA.
 
 - **Reel 01, versão 3, aprovado em 27/12/2026:** 40,3 s, 1080×1920, 25 fps, 45 legendas. O Marcelo achou a voz da versão 1 (47,4 s) muito lenta. Regravado com velocidade 1,15 (antes 0,95), expressividade 0,8 (antes 0,7) e frases emendadas, com menos pontos finais: de cerca de 155 para 188 palavras por minuto e de 9,9 s para 7,3 s de pausas. Na versão 2 ele achou as mãos robóticas: ficaram erguidas na mesma pose por 13 s. Na versão 3, a mesma voz e gestos regravados com instrução de repouso (mãos baixas, fora do quadro, só gestos curtos de vez em quando). A gravação deixou uma sombra de mão na camiseta, apagada na montagem (`canto.MANCHA`). Voz e gestos aprovados: são o padrão dos próximos Reels (ver PADRAO_PRODUCAO_REELS_MEI.md). Fotos Pexels 37358114, 1518419, 6996355, 4353574, 4484047, 8296969, 5668885, 3983712; vídeos 5990511, 5183601, 8298286, 7026689. Conta: R$ 12.000 ÷ R$ 8.000 = 1,5 mês (exemplo ilustrativo). Decodificação ok e áudio idêntico à gravação; sem escuta humana.
 - **Reel 02, aprovado em 27/12/2026:** 42,1 s, 1080×1920, 25 fps, 47 legendas, cerca de 188 palavras por minuto. Fotos Pexels 8101437, 8422729, 36122947, 4483561, 17671110, 12885859, 4480982, 4349746, 5792871; vídeo 7252825. A gravação trouxe mãos transparentes sobre a camiseta em dois trechos; o tronco foi coberto com um trecho limpo da mesma gravação (`canto.TRONCO`), sem mudar rosto, boca nem voz. Decodificação ok e áudio idêntico à gravação; sem escuta humana.
-- **Reel 03 (27/12/2026), em aprovação:** 39,1 s, 1080×1920, 25 fps, 44 legendas. Fotos Pexels 8475171, 29177654, 8475169, 5325006, 7857526, 6962993, 7289725, 7019314, 9885410; vídeos 4486705, 5173824, 7196309. Contas (exemplo ilustrativo): R$ 10.000 − R$ 8.000 = R$ 2.000; meta de R$ 3.000 em 90 dias, igual à descrição. Mãos transparentes da gravação cobertas com `canto.TRONCO` e `canto.MANCHA`. Decodificação ok e áudio idêntico à gravação; sem escuta humana.
+- **Reel 03, aprovado em 27/12/2026:** 39,1 s, 1080×1920, 25 fps, 44 legendas. Fotos Pexels 8475171, 29177654, 8475169, 5325006, 7857526, 6962993, 7289725, 7019314, 9885410; vídeos 4486705, 5173824, 7196309. Contas (exemplo ilustrativo): R$ 10.000 − R$ 8.000 = R$ 2.000; meta de R$ 3.000 em 90 dias, igual à descrição. Mãos transparentes da gravação cobertas com `canto.TRONCO` e `canto.MANCHA`. Decodificação ok e áudio idêntico à gravação; sem escuta humana.
