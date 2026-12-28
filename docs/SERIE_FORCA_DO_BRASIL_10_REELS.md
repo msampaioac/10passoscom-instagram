@@ -6,7 +6,7 @@ Roteiros aprovados pelo Marcelo em 27/12/2026, condicionados à conferência dos
 
 | Reel | Situação | Data | Fila |
 |---|---|---|---|
-| 1 | Em gravação | | |
+| 1 | Gravado, em aprovação | | |
 | 2 a 10 | Roteiro pronto, falta gravar | | |
 
 ## Conferência dos dados (27/12/2026)
@@ -353,3 +353,14 @@ Fontes: Ministério da Agricultura (ago e dez/2026), com dados do USDA.
 - **Agricultura familiar:** Os números são do Censo Agropecuário de 2017.
 
 - **Antes de gravar:** Conferir se saiu dado mais novo de empregos e exportações.
+
+## Como montar
+
+1. Gravar no HeyGen em webm transparente, com a mesma voz e os mesmos gestos da série Dores do MEI (formato 2, avatar no canto).
+2. Copiar o último `tools/reels_forca/reel_NN.py`; `base.py` reúne `canto.py`, `recorte(n, j)` e `conta(...)`. Rodar `fundo`, `folha` e `video`, como nos outros Reels.
+3. O recorte entra junto com o número falado e fica até o fim da frase. Cartões não cobrem rostos.
+4. Depois da aprovação: vídeo em `posts/08_reels_forca/for_NN.mp4` e `python tools/reels_forca/agendar.py NN AAAA-MM-DD descricao.txt`.
+
+## Registro
+
+- **Reel 01 (27/12/2026):** 47,4 s, 1080×1920, 25 fps, 44 legendas. Fotos Pexels 37358114, 1518419, 6996355, 4353574, 4484047, 8296969, 5668885, 3983712; vídeos 5990511, 5183601, 8298286, 7026689. Conta: R$ 12.000 ÷ R$ 8.000 = 1,5 mês (exemplo ilustrativo). Decodificação ok e áudio idêntico à gravação; sem escuta humana.

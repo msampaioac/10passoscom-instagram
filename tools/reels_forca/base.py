@@ -20,3 +20,6 @@ def conta(y, linhas, resultado, exemplo=True):
     z = y + 36 + 84 * len(linhas); cartao(d, (106, z, 974, z + 96), fill=AMB, r=22); texto(d, 540, z + 48, resultado, 58, NAVY)
     if exemplo: texto(d, 540, z + 132, "Exemplo ilustrativo", 40, NAVY, b=False)
     return im
+def desce(camada_, dy):
+    """A mesma camada, dy pixels mais abaixo (para não cobrir rostos)."""
+    im, _ = camada(); im.paste(camada_, (0, dy)); return im
