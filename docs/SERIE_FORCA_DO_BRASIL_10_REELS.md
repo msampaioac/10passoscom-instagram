@@ -1,6 +1,19 @@
 # Série de Reels: a força de quem empreende e produz
 
-Situação em 27/12/2026: roteiros em revisão pelo Marcelo. Nada gravado, nada na agenda.
+Roteiros aprovados pelo Marcelo em 27/12/2026, condicionados à conferência dos dados, feita no mesmo dia nas fontes originais. Horário definido por ele: **12h do Acre** (14h de Brasília, 17h UTC). Cada vídeo só entra na agenda depois da aprovação dele.
+
+## Situação
+
+| Reel | Situação | Data | Fila |
+|---|---|---|---|
+| 1 | Em gravação | | |
+| 2 a 10 | Roteiro pronto, falta gravar | | |
+
+## Conferência dos dados (27/12/2026)
+
+- Lidos na publicação do próprio órgão: Sebrae (Atlas, empregos, PIB, Cadastro Único, consultoria, GEM), IBGE (Censo Agropecuário), CNA/Cepea, Ministério da Agricultura e USDA.
+- Lidos em mais de um veículo, porque o original não abriu: ABIEC (Canal Rural e Compre Rural), IBGE Demografia das Empresas, total de 37,9% (Agência Brasil e Exame; o livro do IBGE confirma 37,3% nas empregadoras) e Embrapa (texto dos autores no Notícias Agrícolas e na Agroanalysis, da FGV).
+- Corrigido: carne bovina de 2025 passou de 12,35 para 12,6 milhões de toneladas, na edição do USDA de outubro de 2026.
 
 São 10 roteiros de até 1 minuto, 5 sobre empreendedorismo e 5 sobre o agro, com 20 recortes no estilo de jornal. A fala é direta com o empresário, seja MEI, Ltda ou outro tipo de empresa. Cada roteiro traz dois dados com fonte, uma lição prática e a descrição completa com 5 hashtags.
 
@@ -75,7 +88,7 @@ Fontes: Sebrae/Caged (ago/2026) e Sebrae (jun/2026).
 
 **Roteiro:** De cada dez empresas abertas no Brasil, seis fecham antes de completar cinco anos. O dado é do IBGE. Abrir é coragem. Ficar aberto é gestão. E os números mostram isso: em um estudo do Sebrae, quem recebeu consultoria teve risco de fechar 68% menor. O que você pode fazer agora? Primeiro: reserve uma hora por semana, sempre no mesmo dia, só para olhar os números. Quanto entrou, quanto saiu, quanto sobrou. Segundo: escolha uma única meta para os próximos 90 dias. Com valor, prazo e responsável. Quem olha a empresa toda semana corrige o erro enquanto ele é pequeno. Se esse conteúdo é útil pra vc, compartilha e me segue.
 
-**Fontes:** [IBGE, Demografia das Empresas 2022, na Agência Brasil](https://agenciabrasil.ebc.com.br/economia/noticia/2024-12/brasil-tinha-79-milhoes-de-empresas-ativas-em-2022-diz-ibge/); [Estudo do Sebrae, no TrendsCE, set/2026](https://www.trendsce.com.br/2026/09/29/consultoria-do-sebrae-reduz-em-quase-70-o-risco-de-fechamento-de-pequenos-negocios-aponta-estudo/)
+**Fontes:** [IBGE, Demografia das Empresas 2022](https://agenciabrasil.ebc.com.br/economia/noticia/2024-12/brasil-tinha-79-milhoes-de-empresas-ativas-em-2022-diz-ibge/); [Estudo do Sebrae, DataSebrae, set/2026](https://datasebrae.com.br/wp-content/uploads/2026/09/Avaliacao-de-impacto-da-Consultoria-Sebrae-na-Sobrevivencia-dos-PN-no-Brasil_v3.pdf)
 
 **Descrição:**
 
@@ -135,7 +148,7 @@ Fonte: Sebrae e MDS (mai/2026).
 
 **Roteiro:** Empresário, 42 milhões de brasileiros querem abrir um negócio nos próximos três anos. No mundo, só a Índia tem mais gente com esse plano. Ter a própria empresa já é o segundo maior sonho do brasileiro, atrás apenas da casa própria. Muita gente quer estar onde você já está. Isso é orgulho, mas também é aviso: vem mais concorrência. E quem compete só por preço sofre primeiro. Então, saia na frente. Pergunte a cinco clientes por que eles compram de você. A resposta que mais se repetir é a sua diferença. Coloque essa diferença no atendimento, na vitrine e nas redes. Preço qualquer um copia. Confiança leva tempo. Se esse conteúdo é útil pra vc, compartilha e me segue.
 
-**Fontes:** [Pesquisa GEM 2025, Sebrae, jul/2026](https://go.agenciasebrae.com.br/economia-e-politica/empreender-vira-o-2o-maior-sonho-do-brasileiro-e-mobiliza-425-milhoes-de-pessoas/)
+**Fontes:** [Pesquisa GEM 2025, Sebrae](https://sebraepr.com.br/wp-content/uploads/2026/04/GEM-Apresentacao-Global-Entrepreneurship-Monitor-2025.pdf)
 
 **Descrição:**
 
@@ -158,7 +171,7 @@ E a segunda pergunta? Ela mostra o que melhorar antes que o concorrente melhore.
 
 Se um cliente respondesse agora, o que ele diria do seu negócio? 👇
 
-Fonte: GEM 2025/Sebrae (jul/2026).
+Fonte: GEM 2025/Sebrae.
 
 #empreendedorismo #diferencialcompetitivo #atendimentoaocliente #vendas #empresario
 ```
@@ -169,7 +182,7 @@ Fonte: GEM 2025/Sebrae (jul/2026).
 
 **Roteiro:** De cada quatro reais que o Brasil produz, um vem do agro. Foram 3 trilhões e 200 bilhões de reais em 2025. E de cada quatro trabalhadores do país, um está nele: 28 milhões de pessoas. Agora, preste atenção, empresário: isso não é só fazenda. É transporte, oficina, embalagem, uniforme, marmita, tecnologia, loja e restaurante. Você também pode vender para essa cadeia. Liste dez empresas da sua região que atendem o produtor. Cooperativa, revenda, transportadora, frigorífico. Descubra o que elas compram todo mês e quem decide a compra. Depois, ofereça uma solução pronta, com prazo e preço claros. O dinheiro do agro também passa pela sua rua. Se esse conteúdo é útil pra vc, compartilha e me segue.
 
-**Fontes:** [CNA e Cepea, mai/2026](https://cnabrasil.org.br/noticias/cna-e-cepea-apontam-crescimento-de-12-2-do-pib-do-agronegocio-em-2025); [CNA e Cepea, out/2026](https://cnabrasil.org.br/noticias/agro-bate-recorde-historico-de-empregos-no-2o-trimestre-de-2026)
+**Fontes:** [CNA e Cepea, mai/2026](https://cnabrasil.org.br/noticias/cna-e-cepea-apontam-crescimento-de-12-2-do-pib-do-agronegocio-em-2025); [CNA e Cepea, out/2026](https://cnabrasil.org.br/storage/arquivos/dagro.mt_agronegocio_sumario_2tri2026.14out2026_expediente.pdf)
 
 **Descrição:**
 
@@ -231,12 +244,12 @@ Fonte: Embrapa (mar/2021).
 
 **Roteiro:** Em 2025, o Brasil foi o maior produtor de carne bovina do mundo. Foram mais de 12 milhões de toneladas, vendidas também para 177 países. Mas o número que mais interessa a você, empresário, é outro. Desde 1990, a produtividade da pecuária quase triplicou. E a área de pasto diminuiu 18%. Mais resultado, com menos espaço. Isso se chama produtividade. E na sua empresa? Antes de buscar mais espaço, mais estoque ou mais gente, olhe o desperdício. Primeiro: anote por uma semana tudo o que foi refeito, perdido ou ficou parado. Segundo: escolha a maior perda e corrija só ela neste mês. Crescer não é só fazer mais. É perder menos. Se esse conteúdo é útil pra vc, compartilha e me segue.
 
-**Fontes:** [USDA, no Canal Rural, dez/2025](https://www.canalrural.com.br/pecuaria/brasil-supera-eua-como-maior-produtor-de-carne-bovina-do-mundo-aponta-usda/); [ABIEC, Beef Report 2026, no Canal Rural](https://www.canalrural.com.br/pecuaria/beef-report-2026-aponta-producao-recorde-e-r-115-trilhao-na-pecuaria-de-corte/)
+**Fontes:** [USDA, out/2026](https://apps.fas.usda.gov/psdonline/circulars/livestock_poultry.pdf); [ABIEC, Beef Report 2026, no Canal Rural](https://www.canalrural.com.br/pecuaria/beef-report-2026-aponta-producao-recorde-e-r-115-trilhao-na-pecuaria-de-corte/)
 
 **Descrição:**
 
 ```text
-Em 2025, o Brasil produziu 12,35 milhões de toneladas de carne bovina e ficou à frente dos Estados Unidos, segundo o USDA. A carne chegou a 177 países, e a maior parte, 63,3%, ficou no mercado interno.
+Em 2025, o Brasil produziu 12,6 milhões de toneladas de carne bovina e ficou à frente dos Estados Unidos, segundo o USDA. A carne chegou a 177 países, e a maior parte, 63,3%, ficou no mercado interno, segundo a ABIEC.
 
 A grande lição está em outro número. Entre 1990 e 2025, a produtividade subiu 183%, enquanto a área de pastagem caiu 18%, segundo a ABIEC.
 
@@ -254,7 +267,7 @@ Vale para salão, oficina, loja, clínica ou escritório. Retrabalho e espera ta
 
 Onde a sua empresa mais perde hoje: material, tempo ou retrabalho? 👇
 
-Fontes: USDA (dez/2025) e ABIEC, Beef Report 2026.
+Fontes: USDA (out/2026) e ABIEC, Beef Report 2026.
 Obs.: a Conab estimou uma produção menor para 2025, de 11,38 milhões de toneladas.
 
 #agronegocio #produtividade #gestaoempresarial #empreendedorismo #pecuaria
@@ -264,7 +277,7 @@ Obs.: a Conab estimou uma produção menor para 2025, de 11,38 milhões de tonel
 
 **Roteiro:** Agro é só fazenda gigante? O Censo do IBGE mostra outra coisa. De cada quatro propriedades rurais do país, três são da agricultura familiar. E elas ocupam mais de 10 milhões de pessoas, duas de cada três que trabalham no campo. É empresa de família. Talvez como a sua. E empresa de família tem um risco: misturar tudo. A conta da casa com a do negócio. A conversa de sócio com a do jantar. Resolva com dois acordos. Primeiro: escreva quem decide o quê. Compra, venda, dinheiro e equipe. Segundo: marque uma reunião por semana, com hora para começar e terminar. Família unida ajuda. Com papel definido, ajuda muito mais. Se esse conteúdo é útil pra vc, compartilha e me segue.
 
-**Fontes:** [Censo Agropecuário 2017, IBGE, na Cultivar](https://revistacultivar.com.br/noticias/agricultura-familiar-emprega-mais-de-10-milhoes-de-pessoas-mostra-censo-agropecuario)
+**Fontes:** [IBGE, Censo Agropecuário 2017](https://biblioteca.ibge.gov.br/visualizacao/periodicos/3096/agro_2017_agricultura_familiar.pdf)
 
 **Descrição:**
 
@@ -331,7 +344,7 @@ Fontes: Ministério da Agricultura (ago e dez/2026), com dados do USDA.
 
 - **Os recortes são artes nossas:** As manchetes foram escritas por nós a partir do dado, e a fonte aparece em cada recorte. Não usamos nome, logotipo nem página de nenhum jornal.
 
-- **Carne bovina:** A liderança vale para 2025, segundo o USDA. A Conab estimou 11,38 milhões de toneladas, abaixo dos Estados Unidos. Por isso, o texto sempre diz “em 2025”.
+- **Carne bovina:** A liderança vale para 2025, segundo o relatório do USDA de outubro de 2026 (12,6 milhões de toneladas). A ABIEC calculou 12,35 milhões, também em 1º lugar. A Conab estimou 11,38 milhões de toneladas, abaixo dos Estados Unidos. Por isso, o texto sempre diz “em 2025”.
 
 - **800 milhões de pessoas:** É uma estimativa da Embrapa, com dados de 2019 e 2020, e inclui os brasileiros.
 

@@ -3,16 +3,16 @@ U=dict(
 atlas=("Sebrae, Atlas dos Pequenos Negócios, set/2025","https://agenciasebrae.com.br/dados/quase-metade-da-populacao-brasileira-depende-direta-ou-indiretamente-dos-pequenos-negocios-para-ter-uma-fonte-de-renda/"),
 emp=("Sebrae, com dados do Caged, ago/2026","https://ce.agenciasebrae.com.br/economia-e-politica/micro-e-pequenas-empresas-lideram-a-criacao-de-empregos-no-primeiro-semestre-de-2026/"),
 pib=("Sebrae, jun/2026","https://agenciasebrae.com.br/cultura-empreendedora/o-brasil-que-empreende-gera-inclusao-e-sustenta-o-futuro-da-nossa-economia/"),
-ibge=("IBGE, Demografia das Empresas 2022, na Agência Brasil","https://agenciabrasil.ebc.com.br/economia/noticia/2024-12/brasil-tinha-79-milhoes-de-empresas-ativas-em-2022-diz-ibge/"),
-cons=("Estudo do Sebrae, no TrendsCE, set/2026","https://www.trendsce.com.br/2026/09/29/consultoria-do-sebrae-reduz-em-quase-70-o-risco-de-fechamento-de-pequenos-negocios-aponta-estudo/"),
+ibge=("IBGE, Demografia das Empresas 2022","https://agenciabrasil.ebc.com.br/economia/noticia/2024-12/brasil-tinha-79-milhoes-de-empresas-ativas-em-2022-diz-ibge/"),
+cons=("Estudo do Sebrae, DataSebrae, set/2026","https://datasebrae.com.br/wp-content/uploads/2026/09/Avaliacao-de-impacto-da-Consultoria-Sebrae-na-Sobrevivencia-dos-PN-no-Brasil_v3.pdf"),
 cad=("Sebrae e Ministério do Desenvolvimento Social, mai/2026","https://agenciasebrae.com.br/dados/do-cadunico-ao-mei-como-politicas-publicas-impulsionam-o-empreendedorismo-formal/"),
-gem=("Pesquisa GEM 2025, Sebrae, jul/2026","https://go.agenciasebrae.com.br/economia-e-politica/empreender-vira-o-2o-maior-sonho-do-brasileiro-e-mobiliza-425-milhoes-de-pessoas/"),
+gem=("Pesquisa GEM 2025, Sebrae","https://sebraepr.com.br/wp-content/uploads/2026/04/GEM-Apresentacao-Global-Entrepreneurship-Monitor-2025.pdf"),
 pagro=("CNA e Cepea, mai/2026","https://cnabrasil.org.br/noticias/cna-e-cepea-apontam-crescimento-de-12-2-do-pib-do-agronegocio-em-2025"),
-eagro=("CNA e Cepea, out/2026","https://cnabrasil.org.br/noticias/agro-bate-recorde-historico-de-empregos-no-2o-trimestre-de-2026"),
+eagro=("CNA e Cepea, out/2026","https://cnabrasil.org.br/storage/arquivos/dagro.mt_agronegocio_sumario_2tri2026.14out2026_expediente.pdf"),
 emb=("Estudo da Embrapa, mar/2021","https://www.noticiasagricolas.com.br/noticia/281828"),
 boi=("ABIEC, Beef Report 2026, no Canal Rural","https://www.canalrural.com.br/pecuaria/beef-report-2026-aponta-producao-recorde-e-r-115-trilhao-na-pecuaria-de-corte/"),
-usda=("USDA, no Canal Rural, dez/2025","https://www.canalrural.com.br/pecuaria/brasil-supera-eua-como-maior-produtor-de-carne-bovina-do-mundo-aponta-usda/"),
-censo=("Censo Agropecuário 2017, IBGE, na Cultivar","https://revistacultivar.com.br/noticias/agricultura-familiar-emprega-mais-de-10-milhoes-de-pessoas-mostra-censo-agropecuario"),
+usda=("USDA, out/2026","https://apps.fas.usda.gov/psdonline/circulars/livestock_poultry.pdf"),
+censo=("IBGE, Censo Agropecuário 2017","https://biblioteca.ibge.gov.br/visualizacao/periodicos/3096/agro_2017_agricultura_familiar.pdf"),
 exp=("Ministério da Agricultura, dez/2026","https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/exportacoes-do-agronegocio-brasileiro-batem-recorde-em-novembro-e-somam-us-164-6-bilhoes-no-ano"),
 rank=("Ministério da Agricultura, com dados do USDA, ago/2026","https://www.gov.br/agricultura/pt-br/assuntos/politica-agricola/todas-publicacoes-de-politica-agricola/agropecuaria-brasileira-em-numeros/abn-2026-08.pdf"),
 )
@@ -136,7 +136,7 @@ E a segunda pergunta? Ela mostra o que melhorar antes que o concorrente melhore.
 
 Se um cliente respondesse agora, o que ele diria do seu negócio? 👇
 
-Fonte: GEM 2025/Sebrae (jul/2026).""",
+Fonte: GEM 2025/Sebrae.""",
 h="#empreendedorismo #diferencialcompetitivo #atendimentoaocliente #vendas #empresario"),
 
 dict(t="De cada quatro reais do Brasil, um vem do agro",
@@ -189,9 +189,9 @@ h="#agronegocio #planejamento #gestaoempresarial #empreendedorismo #empresario")
 
 dict(t="Mais carne em menos pasto: a lição do agro",
 f="Em 2025, o Brasil foi o maior produtor de carne bovina do mundo. Foram mais de 12 milhões de toneladas, vendidas também para 177 países. Mas o número que mais interessa a você, empresário, é outro. Desde 1990, a produtividade da pecuária quase triplicou. E a área de pasto diminuiu 18%. Mais resultado, com menos espaço. Isso se chama produtividade. E na sua empresa? Antes de buscar mais espaço, mais estoque ou mais gente, olhe o desperdício. Primeiro: anote por uma semana tudo o que foi refeito, perdido ou ficou parado. Segundo: escolha a maior perda e corrija só ela neste mês. Crescer não é só fazer mais. É perder menos.",
-c=[("Pecuária","Brasil lidera a produção de carne bovina em 2025","12,35 milhões","de toneladas, à frente dos Estados Unidos",("barras",[("Brasil",12.35,"12,35"),("EUA",11.81,"11,81")]),"usda"),
+c=[("Pecuária","Brasil lidera a produção de carne bovina em 2025","12,6 milhões","de toneladas, à frente dos Estados Unidos",("barras",[("Brasil",12.605,"12,6"),("EUA",11.839,"11,8")]),"usda"),
    ("Produtividade","Pecuária produz mais em menos área","+183%","de produtividade entre 1990 e 2025, com 18% menos pasto",None,"boi")],
-d="""Em 2025, o Brasil produziu 12,35 milhões de toneladas de carne bovina e ficou à frente dos Estados Unidos, segundo o USDA. A carne chegou a 177 países, e a maior parte, 63,3%, ficou no mercado interno.
+d="""Em 2025, o Brasil produziu 12,6 milhões de toneladas de carne bovina e ficou à frente dos Estados Unidos, segundo o USDA. A carne chegou a 177 países, e a maior parte, 63,3%, ficou no mercado interno, segundo a ABIEC.
 
 A grande lição está em outro número. Entre 1990 e 2025, a produtividade subiu 183%, enquanto a área de pastagem caiu 18%, segundo a ABIEC.
 
@@ -209,7 +209,7 @@ Vale para salão, oficina, loja, clínica ou escritório. Retrabalho e espera ta
 
 Onde a sua empresa mais perde hoje: material, tempo ou retrabalho? 👇
 
-Fontes: USDA (dez/2025) e ABIEC, Beef Report 2026.
+Fontes: USDA (out/2026) e ABIEC, Beef Report 2026.
 Obs.: a Conab estimou uma produção menor para 2025, de 11,38 milhões de toneladas.""",
 h="#agronegocio #produtividade #gestaoempresarial #empreendedorismo #pecuaria"),
 

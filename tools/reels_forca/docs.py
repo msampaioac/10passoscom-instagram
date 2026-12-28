@@ -4,7 +4,7 @@ from docx.oxml.ns import qn
 from docx.oxml import OxmlElement
 from dados import R,U,CTA
 CU=[("Os recortes são artes nossas","As manchetes foram escritas por nós a partir do dado, e a fonte aparece em cada recorte. Não usamos nome, logotipo nem página de nenhum jornal."),
-("Carne bovina","A liderança vale para 2025, segundo o USDA. A Conab estimou 11,38 milhões de toneladas, abaixo dos Estados Unidos. Por isso, o texto sempre diz “em 2025”."),
+("Carne bovina","A liderança vale para 2025, segundo o relatório do USDA de outubro de 2026 (12,6 milhões de toneladas). A ABIEC calculou 12,35 milhões, também em 1º lugar. A Conab estimou 11,38 milhões de toneladas, abaixo dos Estados Unidos. Por isso, o texto sempre diz “em 2025”."),
 ("800 milhões de pessoas","É uma estimativa da Embrapa, com dados de 2019 e 2020, e inclui os brasileiros."),
 ("Seis em cada dez empresas","O IBGE acompanhou empresas abertas em 2017 até 2022 e não inclui MEI. O estudo de consultoria é do próprio Sebrae e usa outra base, então os dois percentuais não devem ser comparados."),
 ("Agricultura familiar","Os números são do Censo Agropecuário de 2017."),
