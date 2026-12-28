@@ -10,7 +10,7 @@ Roteiros aprovados pelo Marcelo em 27/12/2026, condicionados à conferência dos
 | 2 | Aprovado e agendado | 29/12/2026 | `for-02` |
 | 3 | Aprovado e agendado | 30/12/2026 | `for-03` |
 | 4 | Aprovado e agendado | 31/12/2026 | `for-04` |
-| 5 | Gravado, em aprovação | | |
+| 5 | Aprovado e agendado | 01/01/2027 | `for-05` |
 | 6 a 10 | Roteiro pronto, falta gravar | | |
 
 ## Conferência dos dados (27/12/2026)
@@ -380,4 +380,4 @@ Fontes: Ministério da Agricultura (ago e dez/2026), com dados do USDA.
 - **Reel 03, aprovado em 27/12/2026:** 39,1 s, 1080×1920, 25 fps, 44 legendas. Fotos Pexels 8475171, 29177654, 8475169, 5325006, 7857526, 6962993, 7289725, 7019314, 9885410; vídeos 4486705, 5173824, 7196309. Contas (exemplo ilustrativo): R$ 10.000 − R$ 8.000 = R$ 2.000; meta de R$ 3.000 em 90 dias, igual à descrição. Mãos transparentes da gravação cobertas com `canto.TRONCO` e `canto.MANCHA`. Decodificação ok e áudio idêntico à gravação; sem escuta humana.
 - **Reel 04, aprovado em 27/12/2026:** 38,0 s, 1080×1920, 25 fps, 48 legendas. Fotos Pexels 7358409, 29221025, 6461199, 6461157, 7256925, 33495913, 3811855, 4440852, 7542641, 4492076, 5727738, 18022030. Contas (exemplo ilustrativo): R$ 600 + R$ 600 + R$ 300 = R$ 1.500, igual à descrição; retirada fixa de R$ 2.500 todo dia 5. Instrução de gestos reescrita: a gravação veio sem mãos transparentes; um trecho de 2 s com as mãos paradas no ar foi coberto com `canto.TRONCO`. Decodificação ok e áudio idêntico à gravação; sem escuta humana.
 - **Conselhos repetidos, 27/12/2026:** a pedido do Marcelo, os 60 roteiros das duas séries foram comparados. Trocados os conselhos dos Reels 5, 7, 8, 9 e 10 desta série e dos Reels 23, 30, 32 e 39 das Dores do MEI (todos ainda não gravados). Ficam como estão, por já estarem na agenda: retirada fixa (Força 4 e Dores 1 e 9) e reserva (Força 1 e Dores 8). Antes de gravar, conferir se o conselho já saiu em outro Reel.
-- **Reel 05, em aprovação desde 27/12/2026:** 39,2 s, 1080×1920, 25 fps, 49 legendas. Conselho novo (teste do cliente). Fotos Pexels 11041517, 1778809, 40726672, 7579196, 38209393, 20792616, 36753978, 6545445, 36730431, 7971838, 8936887, 4442103. Exemplo ilustrativo: resposta em 3 horas contra 20 minutos, igual à descrição. Gestos naturais na gravação, sem correção. Decodificação ok e áudio idêntico à gravação; sem escuta humana.
+- **Reel 05, aprovado em 27/12/2026:** 39,2 s, 1080×1920, 25 fps, 49 legendas. Conselho novo (teste do cliente). Fotos Pexels 11041517, 1778809, 40726672, 7579196, 38209393, 20792616, 36753978, 6545445, 36730431, 7971838, 8936887, 4442103. Exemplo ilustrativo: resposta em 3 horas contra 20 minutos, igual à descrição. Gestos naturais na gravação, sem correção. Decodificação ok e áudio idêntico à gravação; sem escuta humana.
