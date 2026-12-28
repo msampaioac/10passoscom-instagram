@@ -75,7 +75,7 @@ class Tronco:
         self.np = np; a, b = TRONCO["limpo"]; self.n = int((b - a) * FPS); self.pasta = pasta
         r = self._ler(a, self.n); self.d = np.frombuffer(r, np.uint8).reshape(-1, AH, AW, 4); self.n = len(self.d)
         x = np.abs(np.arange(AW) / ESCALA - 540)[None]; y = (np.arange(AH) / ESCALA + TOPO)[:, None]
-        borda = 1245 + 55 * np.clip((230 - x) / 70, 0, 1)
+        borda = 1205 + 95 * np.clip((230 - x) / 70, 0, 1)
         self.m = np.clip((y - borda) / 30, 0, 1).astype(np.float32)
         f = lambda v: round((v - TOPO) * ESCALA)
         self.faixa = slice(f(1080), f(1270)); self.ref = [self._perfil(q) for q in self.d]
