@@ -23,7 +23,7 @@ Recortes em `tools/reels_forca/recortes/NN_1.webp` e `NN_2.webp`; gerador em `to
 
 ### 1. Quase metade do Brasil depende de um pequeno negócio
 
-**Roteiro:** Empresário, você sustenta mais gente do que imagina. Quase metade do Brasil depende de um pequeno negócio: são 97 milhões de pessoas, segundo o Sebrae. E mais de 43 milhões vivem direto da renda do dono. Quando a sua empresa vai bem, tem aluguel pago, mesa cheia e filho na escola. Na sua casa e na casa de quem trabalha com você. Quando vai mal, todos sentem. Por isso, gestão não é burocracia. É proteção. Faça a conta hoje: liste quem depende da sua empresa. Depois, calcule por quantos meses o caixa aguenta se as vendas caírem. Se a resposta assustar, comece a reserva neste mês. Se esse conteúdo é útil pra vc, compartilha e me segue.
+**Roteiro:** Empresário, você sustenta mais gente do que imagina. Quase metade do Brasil depende de um pequeno negócio: são 97 milhões de pessoas, segundo o Sebrae, e mais de 43 milhões vivem direto da renda do dono. Quando a sua empresa vai bem, tem aluguel pago, mesa cheia e filho na escola, na sua casa e na casa de quem trabalha com você. Mas quando vai mal, todo mundo sente. Por isso, gestão não é burocracia, é proteção. Então faz a conta hoje: lista quem depende da sua empresa e calcula por quantos meses o caixa aguenta se as vendas caírem. Se a resposta te assustar, começa a reserva ainda neste mês. Se esse conteúdo é útil pra vc, compartilha e me segue.
 
 **Fontes:** [Sebrae, Atlas dos Pequenos Negócios, set/2025](https://agenciasebrae.com.br/dados/quase-metade-da-populacao-brasileira-depende-direta-ou-indiretamente-dos-pequenos-negocios-para-ter-uma-fonte-de-renda/)
 
@@ -363,4 +363,4 @@ Fontes: Ministério da Agricultura (ago e dez/2026), com dados do USDA.
 
 ## Registro
 
-- **Reel 01 (27/12/2026):** 47,4 s, 1080×1920, 25 fps, 44 legendas. Fotos Pexels 37358114, 1518419, 6996355, 4353574, 4484047, 8296969, 5668885, 3983712; vídeos 5990511, 5183601, 8298286, 7026689. Conta: R$ 12.000 ÷ R$ 8.000 = 1,5 mês (exemplo ilustrativo). Decodificação ok e áudio idêntico à gravação; sem escuta humana.
+- **Reel 01, versão 2 (27/12/2026), em aprovação:** 40,2 s, 1080×1920, 25 fps, 45 legendas. O Marcelo achou a voz da versão 1 (47,4 s) muito lenta. Regravado com velocidade 1,15 (antes 0,95), expressividade 0,8 (antes 0,7) e frases emendadas, com menos pontos finais: de cerca de 155 para 188 palavras por minuto e de 9,9 s para 7,3 s de pausas. Só vira padrão se ele aprovar. Fotos Pexels 37358114, 1518419, 6996355, 4353574, 4484047, 8296969, 5668885, 3983712; vídeos 5990511, 5183601, 8298286, 7026689. Conta: R$ 12.000 ÷ R$ 8.000 = 1,5 mês (exemplo ilustrativo). Decodificação ok e áudio idêntico à gravação; sem escuta humana.

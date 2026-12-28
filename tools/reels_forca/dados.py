@@ -20,7 +20,7 @@ rank=("Ministério da Agricultura, com dados do USDA, ago/2026","https://www.gov
 # gráfico: ("dez", n) | ("barras", [(rótulo, valor, texto)...])
 R=[
 dict(t="Quase metade do Brasil depende de um pequeno negócio",
-f="Empresário, você sustenta mais gente do que imagina. Quase metade do Brasil depende de um pequeno negócio: são 97 milhões de pessoas, segundo o Sebrae. E mais de 43 milhões vivem direto da renda do dono. Quando a sua empresa vai bem, tem aluguel pago, mesa cheia e filho na escola. Na sua casa e na casa de quem trabalha com você. Quando vai mal, todos sentem. Por isso, gestão não é burocracia. É proteção. Faça a conta hoje: liste quem depende da sua empresa. Depois, calcule por quantos meses o caixa aguenta se as vendas caírem. Se a resposta assustar, comece a reserva neste mês.",
+f="Empresário, você sustenta mais gente do que imagina. Quase metade do Brasil depende de um pequeno negócio: são 97 milhões de pessoas, segundo o Sebrae, e mais de 43 milhões vivem direto da renda do dono. Quando a sua empresa vai bem, tem aluguel pago, mesa cheia e filho na escola, na sua casa e na casa de quem trabalha com você. Mas quando vai mal, todo mundo sente. Por isso, gestão não é burocracia, é proteção. Então faz a conta hoje: lista quem depende da sua empresa e calcula por quantos meses o caixa aguenta se as vendas caírem. Se a resposta te assustar, começa a reserva ainda neste mês.",
 c=[("Renda das famílias","Pequenos negócios sustentam quase metade do país","96,7 milhões","de pessoas dependem deles, direta ou indiretamente",("dez",4.5),"atlas"),
    ("Renda das famílias","Muita família vive só da empresa","43,7 milhões","de pessoas dependem diretamente da renda do dono do negócio",None,"atlas")],
 d="""Quantas pessoas dependem da sua empresa?
