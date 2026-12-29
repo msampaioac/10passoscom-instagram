@@ -13,7 +13,7 @@ Roteiros aprovados pelo Marcelo em 27/12/2026, condicionados à conferência dos
 | 5 | Aprovado e agendado | 01/01/2027 | `for-05` |
 | 6 | Aprovado e agendado | 02/01/2027 | `for-06` |
 | 7 | Aprovado e agendado | 03/01/2027 | `for-07` |
-| 8 | Gravado, em aprovação | | |
+| 8 | Aprovado e agendado | 04/01/2027 | `for-08` |
 | 9 a 10 | Roteiro pronto, falta gravar | | |
 
 ## Conferência dos dados (27/12/2026)
@@ -384,4 +384,4 @@ Fontes: Ministério da Agricultura (ago e dez/2026), com dados do USDA.
 - **Reel 05, aprovado em 27/12/2026:** 39,2 s, 1080×1920, 25 fps, 49 legendas. Conselho novo (teste do cliente). Fotos Pexels 11041517, 1778809, 40726672, 7579196, 38209393, 20792616, 36753978, 6545445, 36730431, 7971838, 8936887, 4442103. Exemplo ilustrativo: resposta em 3 horas contra 20 minutos, igual à descrição. Gestos naturais na gravação, sem correção. Decodificação ok e áudio idêntico à gravação; sem escuta humana.
 - **Reel 06, aprovado em 28/12/2026:** 46,4 s, 1080×1920, 25 fps, 52 legendas. Fotos Pexels 41001488, 31226915, 30717830, 4975405, 20862827, 6720551, 4481259, 30635719, 5313173, 33813082, 7541360, 6995300, 29812833, 7125559. Exemplo ilustrativo: 20 marmitas × R$ 20 = R$ 400 por dia; × 22 dias = R$ 8.800 por mês, igual à descrição. A gravação trouxe mãos transparentes até 25 s, cobertas com `canto.TRONCO`. Decodificação ok e áudio idêntico à gravação; sem escuta humana.
 - **Reel 07, aprovado em 28/12/2026:** 43,0 s, 1080×1920, 25 fps, 51 legendas. Fotos Pexels 37121072, 2252584, 2965707, 17437555, 21711160, 5410129, 8296978, 6969967, 6892909, 7778195, 974314, 265216. Exemplo ilustrativo: R$ 4.500 ÷ R$ 15 = 300 vendas por mês; ÷ 25 dias = 12 por dia, igual à descrição. Gestos sem mãos transparentes, sem correção. Decodificação ok e áudio idêntico à gravação; sem escuta humana.
-- **Reel 08, em aprovação desde 28/12/2026:** 45,8 s, 1080×1920, 25 fps, 56 legendas. Fotos Pexels 38908511, 28893428, 13559095, 35290685, 8460407, 40752458, 8327633, 3992875, 4677851, 6170652, 8470688, 34676155. Exemplo ilustrativo: R$ 90 ÷ 3 h = R$ 30 por hora; R$ 60 ÷ 1 h = R$ 60 por hora, igual à descrição. Gestos sem mãos transparentes, sem correção. Decodificação ok e áudio idêntico à gravação; sem escuta humana.
+- **Reel 08, aprovado em 29/12/2026:** 45,8 s, 1080×1920, 25 fps, 56 legendas. Fotos Pexels 38908511, 28893428, 13559095, 35290685, 8460407, 40752458, 8327633, 3992875, 4677851, 6170652, 8470688, 34676155. Exemplo ilustrativo: R$ 90 ÷ 3 h = R$ 30 por hora; R$ 60 ÷ 1 h = R$ 60 por hora, igual à descrição. Gestos sem mãos transparentes, sem correção. Decodificação ok e áudio idêntico à gravação; sem escuta humana.
