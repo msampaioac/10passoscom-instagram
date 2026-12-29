@@ -14,7 +14,8 @@ Roteiros aprovados pelo Marcelo em 27/12/2026, condicionados à conferência dos
 | 6 | Aprovado e agendado | 02/01/2027 | `for-06` |
 | 7 | Aprovado e agendado | 03/01/2027 | `for-07` |
 | 8 | Aprovado e agendado | 04/01/2027 | `for-08` |
-| 9 a 10 | Roteiro pronto, falta gravar | | |
+| 9 | Gravado, em aprovação | | |
+| 10 | Roteiro pronto, falta gravar | | |
 
 ## Conferência dos dados (27/12/2026)
 
@@ -385,3 +386,4 @@ Fontes: Ministério da Agricultura (ago e dez/2026), com dados do USDA.
 - **Reel 06, aprovado em 28/12/2026:** 46,4 s, 1080×1920, 25 fps, 52 legendas. Fotos Pexels 41001488, 31226915, 30717830, 4975405, 20862827, 6720551, 4481259, 30635719, 5313173, 33813082, 7541360, 6995300, 29812833, 7125559. Exemplo ilustrativo: 20 marmitas × R$ 20 = R$ 400 por dia; × 22 dias = R$ 8.800 por mês, igual à descrição. A gravação trouxe mãos transparentes até 25 s, cobertas com `canto.TRONCO`. Decodificação ok e áudio idêntico à gravação; sem escuta humana.
 - **Reel 07, aprovado em 28/12/2026:** 43,0 s, 1080×1920, 25 fps, 51 legendas. Fotos Pexels 37121072, 2252584, 2965707, 17437555, 21711160, 5410129, 8296978, 6969967, 6892909, 7778195, 974314, 265216. Exemplo ilustrativo: R$ 4.500 ÷ R$ 15 = 300 vendas por mês; ÷ 25 dias = 12 por dia, igual à descrição. Gestos sem mãos transparentes, sem correção. Decodificação ok e áudio idêntico à gravação; sem escuta humana.
 - **Reel 08, aprovado em 29/12/2026:** 45,8 s, 1080×1920, 25 fps, 56 legendas. Fotos Pexels 38908511, 28893428, 13559095, 35290685, 8460407, 40752458, 8327633, 3992875, 4677851, 6170652, 8470688, 34676155. Exemplo ilustrativo: R$ 90 ÷ 3 h = R$ 30 por hora; R$ 60 ÷ 1 h = R$ 60 por hora, igual à descrição. Gestos sem mãos transparentes, sem correção. Decodificação ok e áudio idêntico à gravação; sem escuta humana.
+- **Reel 09, em aprovação desde 29/12/2026:** 42,2 s, 1080×1920, 25 fps, 54 legendas. Fotos Pexels 1595104, 33747001, 7658789, 41329288, 36799061, 14299948, 6170644, 6964038, 7457020, 5425791. Exemplo ilustrativo: até R$ 500, 1 pessoa decide; acima, a família conversa, igual à descrição. Gestos sem mãos transparentes, sem correção. Decodificação ok e áudio idêntico à gravação; sem escuta humana.
