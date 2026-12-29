@@ -292,6 +292,8 @@ A importação, o agendamento e a publicação fazem parte de etapas distintas. 
 
 **Série “Dores do MEI”, Reel 12 — Como atrair mais clientes (27/12/2026):** gravado e montado; **aguarda aprovação do Marcelo, sem data na fila**. Formato avatar no canto. 49,08 s, 1227 quadros, 47 legendas, largura de tinta máxima 726 px. Pexels, vídeos: 7660187, 3796613, 8943403, 4625286, 14614813, 7976535, 5089224; fotos: 40012869, 5463583, 32588555, 8422724, 3856116. Revisão por folha de quadros a cada segundo, mãos, cortes e recortes ampliados; decodificação íntegra; áudio igual ao da gravação convertida; sem escuta. Montagem em `tools/reels_dores/reel_12.py`.
 
+**Reel 12, versão 2 (29/12/2026):** o Marcelo escolheu regravar com a voz e os gestos do padrão atual (velocidade 1,15, expressividade 0,8, frases emendadas, prompt de repouso); **aguarda aprovação, sem data na fila**. 39,64 s, 991 quadros, 51 legendas, largura máxima 718 px, mesmas imagens da versão 1. Cartões da segunda solução subiram para não encostar no rosto. Mãos conferidas a 4 quadros por segundo com brilho aumentado, sem sombra; cortes conferidos; decodificação íntegra; áudio igual ao da gravação convertida; sem escuta. A versão 1 (49,08 s) fica superada.
+
 **Regra do Marcelo (27/12/2026):** cada atualização ou aprovação é agendada, quando for o caso, e documentada no repositório na mesma hora, sem novo pedido. Roteiros, descrições, situação e passo a passo da série: [SERIE_DORES_DO_MEI_50_REELS.md](SERIE_DORES_DO_MEI_50_REELS.md).
 
 Este guia documenta o padrão editorial e a integração com a fila; não contém mídias, credenciais ou identificadores privados.
