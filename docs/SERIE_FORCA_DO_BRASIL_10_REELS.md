@@ -15,7 +15,7 @@ Roteiros aprovados pelo Marcelo em 27/12/2026, condicionados à conferência dos
 | 7 | Aprovado e agendado | 03/01/2027 | `for-07` |
 | 8 | Aprovado e agendado | 04/01/2027 | `for-08` |
 | 9 | Aprovado e agendado | 05/01/2027 | `for-09` |
-| 10 | Gravado, em aprovação | | |
+| 10 | Aprovado e agendado | 06/01/2027 | `for-10` |
 
 ## Conferência dos dados (27/12/2026)
 
@@ -387,4 +387,4 @@ Fontes: Ministério da Agricultura (ago e dez/2026), com dados do USDA.
 - **Reel 07, aprovado em 28/12/2026:** 43,0 s, 1080×1920, 25 fps, 51 legendas. Fotos Pexels 37121072, 2252584, 2965707, 17437555, 21711160, 5410129, 8296978, 6969967, 6892909, 7778195, 974314, 265216. Exemplo ilustrativo: R$ 4.500 ÷ R$ 15 = 300 vendas por mês; ÷ 25 dias = 12 por dia, igual à descrição. Gestos sem mãos transparentes, sem correção. Decodificação ok e áudio idêntico à gravação; sem escuta humana.
 - **Reel 08, aprovado em 29/12/2026:** 45,8 s, 1080×1920, 25 fps, 56 legendas. Fotos Pexels 38908511, 28893428, 13559095, 35290685, 8460407, 40752458, 8327633, 3992875, 4677851, 6170652, 8470688, 34676155. Exemplo ilustrativo: R$ 90 ÷ 3 h = R$ 30 por hora; R$ 60 ÷ 1 h = R$ 60 por hora, igual à descrição. Gestos sem mãos transparentes, sem correção. Decodificação ok e áudio idêntico à gravação; sem escuta humana.
 - **Reel 09, aprovado em 29/12/2026:** 42,2 s, 1080×1920, 25 fps, 54 legendas. Fotos Pexels 1595104, 33747001, 7658789, 41329288, 36799061, 14299948, 6170644, 6964038, 7457020, 5425791. Exemplo ilustrativo: até R$ 500, 1 pessoa decide; acima, a família conversa, igual à descrição. Gestos sem mãos transparentes, sem correção. Decodificação ok e áudio idêntico à gravação; sem escuta humana.
-- **Reel 10, em aprovação desde 29/12/2026:** 46,0 s, 1080×1920, 25 fps, 61 legendas. Fotos Pexels 39978004, 35421778, 37828492, 23017740, 9622885, 5668181, 31226914, 7018659, 10460961, 693267, 6580005, 5847172, 7125704. Fala ajustada para "maiores exportadores do mundo", que é o que a fonte diz. Conta conferida: US$ 164,6 bi ÷ 334 dias = US$ 0,49 bi por dia. Gestos sem mãos transparentes, sem correção. Decodificação ok e áudio idêntico à gravação; sem escuta humana.
+- **Reel 10, aprovado em 29/12/2026:** 46,0 s, 1080×1920, 25 fps, 61 legendas. Fotos Pexels 39978004, 35421778, 37828492, 23017740, 9622885, 5668181, 31226914, 7018659, 10460961, 693267, 6580005, 5847172, 7125704. Fala ajustada para "maiores exportadores do mundo", que é o que a fonte diz. Conta conferida: US$ 164,6 bi ÷ 334 dias = US$ 0,49 bi por dia. Gestos sem mãos transparentes, sem correção. Decodificação ok e áudio idêntico à gravação; sem escuta humana.
