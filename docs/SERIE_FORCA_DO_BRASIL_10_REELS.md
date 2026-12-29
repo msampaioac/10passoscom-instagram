@@ -16,6 +16,7 @@ Roteiros aprovados pelo Marcelo em 27/12/2026, condicionados à conferência dos
 | 8 | Aprovado e agendado | 04/01/2027 | `for-08` |
 | 9 | Aprovado e agendado | 05/01/2027 | `for-09` |
 | 10 | Aprovado e agendado | 06/01/2027 | `for-10` |
+| 11 | Gravado, em aprovação | | |
 
 ## Conferência dos dados (27/12/2026)
 
@@ -388,3 +389,39 @@ Fontes: Ministério da Agricultura (ago e dez/2026), com dados do USDA.
 - **Reel 08, aprovado em 29/12/2026:** 45,8 s, 1080×1920, 25 fps, 56 legendas. Fotos Pexels 38908511, 28893428, 13559095, 35290685, 8460407, 40752458, 8327633, 3992875, 4677851, 6170652, 8470688, 34676155. Exemplo ilustrativo: R$ 90 ÷ 3 h = R$ 30 por hora; R$ 60 ÷ 1 h = R$ 60 por hora, igual à descrição. Gestos sem mãos transparentes, sem correção. Decodificação ok e áudio idêntico à gravação; sem escuta humana.
 - **Reel 09, aprovado em 29/12/2026:** 42,2 s, 1080×1920, 25 fps, 54 legendas. Fotos Pexels 1595104, 33747001, 7658789, 41329288, 36799061, 14299948, 6170644, 6964038, 7457020, 5425791. Exemplo ilustrativo: até R$ 500, 1 pessoa decide; acima, a família conversa, igual à descrição. Gestos sem mãos transparentes, sem correção. Decodificação ok e áudio idêntico à gravação; sem escuta humana.
 - **Reel 10, aprovado em 29/12/2026:** 46,0 s, 1080×1920, 25 fps, 61 legendas. Fotos Pexels 39978004, 35421778, 37828492, 23017740, 9622885, 5668181, 31226914, 7018659, 10460961, 693267, 6580005, 5847172, 7125704. Fala ajustada para "maiores exportadores do mundo", que é o que a fonte diz. Conta conferida: US$ 164,6 bi ÷ 334 dias = US$ 0,49 bi por dia. Gestos sem mãos transparentes, sem correção. Decodificação ok e áudio idêntico à gravação; sem escuta humana.
+
+## Reel 11, teste: quem move o Brasil (29/12/2026)
+
+Pedido do Marcelo em 29/12/2026: exaltar quem empreende, mostrando que o setor privado move a economia. A ideia de que o setor público "não produz" ficou de fora, porque o próprio IBGE atribui a ele 16% do valor adicionado. O roteiro mostra o peso de quem produz com os dados oficiais.
+
+**Roteiro:** Quem move o Brasil acorda cedo e abre a porta do próprio negócio. De cada cem reais que o país produz, oitenta e quatro vêm de fora da administração pública, segundo o IBGE. E pra cada empregado do setor público, tem quatro trabalhando no setor privado. A escola, o hospital e a estrada são pagos com imposto, e esse dinheiro nasce do trabalho de quem produz, vende e compra. Então, empresário, nunca se ache pequeno: você gera renda, emprego e futuro. Quer fazer a economia girar ainda mais? Primeiro, troca uma compra de fora por uma empresa da sua cidade. Segundo, indica hoje um pequeno negócio nas suas redes e marca o dono. Quando quem empreende cresce, o Brasil cresce junto. Se esse conteúdo é útil pra você, compartilha e me segue.
+
+**Dados e contas:** administração, defesa, saúde e educação públicas e seguridade social = 16,0% do valor adicionado em 2025; 100 − 16 = 84 ([IBGE, Contas Nacionais Trimestrais, 3º tri/2026, tabela III.2](https://ftp.ibge.gov.br/Contas_Nacionais/Contas_Nacionais_Trimestrais/Fasciculo_Indicadores_IBGE/pib-vol-val_202603caderno.pdf)). Empregados no setor privado, sem domésticos: 39,4 + 13,7 = 53,1 milhões; setor público: 13,2 milhões; 53,1 ÷ 13,2 = 4,0 ([PNAD Contínua, ago a out/2026, Agência Gov](https://agenciagov.ebc.com.br/noticias/202611/desemprego-cai-no-pais-e-iguala-menor-patamar-da-serie)). Os 84% incluem estatais e atividades sem fins lucrativos, por isso a fala diz "de fora da administração pública", e não "do setor privado".
+
+**Produção:** 43,2 s, 1081 quadros, 56 legendas, largura máxima 720 px, formato avatar no canto. Fotos Pexels 5413720, 20799061, 37931328, 8423020, 31499386, 7443758, 13834327, 5424976, 4975402, 4315571, 7490852, 3760118, 15849438, 7697212. Recortes `11_1` e `11_2` (gerador `rec11.py`). Gestos conferidos a 4 quadros por segundo; cortes conferidos; decodificação íntegra; áudio igual ao da gravação convertida; sem escuta.
+
+**Descrição:**
+
+```text
+De cada R$ 100 que o Brasil produz, R$ 84 vêm de fora da administração pública, segundo o IBGE. E são 53,1 milhões de empregados no setor privado, contra 13,2 milhões no setor público: quatro para cada um.
+
+Atrás desses números tem o dono da oficina, do salão, da loja, da lavoura e da fábrica. Gente que assume risco, atende, produz e paga conta. É desse trabalho, e do que cada um compra e vende, que nasce o imposto que mantém escola, hospital e estrada.
+
+O dinheiro que fica na cidade passa por mais mãos. O salão compra do mercado, o mercado chama o eletricista e o eletricista corta o cabelo no salão. Quer fazer essa roda girar? Comece assim:
+
+1️⃣ Liste as 10 últimas compras da sua empresa e marque quais vieram de fora da cidade.
+2️⃣ Escolha uma que alguém daqui também venda. Embalagem, uniforme, gráfica, manutenção?
+3️⃣ Peça preço, prazo e uma amostra. Compre do local quando a conta fechar para você também.
+4️⃣ Indique um pequeno negócio por semana. Diga o que comprou, por que gostou e marque o dono.
+5️⃣ Conte que você também é daqui. Mostre no perfil a sua cidade e como comprar de você.
+
+Exemplo ilustrativo: uma empresa que gasta R$ 800 por mês com fornecedores de fora e passa R$ 300 para a cidade deixa R$ 3.600 por ano girando perto dela. Se 50 empresas fizerem o mesmo, são R$ 180 mil.
+
+Nunca diga "é só uma empresa pequena". Pequena é a estrutura. O que ela movimenta é grande.
+
+Marque aqui um empreendedor que faz a sua cidade crescer. 👇
+
+Fontes: IBGE, Contas Nacionais Trimestrais (participação no valor adicionado, 2025) e PNAD Contínua (agosto a outubro de 2026).
+
+#empreendedorismo #pequenosnegocios #empresario #compredopequeno #economiabrasileira
+```
