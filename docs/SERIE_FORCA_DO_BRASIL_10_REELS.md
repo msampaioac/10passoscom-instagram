@@ -17,7 +17,7 @@ Roteiros aprovados pelo Marcelo em 27/12/2026, condicionados à conferência dos
 | 9 | Aprovado e agendado | 25/01/2027 | `for-09` |
 | 10 | Aprovado e agendado | 30/01/2027 | `for-10` |
 | 11 | Aprovado e agendado | 05/02/2027 | `for-11` |
-| 12 | Gravado, em aprovação | | |
+| 12 | Aprovado e agendado | 04/01/2027 | `for-12` |
 
 ## Conferência dos dados (27/12/2026)
 
@@ -429,7 +429,7 @@ Fontes: IBGE, Contas Nacionais Trimestrais (participação no valor adicionado, 
 
 ## Reel 12: pandemia ou hoje (30/12/2026, 2 minutos)
 
-Pedido do Marcelo: comparar os totais da pandemia (2020 a 2022, governo Bolsonaro) com os do governo Lula (2023 a 2026): empresas fechadas, recuperação judicial, falências, impostos e confiança. Duração de 2 minutos, a pedido dele, exceção ao limite de 1 minuto. Sem data na fila até a aprovação.
+Pedido do Marcelo: comparar os totais da pandemia (2020 a 2022, governo Bolsonaro) com os do governo Lula (2023 a 2026): empresas fechadas, recuperação judicial, falências, impostos e confiança. Duração de 2 minutos, a pedido dele, exceção ao limite de 1 minuto. Aprovado pelo Marcelo em 30/12/2026, às 12h56, e agendado para 04/01/2027, às 12h do Acre (`for-12`).
 
 **Fala:** Pandemia ou hoje: quando foi pior pra quem empreende? Fica até o fim, que os números assustam. Na pandemia, de 2020 a 2022, no governo Bolsonaro, mais de quatro milhões e cem mil empresas fecharam. No governo Lula, de 2023 até outubro de 2026, já foram mais de nove milhões e oitocentas mil. A conta inclui MEI. E olha ano a ano: em 2022, foi mais de um milhão e seiscentas mil. Em 2025, quase dois milhões e oitocentas mil. Também abriu muita empresa nesse tempo. Agora, quem pediu socorro na Justiça. Recuperação judicial é quando a empresa não consegue pagar o que deve e pede prazo pra não quebrar. Na pandemia, foram dois mil e novecentos pedidos. De 2023 até julho de 2026, mais de sete mil e quinhentos. E as que quebraram de vez? Falências decretadas: menos de duas mil na pandemia, mais de duas mil e oitocentas agora. E isso sem lockdown. Aí vem o imposto. Em 2022, a carga tributária era de trinta e um vírgula dois por cento de tudo o que o país produz. Em 2025, chegou a trinta e dois vírgula quatro, a maior desde 2010. E um terço das indústrias aponta o imposto entre os maiores problemas. Tem empresa procurando outro país. Em 2025, a Lupo abriu uma fábrica no Paraguai, e a presidente citou os impostos daqui como motivo. Na pandemia, a Ford também fechou as fábricas no Brasil, mas por prejuízo. E a confiança? Na pandemia, a indústria perdeu a confiança e recuperou em poucos meses. Agora, já são dois anos seguidos sem confiança. Por que ficou assim? Na pandemia, teve crédito de emergência e juro de dois por cento. Muita empresa empurrou a dívida pra frente. O juro começou a subir em 2021, chegou a quinze por cento em 2025, e a conta venceu. Juro e imposto você não controla, mas a sua conta, sim. Pega tudo o que você vendeu no mês e separa quanto foi pra juros e quanto foi pra imposto. Anota e compara todo mês. Se esse número sobe, segura parcela nova e conversa com o credor antes de atrasar. E na sua empresa, qual época foi mais difícil: a pandemia ou agora? Comenta aqui. Se esse conteúdo é útil pra você, compartilha e me segue.
 
