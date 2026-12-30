@@ -429,7 +429,7 @@ Fontes: IBGE, Contas Nacionais Trimestrais (participação no valor adicionado, 
 
 ## Reel 12: pandemia ou hoje (30/12/2026, 2 minutos)
 
-Pedido do Marcelo: comparar os totais da pandemia (2020 a 2022, governo Bolsonaro) com os do governo Lula (2023 a 2026): empresas fechadas, recuperação judicial, falências, impostos e confiança. Duração de 2 minutos, a pedido dele, exceção ao limite de 1 minuto. Aprovado pelo Marcelo em 30/12/2026, às 12h56, e agendado para 04/01/2027, às 12h do Acre (`for-12`).
+Pedido do Marcelo: comparar os totais da pandemia (2020 a 2022, governo Bolsonaro) com os do governo Lula (2023 a 2026): empresas fechadas, recuperação judicial, falências, impostos e confiança. Duração de 2 minutos, a pedido dele, exceção ao limite de 1 minuto. Aprovado pelo Marcelo em 30/12/2026, às 12h56, e agendado para 04/01/2027, às 12h do Acre (`for-12`). A v2, com recortes de notícias, troca o arquivo só depois da aprovação dele.
 
 **Fala:** Pandemia ou hoje: quando foi pior pra quem empreende? Fica até o fim, que os números assustam. Na pandemia, de 2020 a 2022, no governo Bolsonaro, mais de quatro milhões e cem mil empresas fecharam. No governo Lula, de 2023 até outubro de 2026, já foram mais de nove milhões e oitocentas mil. A conta inclui MEI. E olha ano a ano: em 2022, foi mais de um milhão e seiscentas mil. Em 2025, quase dois milhões e oitocentas mil. Também abriu muita empresa nesse tempo. Agora, quem pediu socorro na Justiça. Recuperação judicial é quando a empresa não consegue pagar o que deve e pede prazo pra não quebrar. Na pandemia, foram dois mil e novecentos pedidos. De 2023 até julho de 2026, mais de sete mil e quinhentos. E as que quebraram de vez? Falências decretadas: menos de duas mil na pandemia, mais de duas mil e oitocentas agora. E isso sem lockdown. Aí vem o imposto. Em 2022, a carga tributária era de trinta e um vírgula dois por cento de tudo o que o país produz. Em 2025, chegou a trinta e dois vírgula quatro, a maior desde 2010. E um terço das indústrias aponta o imposto entre os maiores problemas. Tem empresa procurando outro país. Em 2025, a Lupo abriu uma fábrica no Paraguai, e a presidente citou os impostos daqui como motivo. Na pandemia, a Ford também fechou as fábricas no Brasil, mas por prejuízo. E a confiança? Na pandemia, a indústria perdeu a confiança e recuperou em poucos meses. Agora, já são dois anos seguidos sem confiança. Por que ficou assim? Na pandemia, teve crédito de emergência e juro de dois por cento. Muita empresa empurrou a dívida pra frente. O juro começou a subir em 2021, chegou a quinze por cento em 2025, e a conta venceu. Juro e imposto você não controla, mas a sua conta, sim. Pega tudo o que você vendeu no mês e separa quanto foi pra juros e quanto foi pra imposto. Anota e compara todo mês. Se esse número sobe, segura parcela nova e conversa com o credor antes de atrasar. E na sua empresa, qual época foi mais difícil: a pandemia ou agora? Comenta aqui. Se esse conteúdo é útil pra você, compartilha e me segue.
 
@@ -443,9 +443,22 @@ Pedido do Marcelo: comparar os totais da pandemia (2020 a 2022, governo Bolsonar
 - Selic: 2% (2020), 13,75% (2022), 15% (2025), 13,75% (2026).
 - Exemplo ilustrativo: 600 + 500 = 1.100; 1.100 ÷ 10.000 = 11%.
 
+**Recortes de notícias (v2, pedido do Marcelo em 30/12, 13h05):** arte e resumo nossos, com veículo e data reais, gerados por `rec12.py` e `rec.js` (`recortes/12_1` a `12_8`):
+
+1. [Folha de Pernambuco, 16/07/2020](https://www.folhape.com.br/economia/522-mil-empresas-fecharam-as-portas-por-pandemia-diz-ibge/147402/): 522 mil empresas paradas pela pandemia, de vez ou por um tempo.
+2. [Do Plenário, 26/11/2026](https://doplenario.com.br/quase-25-milhoes-de-empresas-fecharam-as-portas-em-2026/): 2,43 milhões de janeiro a setembro.
+3. [Contábeis, 11/11/2026](https://www.contabeis.com.br/noticias/80789/recuperacoes-judiciais-batem-recorde-e-chegam-a-8-4-mil-empresas/): 8.478 empresas em recuperação.
+4. [CNN Brasil, 08/08/2026](https://www.cnnbrasil.com.br/economia/money/macroeconomia/com-ir-e-iof-carga-tributaria-bate-recorde-e-chega-a-324-do-pib/): 32,4% do PIB.
+5. [CNI, 2º trimestre de 2026](https://www.portalin.com.br/negocios/industria-melhora-percepcao-financeira-mas-carga-tributaria-e-juros-sao-entraves/): 33,3% das indústrias.
+6. [Agência GBC, 07/01/2026](https://agenciagbc.com/2026/01/07/brasil-empurrou-a-gente-para-fora-diz-ceo-de-tradicional-gigante-de-roupas-apos-empresa-deixar-o-pais/): Lupo no Paraguai.
+7. [Agência Brasil, 11/01/2021](https://agenciabrasil.ebc.com.br/economia/noticia/2021-01/ford-encerra-sua-producao-no-brasil): Ford.
+8. [Agência Brasil, 11/12/2026](https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cni-industria-completa-dois-anos-de-pessimismo): confiança em 42,2.
+
+Outra contagem de empresas fechadas de janeiro a setembro de 2026, da Data Stone, dá cerca de 2,05 milhões ([Agência GBC](https://agenciagbc.com/2026/10/19/foi-mesmo-o-recorde-saiba-quantas-empresas-fecharam-em-2026-e-quantas-abriram-neste-mesmo-ano-ate-agora/)). O vídeo usa a dos dados abertos do CNPJ em todos os anos.
+
 **Cuidados:** 2022 é do governo Bolsonaro. Não existe número oficial de empresas fechadas por causa de imposto. Não é recorde de falências. Os números não provam causa.
 
-**Produção:** 120,1 s, 3003 quadros, 168 legendas, largura máxima 697 px. A gravação saiu com 133 s e foi acelerada em 1,108 (imagem, voz e SRT) para caber em 2 minutos, perto do ritmo aprovado. Mãos, cortes, decodificação e áudio conferidos; sem escuta. Formato avatar no canto, fotos Pexels 19536195, 7793186, 38150409, 34331633, 8551121, 4473356, 6077447, 5900137, 5668484, 4846415, 30876482, 7821716, 9434443, 27102106, 17761703, 32048352, 15595843, 31326403, 8428065, 4492087, 11667731, 24350605, 5934222, 8069139, 32068929, 8297227, 13977914, 5410118, 8640107, 8085267, 2422280, 35704478, 12935085.
+**Produção:** 120,1 s, 3003 quadros, 168 legendas, largura máxima 697 px. A gravação saiu com 133 s e foi acelerada em 1,108 (imagem, voz e SRT) para caber em 2 minutos, perto do ritmo aprovado. Mãos, cortes, decodificação e áudio conferidos; sem escuta. Formato avatar no canto, fotos Pexels 19536195, 7793186, 2512258, 38150409, 1047306, 34331633, 8551121, 4473356, 6077447, 5900137, 5668484, 4846415, 30876482, 7821716, 9434443, 8424473, 35858472, 17761703, 32048352, 15595843, 31326403, 8428065, 4492087, 11667731, 24350605, 5934222, 8069139, 32068929, 8297227, 13977914, 5410118, 8640107, 8085267, 2422280, 35704478, 12935085.
 
 **Descrição:**
 
