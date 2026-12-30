@@ -296,6 +296,8 @@ A importação, o agendamento e a publicação fazem parte de etapas distintas. 
 
 **Série “Dores do MEI”, Reel 13 — Quem é o seu cliente ideal? (29/12/2026):** aprovado pelo Marcelo. Fila `dor-13`, 08/01/2027 às 18h Acre (20h Brasília, 23h UTC), arquivo `posts/07_reels_dores/dor_13.mp4`; demais posts preservados. Formato avatar no canto, voz e gestos do padrão atual. 39,68 s, 992 quadros, 52 legendas, largura máxima 750 px. Fotos Pexels: 30848031, 7678605, 833487, 8475146, 6612710, 28725281, 6765523, 7699433, 4692171, 6779331, 8475204. As mãos ficaram erguidas e paradas por 1,6 s perto dos 12 s; o trecho foi coberto com `canto.TRONCO`. Mãos e cortes conferidos; decodificação íntegra; áudio igual ao da gravação convertida; sem escuta. Montagem em `tools/reels_dores/reel_13.py`.
 
+**Série “Dores do MEI”, Reel 14 — Posta todo dia e não vende (30/12/2026):** gravado e montado; **aguarda aprovação do Marcelo, sem data na fila**. Formato avatar no canto, voz e gestos do padrão atual. 37,88 s, 947 quadros, 49 legendas, largura máxima 680 px. Fotos Pexels: 33736848, 14899692, 5699851, 6172482, 17094499, 8478133, 12898964, 6929190, 4238524, 5047098, 5196810, 7966072. Mãos e cortes conferidos; decodificação íntegra; áudio igual ao da gravação convertida; sem escuta. Montagem em `tools/reels_dores/reel_14.py`.
+
 **Regra do Marcelo (27/12/2026):** cada atualização ou aprovação é agendada, quando for o caso, e documentada no repositório na mesma hora, sem novo pedido. Roteiros, descrições, situação e passo a passo da série: [SERIE_DORES_DO_MEI_50_REELS.md](SERIE_DORES_DO_MEI_50_REELS.md).
 
 Este guia documenta o padrão editorial e a integração com a fila; não contém mídias, credenciais ou identificadores privados.
