@@ -330,6 +330,8 @@ Escolher pelo tema e variar na série. Se o Marcelo pedir um formato, vale o ped
 
 O Marcelo aprovou a versão 3 do Reel 01 da série "A força do Brasil", depois de achar a voz lenta (versão 1) e as mãos robóticas (versão 2). **Vale para todos os Reels gravados a partir de agora, nas duas séries.** Os já agendados não mudam.
 
+> **Voz atualizada em 30/12/2026:** para gravações novas, vale a seção "Voz ElevenLabs acelerada", no fim deste guia. Os gestos abaixo não mudam.
+
 - **Voz:** velocidade 1,15 e expressividade 0,8 (antes 0,95 e 0,7), similaridade máxima. Resultado: cerca de 188 palavras por minuto.
 - **Texto para gravar:** emendar frases curtas com vírgula ou "e", em vez de ponto final, e usar o jeito falado ("faz a conta", "começa hoje").
 - **Gestos:** movimento "less" com instrução de repouso: braços baixos, mãos fora do quadro quase o tempo todo, fala com o rosto e a cabeça, e só de vez em quando uma mão sobe em gesto curto e volta. Nunca as duas mãos erguidas na frente do peito.
@@ -339,3 +341,21 @@ O Marcelo aprovou a versão 3 do Reel 01 da série "A força do Brasil", depois 
 - **Mãos transparentes (visto no Reel 02 da série A força do Brasil):** se a gravação trouxer mãos translúcidas sobre a camiseta, usar `canto.TRONCO` na montagem: cobre o tronco, nos trechos com defeito, com um trecho sem mãos da mesma gravação. Não precisa regravar.
 
 **Série “Dores do MEI”, Reel 16 — Demorou a responder, perdeu a venda (30/12/2026):** aprovado pelo Marcelo. Fila `dor-16`, 27/01/2027 às 18h Acre (20h Brasília, 23h UTC), arquivo `posts/07_reels_dores/dor_16.mp4`; demais posts preservados. Formato 2, 13 fotos do Pexels, voz e gestos do padrão; mãos transparentes cobertas com `canto.TRONCO`. 40,86 s, 1021 quadros, 51 legendas, largura máxima 790 px. Horários da fala (10h, 13h e 17h) são exemplo. Recursos conferidos na página do WhatsApp Business: respostas rápidas, mensagem de ausência e etiquetas.
+
+## Voz ElevenLabs acelerada: padrão a partir de 30/12/2026
+
+O Marcelo comparou três versões dos 10 segundos iniciais do Reel 15 (A: voz anterior do HeyGen; B: ElevenLabs; C: ElevenLabs acelerada) e **escolheu a C**. Vale para os Reels gravados a partir de agora. Os que já estão aprovados e agendados não mudam, e a gravação segue pausada até ele pedir.
+
+1. Gravar no HeyGen com a mesma voz clonada e o mesmo avatar, motor `elevenlabs`, modelo `eleven_v4`, estabilidade 0,5, velocidade 1,15. Gestos iguais aos do padrão.
+2. Antes de montar, acelerar imagem, voz e SRT em **1,25**, juntos (no teste, 12,2 s viraram 9,8 s; a voz anterior levava 9,6 s). O `eleven_v4` saiu lento mesmo com a velocidade 1,15.
+3. Normalizar o volume para -16 LUFS: a voz saiu cerca de 9 LUFS mais baixa que a anterior.
+4. Conferir a sincronia da boca e das legendas depois de acelerar. O vídeo de até 1 minuto é medido já acelerado.
+5. Custo do teste: 4 créditos por 12 segundos. O Reel é cobrado pela duração gravada, antes de acelerar (estimativa: cerca de 25% a mais que antes).
+
+Para acelerar, mantendo o fundo transparente (formato 2):
+
+```
+ffmpeg -c:v libvpx-vp9 -i a.webm -filter_complex "[0:v]setpts=PTS/1.25,fps=25[v];[0:a]atempo=1.25,loudnorm=I=-16:TP=-1.5,aresample=48000[a]" -map "[v]" -map "[a]" -c:v libvpx-vp9 -pix_fmt yuva420p -crf 18 -b:v 0 -c:a libopus -b:a 192k a_rapido.webm
+```
+
+No SRT, dividir todos os tempos por 1,25.
