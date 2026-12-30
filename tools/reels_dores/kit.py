@@ -91,7 +91,7 @@ class Tempos:
               "silencedetect=-38dB:0.18", "-f", "null", "-"], capture_output=True, text=True).stderr
         self.pausas = list(zip([float(x) for x in re.findall(r"silence_start: ([\d.]+)", log)],
                                [float(x) for x in re.findall(r"silence_end: ([\d.]+)", log)]))
-        self.dur = float(re.search(r"Duration: 00:00:([\d.]+)", log)[1])
+        self.dur = seg(re.search(r"Duration: ([\d:.]+)", log)[1])
         blocos = [b.split("\n") for b in open(f"{pasta}/a.srt", encoding="utf-8").read()
                   .replace("\r", "").strip().split("\n\n")]
         A = {}; fim = {}; k = 0
@@ -148,7 +148,7 @@ class Reel:
     """cenas: dicts com ini, els=[(tempo, camada)], e av=1, foto=Foto ou fixo=camada."""
     def __init__(self, pasta, cenas, caps, dur, troca=None):
         self.p, self.S, self.caps, self.troca = pasta, cenas, caps, troca
-        for a, b in zip(cenas, cenas[1:] + [dict(ini=99)]): a["fim"] = b["ini"]
+        for a, b in zip(cenas, cenas[1:] + [dict(ini=9999)]): a["fim"] = b["ini"]
         self.n = int(subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v", "-show_entries",
                  "stream=nb_frames", "-of", "csv=p=0", f"{pasta}/a.mp4"], capture_output=True, text=True).stdout.strip(", \n"))
         self.cache = {}; self.passagem = True

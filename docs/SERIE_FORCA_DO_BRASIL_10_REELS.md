@@ -17,6 +17,7 @@ Roteiros aprovados pelo Marcelo em 27/12/2026, condicionados à conferência dos
 | 9 | Aprovado e agendado | 25/01/2027 | `for-09` |
 | 10 | Aprovado e agendado | 30/01/2027 | `for-10` |
 | 11 | Aprovado e agendado | 05/02/2027 | `for-11` |
+| 12 | Gravado, em aprovação | | |
 
 ## Conferência dos dados (27/12/2026)
 
@@ -424,4 +425,65 @@ Marque aqui um empreendedor que faz a sua cidade crescer. 👇
 Fontes: IBGE, Contas Nacionais Trimestrais (participação no valor adicionado, 2025) e PNAD Contínua (agosto a outubro de 2026).
 
 #empreendedorismo #pequenosnegocios #empresario #compredopequeno #economiabrasileira
+```
+
+## Reel 12: pandemia ou hoje (30/12/2026, 2 minutos)
+
+Pedido do Marcelo: comparar os totais da pandemia (2020 a 2022, governo Bolsonaro) com os do governo Lula (2023 a 2026): empresas fechadas, recuperação judicial, falências, impostos e confiança. Duração de 2 minutos, a pedido dele, exceção ao limite de 1 minuto. Sem data na fila até a aprovação.
+
+**Fala:** Pandemia ou hoje: quando foi pior pra quem empreende? Fica até o fim, que os números assustam. Na pandemia, de 2020 a 2022, no governo Bolsonaro, mais de quatro milhões e cem mil empresas fecharam. No governo Lula, de 2023 até outubro de 2026, já foram mais de nove milhões e oitocentas mil. A conta inclui MEI. E olha ano a ano: em 2022, foi mais de um milhão e seiscentas mil. Em 2025, quase dois milhões e oitocentas mil. Também abriu muita empresa nesse tempo. Agora, quem pediu socorro na Justiça. Recuperação judicial é quando a empresa não consegue pagar o que deve e pede prazo pra não quebrar. Na pandemia, foram dois mil e novecentos pedidos. De 2023 até julho de 2026, mais de sete mil e quinhentos. E as que quebraram de vez? Falências decretadas: menos de duas mil na pandemia, mais de duas mil e oitocentas agora. E isso sem lockdown. Aí vem o imposto. Em 2022, a carga tributária era de trinta e um vírgula dois por cento de tudo o que o país produz. Em 2025, chegou a trinta e dois vírgula quatro, a maior desde 2010. E um terço das indústrias aponta o imposto entre os maiores problemas. Tem empresa procurando outro país. Em 2025, a Lupo abriu uma fábrica no Paraguai, e a presidente citou os impostos daqui como motivo. Na pandemia, a Ford também fechou as fábricas no Brasil, mas por prejuízo. E a confiança? Na pandemia, a indústria perdeu a confiança e recuperou em poucos meses. Agora, já são dois anos seguidos sem confiança. Por que ficou assim? Na pandemia, teve crédito de emergência e juro de dois por cento. Muita empresa empurrou a dívida pra frente. O juro começou a subir em 2021, chegou a quinze por cento em 2025, e a conta venceu. Juro e imposto você não controla, mas a sua conta, sim. Pega tudo o que você vendeu no mês e separa quanto foi pra juros e quanto foi pra imposto. Anota e compara todo mês. Se esse número sobe, segura parcela nova e conversa com o credor antes de atrasar. E na sua empresa, qual época foi mais difícil: a pandemia ou agora? Comenta aqui. Se esse conteúdo é útil pra você, compartilha e me segue.
+
+**Dados e contas:**
+
+- Empresas fechadas, com MEI: 1.035.280 + 1.414.863 + 1.669.459 = 4.119.602 (2020 a 2022); 2.125.265 + 2.393.379 + 2.789.083 + 2.498.350 = 9.806.077 (2023 a outubro de 2026). Abertas: 11.038.573 e 17.505.306, até setembro de 2026. Dados abertos do CNPJ, reunidos por [Marktech](https://www.marktech.tech/franquias/mercados/empresas-que-fecham/) e [Dabra](https://dabradata.com/blog/empresas-abertas-e-fechadas-2026).
+- Recuperação judicial (Serasa): 1.179 + 891 + 833 = 2.903; 1.405 + 2.273 + 2.466 + 1.366 = 7.510. Até 2024, pedidos; desde 2025, empresas. Por isso a fala diz "mais de sete mil e quinhentos" e a tela avisa a mudança.
+- Falências decretadas: 690 + 622 + 2022 (abaixo de 622) = menos de 1.934; 727 + 780 + 736 + 595 = 2.838, até outubro de 2026 (Serasa; 2025 e 2026, Agrolink).
+- Carga tributária (Tesouro): 31,2% do PIB em 2022 e 32,4% em 2025. Imposto como problema: 33,3% das indústrias (CNI, 2º trimestre de 2026).
+- Confiança da indústria (CNI): mínima de 34,5 e 57 em agosto de 2020; 42,2 em dezembro de 2026, 24º mês abaixo de 50.
+- Selic: 2% (2020), 13,75% (2022), 15% (2025), 13,75% (2026).
+- Exemplo ilustrativo: 600 + 500 = 1.100; 1.100 ÷ 10.000 = 11%.
+
+**Cuidados:** 2022 é do governo Bolsonaro. Não existe número oficial de empresas fechadas por causa de imposto. Não é recorde de falências. Os números não provam causa.
+
+**Produção:** 120,1 s, 3003 quadros, 168 legendas, largura máxima 697 px. A gravação saiu com 133 s e foi acelerada em 1,108 (imagem, voz e SRT) para caber em 2 minutos, perto do ritmo aprovado. Mãos, cortes, decodificação e áudio conferidos; sem escuta. Formato avatar no canto, fotos Pexels 19536195, 7793186, 38150409, 34331633, 8551121, 4473356, 6077447, 5900137, 5668484, 4846415, 30876482, 7821716, 9434443, 27102106, 17761703, 32048352, 15595843, 31326403, 8428065, 4492087, 11667731, 24350605, 5934222, 8069139, 32068929, 8297227, 13977914, 5410118, 8640107, 8085267, 2422280, 35704478, 12935085.
+
+**Descrição:**
+
+```text
+A pressão sobre as empresas não acabou com a pandemia.
+
+Na pandemia, de 2020 a 2022 (governo Bolsonaro):
+▪️ 4,1 milhões de empresas fechadas, com MEI
+▪️ 2.903 pedidos de recuperação judicial
+▪️ menos de 2 mil falências decretadas
+
+De 2023 a 2026 (governo Lula):
+▪️ 9,8 milhões de empresas fechadas até outubro de 2026, com MEI
+▪️ cerca de 7.510 pedidos de recuperação judicial, até julho de 2026
+▪️ 2.838 falências decretadas, até outubro de 2026
+
+No mesmo tempo, também abriram empresas: 11 milhões de 2020 a 2022 e 17,5 milhões de 2023 a setembro de 2026.
+
+Impostos: a carga tributária foi de 29,2% do PIB em 2020, 31,2% em 2022 e 32,4% em 2025, a maior desde 2010. Para 33,3% das indústrias, o imposto está entre os maiores problemas.
+
+Confiança: na escala da CNI, abaixo de 50 pontos falta confiança. O índice caiu a 34,5 em 2020 e voltou a 57 em agosto do mesmo ano. Em dezembro de 2026, ficou em 42,2, no 24º mês seguido abaixo de 50.
+
+Pedir recuperação não é falir. A empresa pede prazo para continuar aberta. Na falência, a Justiça encerra o negócio para pagar os credores.
+
+Os números não provam que um governo causou o resultado. Pandemia, juros, crédito e crise em alguns setores pesam juntos. A Selic foi de 2% em 2020 para 13,75% em 2022 e 15% em 2025.
+
+O que você pode fazer na sua empresa:
+1️⃣ Some o que pagou de juros no mês: empréstimo, cartão, cheque especial e antecipação.
+2️⃣ Some, em separado, o que pagou de impostos.
+3️⃣ Divida cada total pelo que vendeu e multiplique por 100.
+4️⃣ Anote e repita todo mês.
+5️⃣ Se os juros sobem, segure novas parcelas e converse com o credor antes de atrasar.
+
+Exemplo ilustrativo: vendeu R$ 10.000, pagou R$ 600 de juros e R$ 500 de impostos. São 6% e 5% da venda. Juntos, 11%.
+
+E na sua empresa, qual época foi mais difícil: a pandemia ou agora? Conte nos comentários.
+
+Fontes: Receita Federal (CNPJ), Serasa Experian, Anuário da Justiça, Agrolink, Tesouro Nacional, CNI e Banco Central. A Serasa mudou a contagem em 2025; o total é aproximado.
+
+#Empreendedorismo #RecuperacaoJudicial #Juros #GestaoFinanceira #Empresas
 ```
