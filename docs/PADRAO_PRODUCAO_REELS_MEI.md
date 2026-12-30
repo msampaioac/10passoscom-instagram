@@ -359,3 +359,13 @@ ffmpeg -c:v libvpx-vp9 -i a.webm -filter_complex "[0:v]setpts=PTS/1.25,fps=25[v]
 ```
 
 No SRT, dividir todos os tempos por 1,25.
+
+## Teste de vídeo com o conector do ElevenLabs (30/12/2026)
+
+**Situação:** em avaliação pelo Marcelo. Não substitui o Reel 12 da série A força do Brasil (`for-12`), que segue agendado sem mudança.
+
+- **Conta:** plano gratuito, 10.000 créditos por mês. Gera voz, música e efeitos sonoros; não gera vídeo. A voz clonada do Marcelo não está nessa conta (fica no HeyGen). Material do plano gratuito serve só para avaliação, não para publicar.
+- **Versão com locutor:** narração de voz de biblioteca (Wagner Drumond, modelo eleven_v4), acelerada em 1,18 (150 s para 127 s), sem avatar, com fotos e vídeos em tela cheia, cor mais sóbria, passagem suave entre cenas e recortes animados.
+- **Versão com a voz do Marcelo:** imagem idêntica à v3 aprovada, com trilha e efeitos do ElevenLabs por baixo da voz.
+- **Som:** voz em primeiro plano, trilha cerca de 14 dB abaixo e reduzida durante a fala, volume final em -16 LUFS.
+- **Montagem:** `tools/reels_forca/teste_elevenlabs/` (srt.py = tempos das palavras; pro.py = imagem; mix.py = som). Os caminhos são os da pasta de trabalho do teste.
