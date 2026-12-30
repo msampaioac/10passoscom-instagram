@@ -464,7 +464,7 @@ De 2023 a 2026 (governo Lula):
 
 No mesmo tempo, também abriram empresas: 11 milhões de 2020 a 2022 e 17,5 milhões de 2023 a setembro de 2026.
 
-Impostos: a carga tributária foi de 29,2% do PIB em 2020, 31,2% em 2022 e 32,4% em 2025, a maior desde 2010. Para 33,3% das indústrias, o imposto está entre os maiores problemas.
+Impostos: a carga tributária compara tudo o que se paga de imposto com o que o país produz. Ela foi de 29,2% do PIB em 2020, 31,2% em 2022 e 32,4% em 2025, a maior desde 2010. Para 33,3% das indústrias, o imposto está entre os maiores problemas.
 
 Confiança: na escala da CNI, abaixo de 50 pontos falta confiança. O índice caiu a 34,5 em 2020 e voltou a 57 em agosto do mesmo ano. Em dezembro de 2026, ficou em 42,2, no 24º mês seguido abaixo de 50.
 
