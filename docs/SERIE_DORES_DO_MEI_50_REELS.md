@@ -7,7 +7,7 @@ Roteiros e descrições da série de 50 Reels, criados em 27/12/2026. Cada Reel 
 - Nada que dependa de consulta a contador ou advogado: sem imposto, declaração, INSS, contrato ou contratação.
 - Todo roteiro termina com "Se esse conteúdo é útil pra vc, compartilha e me segue" (falado "você", escrito "vc").
 - Cada Reel tem descrição completa, instrutiva e educativa, que complementa o vídeo, com exatamente 5 hashtags.
-- Publicação às 18h do Acre (20h de Brasília, 23h UTC), um por dia a partir de 27/12/2026, somente depois da aprovação do vídeo.
+- Publicação às 18h do Acre (20h de Brasília, 23h UTC), a partir de 27/12/2026 (desde 01/01/2027, nos dias livres até 05/02/2027), somente depois da aprovação do vídeo.
 - O que já está na agenda não muda.
 - Cada aprovação ou mudança é agendada, quando for o caso, e documentada aqui na mesma hora.
 
@@ -21,15 +21,16 @@ Roteiros e descrições da série de 50 Reels, criados em 27/12/2026. Cada Reel 
 | 4 | Aprovado e agendado | 30/12/2026 | `dor-04` |
 | 5 | Aprovado e agendado | 31/12/2026 | `dor-05` |
 | 6 | Aprovado e agendado | 01/01/2027 | `dor-06` |
-| 7 | Aprovado e agendado | 02/01/2027 | `dor-07` |
-| 8 | Aprovado e agendado | 03/01/2027 | `dor-08` |
-| 9 | Aprovado e agendado | 04/01/2027 | `dor-09` |
-| 10 | Aprovado e agendado | 05/01/2027 | `dor-10` |
-| 11 | Aprovado e agendado | 06/01/2027 | `dor-11` |
-| 12 | Aprovado e agendado | 07/01/2027 | `dor-12` |
-| 13 | Aprovado e agendado | 08/01/2027 | `dor-13` |
-| 14 | Aprovado e agendado | 09/01/2027 | `dor-14` |
-| 15 a 50 | Roteiro pronto, falta gravar | | |
+| 7 | Aprovado e agendado | 05/01/2027 | `dor-07` |
+| 8 | Aprovado e agendado | 10/01/2027 | `dor-08` |
+| 9 | Aprovado e agendado | 15/01/2027 | `dor-09` |
+| 10 | Aprovado e agendado | 18/01/2027 | `dor-10` |
+| 11 | Aprovado e agendado | 23/01/2027 | `dor-11` |
+| 12 | Aprovado e agendado | 27/01/2027 | `dor-12` |
+| 13 | Aprovado e agendado | 01/02/2027 | `dor-13` |
+| 14 | Aprovado e agendado | 05/02/2027 | `dor-14` |
+| 15 | Gravado, em aprovação | | |
+| 16 a 50 | Roteiro pronto, falta gravar | | |
 
 ## Passo a passo de cada Reel
 
