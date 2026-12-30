@@ -718,7 +718,7 @@ Registre sua prioridade no plano. Na próxima aula, ela se transformará em obje
 
 **Entrega para o planejamento de 90 dias:** Estabelecer um objetivo e uma meta mensurável de 90 dias, com valor atual, valor desejado e prazo.
 
-**Produção e agendamento (21/12/2026):** master final editado, 52,60 s, 1080 × 1920, H.264/AAC, 25 fps, look e voz da aula 13 preservados. Retomada da prioridade da confeitaria fictícia; distinção visual entre objetivo e meta; gráfico proporcional com eixo comum a partir de zero, 50 para 60 bolos vendidos/mês (+20%), prazo 90 dias, exemplo hipotético; verificações de demanda, capacidade, recursos e qualidade, preenchimento progressivo de objetivo, resultado atual, desejado e prazo, com orientação de ajuste da meta se inviável. Legendas em linha única conforme parâmetros oficiais. Master pronto no HeyGen e salvo na biblioteca, conferido tecnicamente e por amostragem visual. Versão de publicação: [minicurso_mei_14.mp4](../posts/05_reels/minicurso_mei_14.mp4). ID de fila `mini-mei-14`, 07/01/2027 às 06h Acre (08h Brasília, 11h UTC); publicação depende da execução do agendador. Roteiro e descrição aprovados preservados.
+**Produção e agendamento (21/12/2026):** master final editado, 52,60 s, 1080 × 1920, H.264/AAC, 25 fps, look e voz da aula 13 preservados. Retomada da prioridade da confeitaria fictícia; distinção visual entre objetivo e meta; gráfico proporcional com eixo comum a partir de zero, 50 para 60 bolos vendidos/mês (+20%), prazo 90 dias, exemplo hipotético; verificações de demanda, capacidade, recursos e qualidade, preenchimento progressivo de objetivo, resultado atual, desejado e prazo, com orientação de ajuste da meta se inviável. Legendas em linha única conforme parâmetros oficiais. Master pronto no HeyGen e salvo na biblioteca, conferido tecnicamente e por amostragem visual. Versão de publicação: [minicurso_mei_14.mp4](../posts/05_reels/minicurso_mei_14.mp4). ID de fila `mini-mei-14`, 06/01/2027 às 06h Acre (08h Brasília, 11h UTC); publicação depende da execução do agendador. Roteiro e descrição aprovados preservados.
 
 **Roteiro narrado**
 
@@ -769,7 +769,7 @@ Registre a meta no plano. Ela orientará as ações e os indicadores das próxim
 
 **Entrega para o planejamento de 90 dias:** Registrar três ações 5W2H ligadas à meta.
 
-**Produção e agendamento (21/12/2026):** roteiro e descrição aprovados por Marcelo; [master final](../posts/05_reels/minicurso_mei_15.mp4) produzido, editado e salvo no HeyGen, validado com 52,64 s, 1080 × 1920, H.264/AAC, 25 fps. Fila `mini-mei-15`, 12/01/2027 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador.
+**Produção e agendamento (21/12/2026):** roteiro e descrição aprovados por Marcelo; [master final](../posts/05_reels/minicurso_mei_15.mp4) produzido, editado e salvo no HeyGen, validado com 52,64 s, 1080 × 1920, H.264/AAC, 25 fps. Fila `mini-mei-15`, 09/01/2027 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador.
 
 **Roteiro narrado**
 
@@ -820,7 +820,7 @@ Registre as ações no plano. A próxima aula ensinará como avaliar se estão f
 
 **Entrega para o planejamento de 90 dias:** Escolher três indicadores, registrar metas e resultados e estabelecer revisão semanal.
 
-**Produção e agendamento (21/12/2026):** roteiro e descrição aprovados por Marcelo; [master final](../posts/05_reels/minicurso_mei_16.mp4) produzido, editado e salvo no HeyGen, validado com 50,06 s, 1080 × 1920, H.264/AAC, 25 fps. Fila `mini-mei-16`, 17/01/2027 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador.
+**Produção e agendamento (21/12/2026):** roteiro e descrição aprovados por Marcelo; [master final](../posts/05_reels/minicurso_mei_16.mp4) produzido, editado e salvo no HeyGen, validado com 50,06 s, 1080 × 1920, H.264/AAC, 25 fps. Fila `mini-mei-16`, 12/01/2027 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador.
 
 **Roteiro narrado**
 
@@ -871,7 +871,7 @@ Registre os indicadores e a revisão semanal no plano. A próxima aula aprofunda
 
 **Entrega para o planejamento de 90 dias:** Identificar e melhorar um gargalo operacional.
 
-**Produção e agendamento (21/12/2026):** roteiro e descrição aprovados por Marcelo; [master final](../posts/05_reels/minicurso_mei_17.mp4) produzido, editado e salvo no HeyGen, validado com 52,80 s, 1080 × 1920, H.264/AAC, 25 fps. Fila `mini-mei-17`, 21/01/2027 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador.
+**Produção e agendamento (21/12/2026):** roteiro e descrição aprovados por Marcelo; [master final](../posts/05_reels/minicurso_mei_17.mp4) produzido, editado e salvo no HeyGen, validado com 52,80 s, 1080 × 1920, H.264/AAC, 25 fps. Fila `mini-mei-17`, 15/01/2027 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador.
 
 **Roteiro narrado**
 
@@ -920,7 +920,7 @@ Escalar não é simplesmente vender mais: é ampliar resultados sem elevar recur
 
 **Entrega para o planejamento de 90 dias:** Identificar a principal vulnerabilidade do negócio e a medida preventiva.
 
-**Produção e agendamento (21/12/2026):** roteiro e descrição aprovados por Marcelo; [master final](../posts/05_reels/minicurso_mei_18.mp4) produzido, editado e salvo no HeyGen, validado com 52,536 s, 1080 × 1920, H.264/AAC, 25 fps. Fila `mini-mei-18`, 26/01/2027 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador.
+**Produção e agendamento (21/12/2026):** roteiro e descrição aprovados por Marcelo; [master final](../posts/05_reels/minicurso_mei_18.mp4) produzido, editado e salvo no HeyGen, validado com 52,536 s, 1080 × 1920, H.264/AAC, 25 fps. Fila `mini-mei-18`, 18/01/2027 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador.
 
 **Roteiro narrado**
 
@@ -978,7 +978,7 @@ Fonte: Sebrae — Sobrevivência de Empresas 2020 (divulgada em 16/06/2021): htt
 
 **Entrega para o planejamento de 90 dias:** Identificar três riscos, respectivas medidas preventivas e alternativas de continuidade.
 
-**Produção e agendamento (21/12/2026):** roteiro e descrição aprovados por Marcelo; [master final](../posts/05_reels/minicurso_mei_19.mp4) produzido, editado e salvo no HeyGen, validado com 53,12 s, 1080 × 1920, H.264/AAC, 25 fps. Fila `mini-mei-19`, 31/01/2027 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador.
+**Produção e agendamento (21/12/2026):** roteiro e descrição aprovados por Marcelo; [master final](../posts/05_reels/minicurso_mei_19.mp4) produzido, editado e salvo no HeyGen, validado com 53,12 s, 1080 × 1920, H.264/AAC, 25 fps. Fila `mini-mei-19`, 21/01/2027 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador.
 
 **Roteiro narrado**
 
@@ -1035,7 +1035,7 @@ Fontes: IBGE — Pesquisa Pulso Empresa, divulgação de 16/07/2020: https://age
 
 **Entrega para o planejamento de 90 dias:** Consolidar o planejamento estratégico de uma página para os próximos 90 dias e definir uma rotina semanal de revisão.
 
-**Produção e agendamento (21/12/2026):** roteiro e descrição aprovados por Marcelo; master final produzido, editado, salvo no HeyGen e validado com 60,216 s, 1080 × 1920, H.264/AAC, 25 fps. [Cópia final de publicação](../posts/05_reels/minicurso_mei_20.mp4) com bitrate otimizado para upload, preservando resolução, áudio, duração, legendas e quadros; master original preservado. Fila `mini-mei-20`, 05/02/2027 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador.
+**Produção e agendamento (21/12/2026):** roteiro e descrição aprovados por Marcelo; master final produzido, editado, salvo no HeyGen e validado com 60,216 s, 1080 × 1920, H.264/AAC, 25 fps. [Cópia final de publicação](../posts/05_reels/minicurso_mei_20.mp4) com bitrate otimizado para upload, preservando resolução, áudio, duração, legendas e quadros; master original preservado. Fila `mini-mei-20`, 23/01/2027 às 06:00 no Acre (08:00 Brasília, 11:00 UTC); confirmação de publicação depende do agendador.
 
 **Revisão 2 (21/12/2026):** corrigido, por solicitação de Marcelo, o truncamento artificial da mão esquerda nos primeiros 5,28 s, reutilizando gestos íntegros do próprio vídeo, sem regenerar a voz. Mantidos rosto, legendas, gráficos, duração, AAC e todos os quadros desde 9,60 s. Master Full HD corrigido validado e salvo no HeyGen. A cópia encaminhada por Marcelo em resolução menor corresponde visualmente à revisão; usar a versão de publicação Full HD (1080 × 1920, 25 fps, 1.505 quadros, 60,216 s), SHA Git `a034fe0090ea874d30ee463c16ccf37022e1a38d`, SHA-256 `70d040213b1eff31e1ab77467e13a4b1e697e9c5a1a71ea09ef6b2ddd0cf8311`, no mesmo caminho. Agendamento original de 08/01/2027 às 06h Acre mantido, sem duplicação. Padrão de inspeção anatômica incorporado ao guia v2.17. Roteiro e descrição inalterados.
 

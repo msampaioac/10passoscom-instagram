@@ -22,13 +22,13 @@ Roteiros e descrições da série de 50 Reels, criados em 27/12/2026. Cada Reel 
 | 5 | Aprovado e agendado | 31/12/2026 | `dor-05` |
 | 6 | Aprovado e agendado | 01/01/2027 | `dor-06` |
 | 7 | Aprovado e agendado | 05/01/2027 | `dor-07` |
-| 8 | Aprovado e agendado | 10/01/2027 | `dor-08` |
-| 9 | Aprovado e agendado | 15/01/2027 | `dor-09` |
-| 10 | Aprovado e agendado | 18/01/2027 | `dor-10` |
-| 11 | Aprovado e agendado | 23/01/2027 | `dor-11` |
-| 12 | Aprovado e agendado | 27/01/2027 | `dor-12` |
-| 13 | Aprovado e agendado | 01/02/2027 | `dor-13` |
-| 14 | Aprovado e agendado | 05/02/2027 | `dor-14` |
+| 8 | Aprovado e agendado | 08/01/2027 | `dor-08` |
+| 9 | Aprovado e agendado | 11/01/2027 | `dor-09` |
+| 10 | Aprovado e agendado | 13/01/2027 | `dor-10` |
+| 11 | Aprovado e agendado | 16/01/2027 | `dor-11` |
+| 12 | Aprovado e agendado | 19/01/2027 | `dor-12` |
+| 13 | Aprovado e agendado | 22/01/2027 | `dor-13` |
+| 14 | Aprovado e agendado | 25/01/2027 | `dor-14` |
 | 15 | Gravado, em aprovação | | |
 | 16 a 50 | Roteiro pronto, falta gravar | | |
 
