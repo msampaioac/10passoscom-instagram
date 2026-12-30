@@ -1,7 +1,7 @@
 import json,os,sys,random
 # Recortes de notícias do Reel 12: arte e resumo nossos, com veículo e data reais. Não imitam página nem logo de jornal.
 U=dict(a=("Folha de Pernambuco e IBGE, 16/07/2020",""),b=("Do Plenário, 26/11/2026",""),c=("Contábeis, 11/11/2026",""),d=("CNN Brasil, 08/08/2026",""),
-e=("CNI, 2º trimestre de 2026",""),f=("Agência GBC, 07/01/2026",""),g=("Agência Brasil, 11/01/2021",""),h=("Agência Brasil, 11/12/2026",""))
+e=("CNI, 2º trimestre de 2026",""),f=("Agência GBC, 07/01/2026",""),g=("Agência Brasil, 11/01/2021",""),h=("Agência Brasil, 11/12/2026",""),i=("Tribuna do Agreste e FGV, 29/12/2026",""))
 R=[None]*11+[dict(c=[
 ("Pandemia, 2020","Pandemia fecha as portas de 522 mil empresas","522 mil","empresas pararam por causa da pandemia, de vez ou por um tempo",None,"a"),
 ("Empresas, 2026","Fechamentos passam de 2,4 milhões em nove meses","2,43 milhões","de empresas fechadas de janeiro a setembro de 2026, com MEI",None,"b"),
@@ -10,7 +10,8 @@ R=[None]*11+[dict(c=[
 ("Indústria, 2026","Imposto lidera a lista de problemas da indústria","33,3%","das indústrias citam a carga tributária entre os maiores problemas",None,"e"),
 ("Indústria, 2026","Lupo abre fábrica no Paraguai e cita impostos","28%","é quanto o custo é menor lá, diz a empresa, que segue produzindo no Brasil",None,"f"),
 ("Montadoras, 2021","Ford encerra a produção no Brasil","3 fábricas","fechadas. A empresa citou a pandemia e anos de perdas",None,"g"),
-("Confiança, 2026","Indústria completa dois anos sem confiança","42,2 pontos","em dezembro de 2026. Abaixo de 50, falta confiança",None,"h")])]
+("Confiança, 2026","Indústria completa dois anos sem confiança","42,2 pontos","em dezembro de 2026. Abaixo de 50, falta confiança",None,"h"),
+("Comércio, 2026","Confiança do comércio cai ao menor nível desde 2020","74,1 pontos","em dezembro de 2026. Abaixo de 100, falta confiança",None,"i")])]
 def torn(w,h,seed):
     rnd=random.Random(seed);p=[]
     for x in range(0,w+1,14): p.append((x,rnd.uniform(0,9)))
