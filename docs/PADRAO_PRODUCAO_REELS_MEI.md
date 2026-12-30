@@ -302,7 +302,7 @@ A importação, o agendamento e a publicação fazem parte de etapas distintas. 
 
 **Um Reel por dia, sem dia vazio (30/12/2026, 13h51; vale sobre a reorganização acima):** a pedido do Marcelo, os 25 Reels agendados ocupam um por dia, de 01 a 25/01/2027. Mudaram só as datas de 20 deles; ordem dentro de cada série, horários, textos e arquivos ficaram iguais. Faltam 11 Reels para cobrir de 26/01 a 05/02: entram os próximos das Dores, a partir do 15, um por dia, às 18h do Acre, depois de aprovados.
 
-**Série “Dores do MEI”, Reel 15 — Tá caro, o outro faz por menos (30/12/2026):** gravado e montado; **aguarda aprovação do Marcelo, sem data na fila**. Formato 2, 12 fotos do Pexels, voz e gestos do padrão. Exemplo ilustrativo na tela: cobra R$ 200, gasta R$ 150, sobram R$ 50; com 10% de desconto, sobram R$ 30. Opções: completa R$ 200 e mais simples R$ 160.
+**Série “Dores do MEI”, Reel 15 — Tá caro, o outro faz por menos (30/12/2026):** aprovado pelo Marcelo. Fila `dor-15`, 26/01/2027 às 18h Acre (20h Brasília, 23h UTC), arquivo `posts/07_reels_dores/dor_15.mp4`; demais posts preservados. Formato 2, 12 fotos do Pexels, voz e gestos do padrão. Exemplo ilustrativo na tela: cobra R$ 200, gasta R$ 150, sobram R$ 50; com 10% de desconto, sobram R$ 30. Opções: completa R$ 200 e mais simples R$ 160.
 
 **Regra do Marcelo (27/12/2026):** cada atualização ou aprovação é agendada, quando for o caso, e documentada no repositório na mesma hora, sem novo pedido. Roteiros, descrições, situação e passo a passo da série: [SERIE_DORES_DO_MEI_50_REELS.md](SERIE_DORES_DO_MEI_50_REELS.md).
 
