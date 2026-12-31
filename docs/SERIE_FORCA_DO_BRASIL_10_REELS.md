@@ -18,6 +18,7 @@ Roteiros aprovados pelo Marcelo em 27/12/2026, condicionados à conferência dos
 | 10 | Aprovado e agendado | 20/01/2027 | `for-10` |
 | 11 | Aprovado e agendado | 24/01/2027 | `for-11` |
 | 12 | Aprovado e agendado | 04/01/2027 | `for-12` |
+| 13 | Gravado, em aprovação | | |
 
 ## Conferência dos dados (27/12/2026)
 
@@ -504,3 +505,41 @@ Fontes: Receita Federal (CNPJ), Serasa Experian, Anuário da Justiça, Agrolink,
 
 #Empreendedorismo #RecuperacaoJudicial #Juros #GestaoFinanceira #Empresas
 ```
+
+## Reel 13: duas cadeiras (31/12/2026, 1min29s)
+
+Pedido do Marcelo: roteiro criativo sobre 2027, com dados, notícias e comparações, de 1 a 2 minutos. **Em aprovação, sem data na agenda.** A economia e a gestão conversam na mesa da empresa.
+
+**Fala:** Imagina duas cadeiras na mesa da sua empresa. Numa senta a economia, na outra senta a gestão. E as duas vieram falar de 2027. A economia fala primeiro: não espera o juro te salvar. Em 2020, ele chegou a dois por cento ao ano. Hoje está em treze vírgula setenta e cinco, e o mercado só espera doze vírgula setenta e cinco no fim de 2027. E o país deve crescer só zero vírgula seis por cento. O comércio já sentiu, e fechou 2026 com a menor confiança desde 2020. E numa pesquisa com noventa e dois empresários, menos de um em cada dez quer investir mais. Aí a gestão puxa a cadeira: então para de olhar só pra venda e olha pro custo do dinheiro. Dez mil reais no capital de giro, por um ano, custam uns dois mil e quinhentos de juros. No cheque especial da empresa, passa de trinta e seis mil. É o mesmo dinheiro, só mudou a porta. E faz outra conta: você vende dez mil e sobram mil. Se vender dez por cento a mais, sobram mil e cem. Se cortar cinco por cento do custo, sobram mil quatrocentos e cinquenta. Mas cautela não é parar. Mesmo com juro alto, a venda de veículos chegou ao maior nível desde 2014. Tem cliente comprando. No fim, as duas concordam em três coisas: cresce com o dinheiro do cliente, não com o do banco. Corta o que não traz resultado. E guarda caixa antes de precisar. 2027 não vai premiar quem tem mais coragem, vai premiar quem tem mais conta feita. E na sua empresa, qual cadeira está vazia: a da economia ou a da gestão? Comenta aqui. Se esse conteúdo é útil pra você, compartilha e me segue.
+
+**Fontes:** Selic, Agência Brasil e Boletim Focus; PIB de 2027 (0,60%), IstoÉ Dinheiro e Boletim Focus, 28/12/2026; confiança do comércio (74,1), O Povo/Agência Estado e FGV, 29/12/2026; 8,7% de 92 empresários, CNN Brasil, 29/10/2026; 272,7 mil veículos, CNN Brasil e Anfavea, 09/12/2026; taxas de outubro (25,2% e 365,8% ao ano), InfoMoney, 30/12/2026.
+
+**Contas:** 10.000 x 25,2% = 2.520; 10.000 x 365,8% = 36.580; 10.000 - 9.000 = 1.000; 11.000 - 9.900 = 1.100; 10.000 - 8.550 = 1.450.
+
+**Descrição:**
+
+Duas cadeiras na mesa da sua empresa: a economia e a gestão. O que cada uma diria sobre 2027?
+
+A cadeira da economia mostra o cenário:
+▪️ O juro básico (Selic) foi de 2% ao ano em 2020 e hoje está em 13,75%. O mercado espera 12,75% no fim de 2027.
+▪️ O país deve crescer só 0,60% em 2027.
+▪️ A confiança do comércio fechou 2026 em 74,1 pontos, a menor desde 2020. Abaixo de 100, falta confiança.
+▪️ De 92 empresários ouvidos, só 8,7% querem ampliar investimentos.
+▪️ Mas tem cliente comprando: novembro teve 272,7 mil veículos vendidos, o maior nível desde 2014.
+
+A cadeira da gestão mostra o que está na sua mão (exemplos ilustrativos):
+▪️ R$ 10.000 emprestados por 1 ano: cerca de R$ 2.520 de juros no capital de giro e R$ 36.580 no cheque especial, com as taxas médias de outubro.
+▪️ Você vende R$ 10.000 e gasta R$ 9.000: sobram R$ 1.000. Vendendo 10% a mais, com o custo subindo junto, sobram R$ 1.100. Cortando 5% do custo, sobram R$ 1.450.
+
+Para começar 2027 com a conta feita:
+1️⃣ Liste suas dívidas e anote a taxa de cada uma. Comece pela mais cara.
+2️⃣ Peça uma parte do pagamento na entrada, para crescer com o dinheiro do cliente.
+3️⃣ Veja os gastos dos últimos 3 meses e corte o que não traz venda nem melhora a entrega.
+4️⃣ Separe um valor fixo por semana para o caixa, mesmo que pequeno.
+5️⃣ Antes de investir, faça a conta com a venda 20% menor. Se ainda fechar, siga.
+
+Na sua empresa, qual cadeira está vazia: a da economia ou a da gestão? Conte nos comentários.
+
+Fontes: Agência Brasil, Boletim Focus, IstoÉ Dinheiro, O Povo/Agência Estado (FGV), CNN Brasil (Anfavea) e InfoMoney.
+
+#Empreendedorismo #GestaoFinanceira #Juros #Empresas #Planejamento2027

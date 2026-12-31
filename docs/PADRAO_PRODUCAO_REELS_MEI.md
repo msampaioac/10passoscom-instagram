@@ -369,3 +369,13 @@ No SRT, dividir todos os tempos por 1,25.
 - **Versão com a voz do Marcelo:** imagem idêntica à v3 aprovada, com trilha e efeitos do ElevenLabs por baixo da voz.
 - **Som:** voz em primeiro plano, trilha cerca de 14 dB abaixo e reduzida durante a fala, volume final em -16 LUFS.
 - **Montagem:** `tools/reels_forca/teste_elevenlabs/` (srt.py = tempos das palavras; pro.py = imagem; mix.py = som). Os caminhos são os da pasta de trabalho do teste.
+
+## Reel 13 da série A força do Brasil: voz inteira e avatar só em parte (31/12/2026)
+
+**Situação:** em aprovação pelo Marcelo, sem data na agenda. Formato 2, 89,5 s, 20 cenas, 4 recortes, `tools/reels_forca/reel_13.py`.
+
+- **Para economizar créditos:** a voz completa foi gerada primeiro (só áudio, 1 crédito) e o avatar foi gravado apenas em 47,6 s, com o áudio desses trechos. No restante, recortes e contas ocupam a tela. O mapa entre a linha do tempo e a gravação fica em `AV`.
+- **Voz:** a anterior do HeyGen (velocidade 1,15, expressividade 0,8), porque o áudio avulso não usa o ElevenLabs e os créditos não cobriam o avatar no vídeo inteiro. É exceção; o padrão segue o ElevenLabs acelerado.
+- **Legendas:** os tempos vêm de cada palavra da voz (`fala.json`), com a pontuação do roteiro.
+- **Correção:** mãos transparentes na camiseta, cobertas com `canto.TRONCO` e `canto.MANCHA`.
+- **Conferência:** 24 quadros, antes e depois de cada corte, camiseta com brilho aumentado, sincronia do avatar com a voz (desvio 0 ms), decodificação e volume (-17 LUFS).
