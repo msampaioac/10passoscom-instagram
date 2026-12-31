@@ -379,3 +379,13 @@ No SRT, dividir todos os tempos por 1,25.
 - **Legendas:** os tempos vêm de cada palavra da voz (`fala.json`), com a pontuação do roteiro.
 - **Correção:** mãos transparentes na camiseta, cobertas com `canto.TRONCO` e `canto.MANCHA`.
 - **Conferência:** 24 quadros, antes e depois de cada corte, camiseta com brilho aumentado, sincronia do avatar com a voz (desvio 0 ms), decodificação e volume (-17 LUFS).
+
+## Reel 14 da série A força do Brasil: só voz, sem avatar (31/12/2026)
+
+**Situação:** em aprovação, sem data na agenda. 74,1 s, 17 cenas, 4 recortes de história, `tools/reels_forca/reel_14.py`.
+
+- **Quando usar:** faltam créditos para o avatar. A voz custa 1 crédito; o resto são fotos em tela cheia, recortes e gráfico.
+- **`tools/reels_forca/voz.py`:** módulo novo, reaproveitável. Lê os tempos de cada palavra (`fala.json`) e quebra as legendas sozinho, respeitando largura, pontuação e tempo de leitura.
+- **Cartões:** sem avatar, podem descer até y=1310 para não cobrir rostos.
+- **Voz:** a do Marcelo no HeyGen (velocidade 1,15, expressividade 0,8). O ElevenLabs gratuito não tem a voz dele e não serve para publicar.
+- **Conferência:** 26 quadros, antes e depois de cada corte, decodificação, volume (-17 LUFS) e voz igual à gravação.

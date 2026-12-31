@@ -19,6 +19,7 @@ Roteiros aprovados pelo Marcelo em 27/12/2026, condicionados à conferência dos
 | 11 | Aprovado e agendado | 24/01/2027 | `for-11` |
 | 12 | Aprovado e agendado | 04/01/2027 | `for-12` |
 | 13 | Aprovado e agendado | 31/12/2026 | `for-13` |
+| 14 | Gravado, em aprovação | | |
 
 ## Conferência dos dados (27/12/2026)
 
@@ -543,3 +544,37 @@ Na sua empresa, qual cadeira está vazia: a da economia ou a da gestão? Conte n
 Fontes: Agência Brasil, Boletim Focus, IstoÉ Dinheiro, O Povo/Agência Estado (FGV), CNN Brasil (Anfavea) e InfoMoney.
 
 #Empreendedorismo #GestaoFinanceira #Juros #Empresas #Planejamento2027
+
+## Reel 14: a barbearia da esquina (31/12/2026, 1min14s)
+
+Pedido do Marcelo: o que regimes comunistas fizeram com os pequenos empresários. **Em aprovação, sem data na agenda.** Só voz, sem avatar. Não cita partidos nem políticos brasileiros, e a tela diz "Regimes comunistas de partido único".
+
+**Fala:** Em 1968, um governo tomou até a barbearia da esquina. Foi em Cuba, e foram mais de cinquenta e cinco mil pequenos negócios: mercearia, lavanderia, sapataria. Metade era tocada pela família ou pelo dono sozinho. E não foi só lá. Na União Soviética, o comércio privado caiu de um quarto das vendas pra zero, em cinco anos. Na Polônia, mais de cinquenta mil lojas privadas sumiram em dois anos, e quem cobrasse acima do que o governo aceitava podia pegar até cinco anos de prisão. E o resultado no balcão? Fila na Polônia, e falta de produto em Cuba. Aí os próprios regimes recuaram. A China tinha cento e quarenta mil autônomos em 1978. Abriu a economia e, em 2025, passou de cento e oitenta milhões de negócios privados. Cuba só liberou a pequena empresa em 2021, cinquenta e três anos depois. O pequeno negócio parece pequeno, até o dia em que ele some. Por isso, valoriza a sua liberdade de decidir: o seu preço, o seu produto, o seu cliente. E protege ela com gestão: saiba quanto custa o que você vende, e guarda caixa pra não depender de ninguém. Se o seu negócio fechasse amanhã, do que o seu bairro ia sentir falta? Comenta aqui. Se esse conteúdo é útil pra você, compartilha e me segue.
+
+**Fontes conferidas:** Cuba, 55.636 negócios, metade familiar ou sem empregados ([Mesa-Lago, em Rebelión](https://rebelion.org/?p=379600); [CubaNet](https://www.cubanet.org/el-dia-que-fidel-castro-elimino-las-empresas-privadas/)); União Soviética, 24% em 1928 ([dados soviéticos de 1928](https://www.marxists.org/history/ussr/government/1928/sufds/ch06.htm)) e 0% em 1933 ([V. Popov](https://carleton.ca/vpopov/wp-content/uploads/Econ-historystat.pdf)); Polônia, de 131 mil para 58 mil lojas ([Dzieje.pl](https://dzieje.pl/node/164094)) ou de 134 mil para 78 mil ([Super Express](https://www.se.pl/styl-zycia/porady/super-historia-walka-z-handlem-w-komunistycznej-polsce-aa-2zRZ-pvoZ-yhSQ.html)), por isso "mais de 50 mil"; China, 140 mil ([China Daily](https://govt.chinadaily.com.cn/s/201812/09/WS5c0e3130498eefb3fe46e8a0/private-companies-self-employed-households-flourish-in-past-40-years.html)) e 185 milhões ([Diário do Povo](https://en.people.cn/n3/2025/0627/c90000-20333527.html)); Cuba em 2021 ([AP, em Diario Libre](https://www.diariolibre.com/economia/tras-cinco-decadas-cuba-le-da-luz-verde-a-la-pequena-empresa-FP28276993)).
+
+**Descrição:**
+
+Em 1968, o governo de Cuba tomou 55.636 pequenos negócios. Entre eles, mercearias, lavanderias, sapatarias e barbearias. Metade era tocada só pela família ou pelo dono, sem nenhum empregado.
+
+Outros regimes comunistas de partido único fizeram algo parecido:
+▪️ União Soviética: o comércio privado fazia 24% das vendas em 1928. Em 1933, zero.
+▪️ Polônia: mais de 50 mil lojas privadas sumiram entre 1947 e 1949. Cobrar acima do que o governo aceitava podia dar até 5 anos de prisão.
+
+Depois, muitos recuaram:
+▪️ China: de 140 mil autônomos em 1978 para 185 milhões de negócios privados em 2025.
+▪️ Cuba: a pequena empresa só voltou a ser permitida em 2021, 53 anos depois.
+
+O pequeno negócio parece pequeno, até o dia em que some. Decidir o próprio preço, o produto e o cliente é uma liberdade que vale cuidar todo dia:
+
+1️⃣ Anote tudo o que entra em cada produto ou serviço: material, embalagem, entrega e o seu tempo.
+2️⃣ Compare esse custo com o preço que você cobra. Se sobra pouco, reveja um dos dois.
+3️⃣ Separe toda semana um valor para o caixa, mesmo que pequeno.
+4️⃣ Não dependa de um só cliente nem de um só fornecedor.
+5️⃣ Pergunte a três clientes por que eles compram de você. A resposta mostra o que não pode mudar.
+
+Se o seu negócio fechasse amanhã, do que o seu bairro ia sentir falta? Conte nos comentários.
+
+Fontes: Carmelo Mesa-Lago (em Rebelión), CubaNet, Vladimir Popov (Universidade Carleton), Dzieje.pl, Super Express, China Daily, Diário do Povo e Associated Press. Imagens ilustrativas.
+
+#PequenosNegocios #Empreendedorismo #HistoriaEconomica #GestaoFinanceira #Empreender
