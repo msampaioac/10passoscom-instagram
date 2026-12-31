@@ -372,7 +372,7 @@ No SRT, dividir todos os tempos por 1,25.
 
 ## Reel 13 da série A força do Brasil: voz inteira e avatar só em parte (31/12/2026)
 
-**Situação:** em aprovação pelo Marcelo, sem data na agenda. Formato 2, 89,5 s, 20 cenas, 4 recortes, `tools/reels_forca/reel_13.py`.
+**Situação:** aprovado em 31/12/2026 e agendado (`for-13`, 12h30 do Acre, 17h30 UTC; o `relogio.yml` ganhou esse horário). Data na tabela da série. Formato 2, 89,5 s, 20 cenas, 4 recortes, `tools/reels_forca/reel_13.py`.
 
 - **Para economizar créditos:** a voz completa foi gerada primeiro (só áudio, 1 crédito) e o avatar foi gravado apenas em 47,6 s, com o áudio desses trechos. No restante, recortes e contas ocupam a tela. O mapa entre a linha do tempo e a gravação fica em `AV`.
 - **Voz:** a anterior do HeyGen (velocidade 1,15, expressividade 0,8), porque o áudio avulso não usa o ElevenLabs e os créditos não cobriam o avatar no vídeo inteiro. É exceção; o padrão segue o ElevenLabs acelerado.

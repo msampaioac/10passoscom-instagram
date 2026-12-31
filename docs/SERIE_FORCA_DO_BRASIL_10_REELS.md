@@ -18,7 +18,7 @@ Roteiros aprovados pelo Marcelo em 27/12/2026, condicionados à conferência dos
 | 10 | Aprovado e agendado | 20/01/2027 | `for-10` |
 | 11 | Aprovado e agendado | 24/01/2027 | `for-11` |
 | 12 | Aprovado e agendado | 04/01/2027 | `for-12` |
-| 13 | Gravado, em aprovação | | |
+| 13 | Aprovado e agendado | 01/01/2027 | `for-13` |
 
 ## Conferência dos dados (27/12/2026)
 
@@ -508,7 +508,7 @@ Fontes: Receita Federal (CNPJ), Serasa Experian, Anuário da Justiça, Agrolink,
 
 ## Reel 13: duas cadeiras (31/12/2026, 1min29s)
 
-Pedido do Marcelo: roteiro criativo sobre 2027, com dados, notícias e comparações, de 1 a 2 minutos. **Em aprovação, sem data na agenda.** A economia e a gestão conversam na mesa da empresa.
+Pedido do Marcelo: roteiro criativo sobre 2027, com dados, notícias e comparações, de 1 a 2 minutos. **Aprovado pelo Marcelo em 31/12/2026 e agendado (`for-13`), às 12h30 do Acre.** A economia e a gestão conversam na mesa da empresa.
 
 **Fala:** Imagina duas cadeiras na mesa da sua empresa. Numa senta a economia, na outra senta a gestão. E as duas vieram falar de 2027. A economia fala primeiro: não espera o juro te salvar. Em 2020, ele chegou a dois por cento ao ano. Hoje está em treze vírgula setenta e cinco, e o mercado só espera doze vírgula setenta e cinco no fim de 2027. E o país deve crescer só zero vírgula seis por cento. O comércio já sentiu, e fechou 2026 com a menor confiança desde 2020. E numa pesquisa com noventa e dois empresários, menos de um em cada dez quer investir mais. Aí a gestão puxa a cadeira: então para de olhar só pra venda e olha pro custo do dinheiro. Dez mil reais no capital de giro, por um ano, custam uns dois mil e quinhentos de juros. No cheque especial da empresa, passa de trinta e seis mil. É o mesmo dinheiro, só mudou a porta. E faz outra conta: você vende dez mil e sobram mil. Se vender dez por cento a mais, sobram mil e cem. Se cortar cinco por cento do custo, sobram mil quatrocentos e cinquenta. Mas cautela não é parar. Mesmo com juro alto, a venda de veículos chegou ao maior nível desde 2014. Tem cliente comprando. No fim, as duas concordam em três coisas: cresce com o dinheiro do cliente, não com o do banco. Corta o que não traz resultado. E guarda caixa antes de precisar. 2027 não vai premiar quem tem mais coragem, vai premiar quem tem mais conta feita. E na sua empresa, qual cadeira está vazia: a da economia ou a da gestão? Comenta aqui. Se esse conteúdo é útil pra você, compartilha e me segue.
 
