@@ -18,7 +18,7 @@ Roteiros aprovados pelo Marcelo em 27/12/2026, condicionados à conferência dos
 | 10 | Aprovado e agendado | 20/01/2027 | `for-10` |
 | 11 | Aprovado e agendado | 24/01/2027 | `for-11` |
 | 12 | Aprovado e agendado | 04/01/2027 | `for-12` |
-| 13 | Aprovado e agendado | 01/01/2027 | `for-13` |
+| 13 | Aprovado e agendado | 31/12/2026 | `for-13` |
 
 ## Conferência dos dados (27/12/2026)
 
