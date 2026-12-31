@@ -380,7 +380,7 @@ No SRT, dividir todos os tempos por 1,25.
 - **Correção:** mãos transparentes na camiseta, cobertas com `canto.TRONCO` e `canto.MANCHA`.
 - **Conferência:** 24 quadros, antes e depois de cada corte, camiseta com brilho aumentado, sincronia do avatar com a voz (desvio 0 ms), decodificação e volume (-17 LUFS).
 
-## Reel 14 da série A força do Brasil: só voz, sem avatar (31/12/2026)
+## Reel 14 da série A força do Brasil: voz inteira e avatar na abertura e no final (31/12/2026)
 
 **Situação:** em aprovação, sem data na agenda. 74,1 s, 17 cenas, 4 recortes de história, `tools/reels_forca/reel_14.py`.
 
@@ -389,3 +389,4 @@ No SRT, dividir todos os tempos por 1,25.
 - **Cartões:** sem avatar, podem descer até y=1310 para não cobrir rostos.
 - **Voz:** a do Marcelo no HeyGen (velocidade 1,15, expressividade 0,8). O ElevenLabs gratuito não tem a voz dele e não serve para publicar.
 - **Conferência:** 26 quadros, antes e depois de cada corte, decodificação, volume (-17 LUFS) e voz igual à gravação.
+- **Versão 2, com avatar (pedido do Marcelo):** gravados só a abertura e o final (7,8 s, 3 créditos), no canto e sem fundo, com o mesmo áudio. Em `voz.py`, a lista `AV` diz em que quadros o avatar aparece e em que ponto de `a.webm` cada trecho começa; `canto._cena` ganhou esse deslocamento. Mãos limpas, sem correção na camiseta. Sincronia com a voz conferida (desvio 0 ms).

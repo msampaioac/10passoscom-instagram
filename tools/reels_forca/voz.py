@@ -1,4 +1,4 @@
-"""Reel só com voz (sem avatar): voz.wav + fala.json do HeyGen e fotos em tela cheia. Usado a partir do Reel 14.
+"""Reel com voz.wav + fala.json do HeyGen e fotos em tela cheia; avatar só nos trechos de AV, ou em nenhum. Desde o Reel 14.
 
 falas(P, texto) devolve (tempos, legendas). No texto, * marca o destaque; a quebra das legendas é automática.
 """
@@ -66,7 +66,11 @@ def barra(y, h, k, n, v, maximo, rotulo, valor, cor, sub):
     texto(d, cx, base - alt - 36, valor, 54); texto(d, cx, base + 36, rotulo, 44); texto(d, cx, base + 80, sub, 34, b=False)
     return im
 
+AV = []   # (quadro inicial, quadro final, quadro em a.webm) dos trechos com avatar
+_canto = K._cena
 def _cena(pasta, k, c, a, b):
+    for i, f, m in AV:
+        if i <= a < f: assert b <= f, (a, b, f); return _canto(pasta, k, c, a, b, a - i + m)
     """Cena sem avatar: foto em tela cheia, com movimento lento."""
     _, pid, p, q = c["fundo"]; som = K._sombra(); escuro = Image.new("RGB", (W, H), (8, 20, 29))
     foto = Foto(f"{pasta}/ph/L{pid}.jpg", (0, 0, W, H), (p, q)); foto.m = Image.new("L", (W, H), 255)

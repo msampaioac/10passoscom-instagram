@@ -112,9 +112,11 @@ def _pipe(args, vf, qtd, pix):
     return subprocess.Popen(["ffmpeg", "-v", "error", "-threads", "2", *args, "-vf", vf, "-frames:v", str(qtd),
                              "-f", "rawvideo", "-pix_fmt", pix, "-"], stdout=subprocess.PIPE).stdout
 
-def _cena(pasta, k, cena, a, b):
+def _cena(pasta, k, cena, a, b, m=None):
+    """m: quadro de a.webm em que a cena começa, quando o avatar foi gravado só em parte."""
+    m = a if m is None else m
     tipo, pid, p, q = cena["fundo"]; som, bor = _sombra(), _borda(); escuro = Image.new("RGB", (W, H), (8, 20, 29))
-    av = _pipe(["-c:v", "libvpx-vp9", "-ss", str(max(0, a / FPS - .001)), "-i", f"{pasta}/a.webm"],
+    av = _pipe(["-c:v", "libvpx-vp9", "-ss", str(max(0, m / FPS - .001)), "-i", f"{pasta}/a.webm"],
                f"crop=1080:{1920 - TOPO}:0:{TOPO},scale={AW}:{AH}:flags=lanczos,format=rgba", b - a, "rgba")
     if tipo == "v":
         bg = _pipe(["-ss", str(p), "-i", f"{pasta}/v/{pid}.mp4"], f"fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase:"
@@ -133,7 +135,7 @@ def _cena(pasta, k, cena, a, b):
         c.paste(escuro, (0, 0), som)
         r = av.read(AW * AH * 4); assert len(r) == AW * AH * 4, ("avatar", k, n)
         i = Image.frombytes("RGBA", (AW, AH), r)
-        if _tronco: i = _tronco.aplicar(i, a + n)
+        if _tronco: i = _tronco.aplicar(i, m + n)
         rosto = i.convert("RGB")
         if limpa: rosto.paste(rosto.point(tons), (0, 0), limpa)
         c.paste(rosto, (AV_X, H - AH), ImageChops.multiply(i.getchannel("A"), bor)); w.stdin.write(c.tobytes())

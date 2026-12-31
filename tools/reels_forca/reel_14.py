@@ -1,7 +1,8 @@
-"""A força do Brasil, Reel 14 (74 segundos): A barbearia da esquina, pequenos negócios sob regimes comunistas. Só voz, sem avatar."""
+"""A força do Brasil, Reel 14 (74 segundos): A barbearia da esquina, pequenos negócios sob regimes comunistas. Avatar na abertura e no final."""
 from voz import *
 P = sys.argv[1]
 T, caps = falas(P, """Em *1968, um governo tomou até a *barbearia da *esquina. Foi em *Cuba, e foram mais de *cinquenta *e *cinco *mil pequenos negócios: *mercearia, *lavanderia, *sapataria. *Metade era tocada pela *família ou pelo *dono *sozinho. E não foi *só *lá. Na *União *Soviética, o comércio *privado caiu de *um *quarto das vendas pra *zero, em *cinco *anos. Na *Polônia, mais de *cinquenta *mil *lojas privadas *sumiram em *dois *anos, e quem cobrasse *acima do que o governo aceitava podia pegar até *cinco *anos de *prisão. E o *resultado no *balcão? *Fila na Polônia, e *falta de *produto em Cuba. Aí os *próprios *regimes *recuaram. A *China tinha *cento *e *quarenta *mil autônomos em *1978. *Abriu a economia e, em *2025, passou de *cento *e *oitenta *milhões de negócios *privados. *Cuba só liberou a *pequena *empresa em *2021, *cinquenta *e *três *anos depois. O pequeno negócio parece *pequeno, até o dia em que ele *some. Por isso, *valoriza a sua *liberdade de *decidir: o seu *preço, o seu *produto, o seu *cliente. E *protege ela com *gestão: saiba *quanto *custa o que você vende, e guarda *caixa pra *não *depender de ninguém. Se o seu negócio *fechasse *amanhã, do que o seu *bairro ia *sentir *falta? *Comenta *aqui. Se esse conteúdo é *útil pra *você, *compartilha e me *segue.""")
+AV += [(0, 110, 0), (1766, 99999, 110)]   # avatar só na abertura e no final (3 créditos)
 C = []
 def cena(frase, foto, els, x=.5, y=.5): C.append(dict(ini=T.corte(frase) if frase else 0, fundo=("f", foto, x, y), els=els))
 ILUS = fonte_(1150, "Imagens ilustrativas"); AVISO = fonte_(1150, "Regimes comunistas de partido único")
