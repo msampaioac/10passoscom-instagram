@@ -411,3 +411,15 @@ No SRT, dividir todos os tempos por 1,25.
 - **Som de fundo:** zumbido grave e golpes sintetizados em `sombrio.som`, sem música de terceiros.
 - **Cenas:** tela cheia na abertura, no prejuízo, na multa, na solução e no final; no restante, personagem no canto sobre fotos escurecidas.
 - **Canva gratuito:** não remove fundo nem amplia imagem. Solução: exportar em 1080x1920 e recortar pelo fundo verde.
+
+### O imposto no seu dia, versão 3, lobo realista (01/01/2027)
+
+**Situação:** em aprovação, sem data na agenda. 59,1 s, 18 cenas, `tools/reels_forca/reel_imposto_lobo.py`, `lobo.py` e `lobo_cena.py`. Pedido do Marcelo: avatar mais realista, porém sombrio, como um lobo falando.
+
+- **Personagem:** lobo realista de terno e gravata vermelha, olhos âmbar. Duas imagens geradas no Canva, quase iguais: boca fechada e boca aberta.
+- **Fala:** `lobo.py` abre e fecha a mandíbula entre as duas imagens, conforme o volume e o timbre da voz. Também pisca, respira e inclina a cabeça. A boca acompanha o ritmo, não cada sílaba.
+- **Recorte:** máscara ISNet feita no próprio computador, porque o Canva gratuito não remove fundo.
+- **Voz:** a mesma da versão 2 (James, ElevenLabs), 11% mais grave que a original e com uma camada baixa de rosnado. Vale a mesma restrição: o plano gratuito não permite publicar.
+- **Som:** uivo distante na abertura e no final (efeito do ElevenLabs, mesma restrição) e fundo de `sombrio.som`.
+- **Cenas:** tela cheia na abertura, no prejuízo, na multa, na solução e no final; no restante, lobo no canto. Nas cenas cheias o queixo fica parado e os cartões entram abaixo dele.
+- **Revisão:** 24 quadros, antes e depois de cada corte, sequência da boca, decodificação, -15,9 LUFS e transcrição automática da mistura final conferida com o roteiro.

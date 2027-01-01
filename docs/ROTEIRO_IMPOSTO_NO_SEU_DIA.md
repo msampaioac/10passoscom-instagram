@@ -1,6 +1,6 @@
 # Roteiro: o imposto no seu dia
 
-Situação em 01/01/2027: VÍDEO EM APROVAÇÃO. Versão 2, sombria (59,1 s), pedida pelo Marcelo depois de ver a versão 1 (56,5 s, só narrador). O texto falado é o mesmo. Sem data na agenda. A narração atual é do ElevenLabs no plano gratuito: serve para avaliar, não para publicar.
+Situação em 01/01/2027: VÍDEO EM APROVAÇÃO. Versão 2, sombria (59,1 s), pedida pelo Marcelo depois de ver a versão 1 (56,5 s, só narrador). Versão 3, com um lobo realista de terno falando (59,1 s), pedida pelo Marcelo depois da versão 2. O texto falado é o mesmo. Sem data na agenda. A narração atual é do ElevenLabs no plano gratuito: serve para avaliar, não para publicar.
 
 O roteiro tem 190 palavras, cerca de 1 minuto no ritmo de fala já aprovado. Ele segue a estrutura do vídeo de referência: uma situação do dia a dia por vez, com a lista de tributos na tela. Aqui, quem fala é o próprio imposto, e cada lista tem duas colunas.
 

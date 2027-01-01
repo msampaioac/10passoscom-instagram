@@ -111,7 +111,7 @@ K._cena = _cena
 ENV = None
 def ligar(pasta, dur):
     global ENV; ENV = envelope(pasta, round(dur * FPS) + 2)
-def som(pasta, dur, golpes):
+def som(pasta, dur, golpes, uivo=None):
     """som.m4a: voz com leve eco, zumbido grave e golpes nos momentos marcados. Tudo sintetizado aqui, sem música de terceiros."""
     sr = 48000; n = int(dur * sr); t = np.arange(n) / sr; rng = np.random.default_rng(7)
     d = sum(a * np.sin(2 * np.pi * f * t + 1.5 * np.sin(2 * np.pi * v * t)) for f, a, v in
@@ -121,6 +121,9 @@ def som(pasta, dur, golpes):
     for g in golpes:
         i = int(g * sr); m = min(n - i, 2 * sr); u = np.arange(m) / sr
         d[i:i + m] += .55 * np.exp(-3.2 * u) * np.sin(2 * np.pi * (38 * u + 9 * (1 - np.exp(-9 * u)))) * np.minimum(1, u / .004)
+    if uivo:                                                        # uivo distante (48 kHz, mono) na abertura e no final
+        with wave.open(uivo) as f: u = np.frombuffer(f.readframes(f.getnframes()), np.int16) / 32768
+        for g, a in ((.1, .5), (max(0, dur - 5.2), .42)): i = int(g * sr); m = min(n - i, len(u)); d[i:i + m] += a * u[:m] * np.minimum(1, (m - np.arange(m)) / (.5 * sr))
     x = (np.clip(d, -1, 1) * 32767).astype(np.int16)
     with wave.open(f"{pasta}/trilha.wav", "wb") as f: f.setnchannels(1); f.setsampwidth(2); f.setframerate(sr); f.writeframes(x.tobytes())
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f"{pasta}/voz.wav", "-i", f"{pasta}/trilha.wav", "-filter_complex",
