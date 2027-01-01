@@ -400,3 +400,14 @@ No SRT, dividir todos os tempos por 1,25.
 - **Cartões:** função `ficha`, com faixa amarela para o brasileiro comum e vermelha para MEI e pequena empresa. Descem quando há rosto no alto da foto.
 - **Fotos:** duas são recortes, para tirar dólares e rostos do quadro. O dinheiro que aparece é em reais.
 - **Conferência:** antes e depois de cada corte, 20 quadros, 6 recortes ampliados, decodificação, volume (-16,6 LUFS) e transcrição igual ao roteiro.
+
+### Versão 2, sombria (01/01/2027)
+
+**Situação:** em aprovação, sem data na agenda. 59,1 s, 17 cenas, `tools/reels_forca/reel_imposto_sombrio.py` e `sombrio.py`. Pedido do Marcelo: avatar sombrio, voz marcante e sombria.
+
+- **Personagem:** homem de terno e chapéu, rosto na sombra, com um recibo comprido na mão. Não é uma pessoa real. Quatro imagens geradas no Canva (rua, busto, perto e recorte em fundo verde), animadas por código.
+- **Fala:** olhos e boca de luz seguem o volume da voz. Não há sincronia labial, e por isso não gasta crédito de avatar.
+- **Voz:** biblioteca do ElevenLabs (James, Deep Narrator, eleven_v4), acelerada em 1,12 e 6% mais grave. Vale a mesma restrição: o plano gratuito não permite publicar.
+- **Som de fundo:** zumbido grave e golpes sintetizados em `sombrio.som`, sem música de terceiros.
+- **Cenas:** tela cheia na abertura, no prejuízo, na multa, na solução e no final; no restante, personagem no canto sobre fotos escurecidas.
+- **Canva gratuito:** não remove fundo nem amplia imagem. Solução: exportar em 1080x1920 e recortar pelo fundo verde.
