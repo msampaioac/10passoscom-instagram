@@ -423,3 +423,14 @@ No SRT, dividir todos os tempos por 1,25.
 - **Som:** uivo distante na abertura e no final (efeito do ElevenLabs, mesma restrição) e fundo de `sombrio.som`.
 - **Cenas:** tela cheia na abertura, no prejuízo, na multa, na solução e no final; no restante, lobo no canto. Nas cenas cheias o queixo fica parado e os cartões entram abaixo dele.
 - **Revisão:** 24 quadros, antes e depois de cada corte, sequência da boca, decodificação, -15,9 LUFS e transcrição automática da mistura final conferida com o roteiro.
+
+### Lobo com movimento por IA, teste (01/01/2027)
+
+**Situação:** teste de 4,3 s em avaliação. A versão 3 (foto animada por código) foi reprovada pelo Marcelo por estar robótica. `tools/reels_forca/lobo_ia/`.
+
+- **Programas:** JoyVASA (voz para movimento) e LivePortrait para animais (movimento para imagem), rodando em CPU, sem custo. Os dois e o modelo de áudio chinese-hubert-base têm licença MIT. O InsightFace, que proíbe uso comercial, não é usado.
+- **Ordem:** `mov.py` gera o movimento pela voz, `suave.py` tira trancos, fecha a boca nas pausas e abre a boca pelo volume, `ren.py` gera os quadros em 512 px e `nit.py` leva para 1080 px com a textura da foto.
+- **Fonte:** usar a foto de boca aberta (os dentes saem reais) com a expressão da foto de boca fechada como ponto neutro.
+- **Tempo:** cerca de 2,3 s por quadro; um vídeo de 59 s leva perto de 1 hora.
+- **Limites vistos:** ponta da orelha um pouco borrada quando a cabeça vira.
+- **Canva e HeyGen:** limite de IA do Canva esgotado até 01/02/2027; HeyGen sem créditos até 20/01/2027.
