@@ -390,3 +390,13 @@ No SRT, dividir todos os tempos por 1,25.
 - **Voz:** a do Marcelo no HeyGen (velocidade 1,15, expressividade 0,8). O ElevenLabs gratuito não tem a voz dele e não serve para publicar.
 - **Conferência:** 26 quadros, antes e depois de cada corte, decodificação, volume (-17 LUFS) e voz igual à gravação.
 - **Versão 2, com avatar (pedido do Marcelo):** gravados só a abertura e o final (7,8 s, 3 créditos), no canto e sem fundo, com o mesmo áudio. Em `voz.py`, a lista `AV` diz em que quadros o avatar aparece e em que ponto de `a.webm` cada trecho começa; `canto._cena` ganhou esse deslocamento. Mãos limpas, sem correção na camiseta. Sincronia com a voz conferida (desvio 0 ms).
+
+## Reel "O imposto no seu dia": narrador, sem avatar (01/01/2027)
+
+**Situação:** em aprovação, sem data na agenda. 56,5 s, 17 cenas, `tools/reels_forca/reel_imposto.py`. Roteiro, descrição e fontes: `docs/ROTEIRO_IMPOSTO_NO_SEU_DIA.md`. O tema imposto é exceção pedida pelo Marcelo.
+
+- **Voz:** biblioteca do ElevenLabs (Gabriel, eleven_v4), sem aceleração, porque o HeyGen está sem créditos até 20/01/2027. O plano gratuito não permite publicar: antes de agendar, assinar o plano pago e gerar a voz de novo, ou regravar com a voz do Marcelo.
+- **Personagem:** quem fala é o imposto. Por isso a virada e o final não citam o Marcelo.
+- **Cartões:** função `ficha`, com faixa amarela para o brasileiro comum e vermelha para MEI e pequena empresa. Descem quando há rosto no alto da foto.
+- **Fotos:** duas são recortes, para tirar dólares e rostos do quadro. O dinheiro que aparece é em reais.
+- **Conferência:** antes e depois de cada corte, 20 quadros, 6 recortes ampliados, decodificação, volume (-16,6 LUFS) e transcrição igual ao roteiro.

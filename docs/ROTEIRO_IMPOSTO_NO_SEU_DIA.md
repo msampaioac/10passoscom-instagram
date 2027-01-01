@@ -1,8 +1,8 @@
 # Roteiro: o imposto no seu dia
 
-Situação em 01/01/2027: EM REVISÃO. Não gravar nem agendar sem o pedido do Marcelo.
+Situação em 01/01/2027: VÍDEO EM APROVAÇÃO (56,5 s), gravado a pedido do Marcelo. Sem data na agenda. A narração atual é do ElevenLabs no plano gratuito: serve para avaliar, não para publicar.
 
-O roteiro tem 190 palavras, cerca de 1 minuto no ritmo de fala já aprovado. Ele segue a estrutura do vídeo de referência: uma situação do dia a dia por vez, com a lista de tributos na tela. Aqui, quem fala é o próprio imposto, e cada lista tem duas colunas. Situação: em revisão.
+O roteiro tem 190 palavras, cerca de 1 minuto no ritmo de fala já aprovado. Ele segue a estrutura do vídeo de referência: uma situação do dia a dia por vez, com a lista de tributos na tela. Aqui, quem fala é o próprio imposto, e cada lista tem duas colunas.
 
 ## Roteiro falado e texto na tela
 
@@ -16,8 +16,8 @@ O roteiro tem 190 palavras, cerca de 1 minuto no ritmo de fala já aprovado. Ele
 | 6. Investiu | Resolveu investir? Eu fico com uma parte do que rendeu, seu ou da empresa. | Renda fixa: 22,5% a 15% do rendimento, conforme o prazo. Ações: 15%. Day trade: 20% | Simples: renda fixa de 22,5% a 15%. Ações: 15% |
 | 7. Teve prejuízo | E se der prejuízo? Na bolsa, você abate do próximo ganho. Mas a pequena empresa no Simples me paga até no mês ruim, porque eu olho a venda, e não o lucro. | Prejuízo na bolsa: abate de ganhos futuros | Exemplo ilustrativo: vendeu R$ 10.000 e teve prejuízo. Simples de 4% = R$ 400. MEI: paga a guia até sem vender |
 | 8. Errou a conta | E se errar a conta, eu volto com multa e juros. | Cobrança pela Receita: multa de 75% e juros Selic | A mesma multa. Declaração do MEI em atraso: no mínimo R$ 50 |
-| 9. Virada | Agora sou eu, Marcelo: imposto se coloca no preço antes de vender, e se separa no dia em que o dinheiro entra. | 1. Coloque no preço. 2. Separe no dia | 1. Coloque no preço. 2. Separe no dia |
-| 10. Final | Se esse conteúdo é útil pra você, compartilha e me segue. | @10passoscom | @10passoscom |
+| 9. Virada | Quer evitar susto comigo? Me coloca no preço antes de vender, e me separa no dia em que o dinheiro entra. | 1. Coloque no preço. 2. Separe no dia | 1. Coloque no preço. 2. Separe no dia |
+| 10. Final | Se esse conteúdo é útil pra você, compartilha e segue a 10Passos. | @10passoscom | @10passoscom |
 
 ## Descrição para o post
 
